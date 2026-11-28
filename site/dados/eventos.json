@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T06:03-03:00",
+ "gerado_em": "2026-11-28T18:03-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -107,7 +107,7 @@
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 19
+   "eventos": 20
   },
   {
    "shopping": "Shopping Cidade Jardim",
@@ -3665,6 +3665,33 @@
    "imagem": null
   },
   {
+   "titulo": "Trio Meio de Campo",
+   "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
+   "inicio": "2026-12-19",
+   "fim": "2026-12-19",
+   "horario": "14h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "a95045e7ffcb",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#trio-meio-de-campo",
+   "imagem": null
+  },
+  {
    "titulo": "Garçons Cantores",
    "resumo": "Palco Praça Gratuito Horários: 17h Atividade infantil",
    "inicio": "2026-12-20",
@@ -3897,7 +3924,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qcvoJ1XPTYwQ7kNvwEzg3B2&_nc_oc=Adr9QYgIJ7_Sx8fNr47i8-HTdNRxyeriHkUlkpcgHxPraBiqfomrp-HPTunyX2OwtXA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3QQNP5RS6iHJTnmarjMyLA&_nc_tpa=Q5bMBQL5TtHrx9BzvsLMBu2wKCa3R5C20blda-HwUzOJrwNiZJnQ3l0Beb7LdyzTZOiwRr6sjaRVya6K&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQV7MQXRQlMeCIGm5Llr6aBzQ0ZIPlZZgoF6loiKhrgXkg&oe=6B10186B"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_xy5_HbdXHEQ7kNvwG-YCtz&_nc_oc=AdrYua_68qoaAskr-yhmFCf5aX_35Lv9bI0oUmFploLzGRASZG_kMUG5OsSyKmELebs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=FaT2RW8G_o1lpODDQpSgPw&_nc_tpa=Q5bMBQJOfhgnN20f2QSXxDlj2AdM47j1WEIwITp53FZydXprQq2arIBhTvzpju5tVGj-XqAd7QEVYfTB&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQUMtBlbhIeLaLhq_s3bxu-qvpUVIaGW2vm7LDWQnVMg2A&oe=6B10F96B"
   },
   {
    "titulo": "Atenção, passageiros!",
@@ -3922,7 +3949,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df8BzbxDJKv/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/914798926_1708198664195725_6295280109043490028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jnoSQCVIM0AQ7kNvwHFYC0u&_nc_oc=AdrprJTjBZQpTlFPISOrE_NCFcWrfkMIU_506TQgixkaftEojF3hw9FsbF_Ovfu1n-4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3QQNP5RS6iHJTnmarjMyLA&_nc_tpa=Q5bMBQKGxG-hdS5UXneSAdS5oNEZSu0ISbFGV0Gs0RKnalcM2GVq8fgXafbV7HXyg2xjAz8WRq-1jpOs&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXg6OPb2S-TV-5_45uLG58lgl_ZeiSkRtXrdKr9h4EKsg&oe=6B1013DF"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/914798926_1708198664195725_6295280109043490028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4kkfxJNu4e4Q7kNvwE8fbZq&_nc_oc=AdoQBOlXwNRiqQDp9Xx8CrvYIr6SuCh_I_NKIpSxZvSqZhERcSsImKwV1NvkStxxaD4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=FaT2RW8G_o1lpODDQpSgPw&_nc_tpa=Q5bMBQJ9vZEELGnpk1OAFZSmds_ueEJieMNGjcKXWPXoRIkIRl2sQUxd7ZkR63i5kKjpLu1T8livEkSG&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVt77-AgHfOnnQHejv9ml_KbKta3tHYKPiARDY7p_dXsw&oe=6B112D1F"
   },
   {
    "titulo": "Cinematerna",
@@ -3997,7 +4024,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df__lDul6HB/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=etxoNgUqwksQ7kNvwEC1AZU&_nc_oc=Adq4zyHZxjEAIB76yrdwjcNTU1-3s-a6Ps15jXJVw73czsues4huSnzXjPrDuuBI5jY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3QQNP5RS6iHJTnmarjMyLA&_nc_tpa=Q5bMBQIh3Zoqe27KkYxEmGNn7csIKlxlSQY9yPZ7-vCsMx9s7EAzy4by8Ts8oSGe512mFw0swFftpm65&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQW0_ZKFmhVTCspQh7B0ZdDnW-eWWVi7RJk2QbuBXGly0g&oe=6B101E4F"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=etxoNgUqwksQ7kNvwEC1AZU&_nc_oc=Adq4zyHZxjEAIB76yrdwjcNTU1-3s-a6Ps15jXJVw73czsues4huSnzXjPrDuuBI5jY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=FaT2RW8G_o1lpODDQpSgPw&_nc_tpa=Q5bMBQKNinZuJSsDeXzRjDdayPdZSvysqBizXMap8onZXBkHbmDVn6vkqSguffmvykOhZDzkKOL5K6q8&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXiDHuQ-Bcf097r9qvmgYgnk3LbTIe6x7EYUUw95sncLA&oe=6B10FF4F"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
@@ -4072,7 +4099,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgAcwQ8F7sy/",
-   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dgnPcwbzy5QQ7kNvwHpxm4R&_nc_oc=Adq2Qm_IasGRzopVljJYKZp-vqUxcLFWl33vUooks3nZRrG1IBdq9L6zphVX9pGWrVE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3QQNP5RS6iHJTnmarjMyLA&_nc_tpa=Q5bMBQJPkBiWSr5wrCEG06L4Z19VQV1tZvHKIWLo7Fm52CfNgGlqVQ65IhYHLw-Aq6jty6aKXC5a5-kG&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUsNC1SqnAf4NxsZftzshXKZbTosmfmxDqJpR8U2BFWEA&oe=6B10122C"
+   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DNqL3nHF9F4Q7kNvwFpxBKd&_nc_oc=Adq9QKi0kP2sgeriPLptwquya0WW8_cS7SVFk0t6538D6oVWSvC9dP7x3xFSWWxVeoY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=FaT2RW8G_o1lpODDQpSgPw&_nc_tpa=Q5bMBQJhGEhFWnS3jiyF9Og4EYBZoiojKYfSSnjXLgr0No3GG9H3fNG-jPBE4ubZWpxR0-MmqG1n32Ef&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWAatNeBARbimbJlewmHm1KJtVzlIkkp48zNCqYTMytWA&oe=6B112B6C"
   }
  ]
 }
