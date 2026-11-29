@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T18:03-03:00",
+ "gerado_em": "2026-11-29T06:03-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -17,7 +17,7 @@
    "shopping": "Shopping Vila Olímpia",
    "url": "https://www.shoppingvilaolimpia.com.br/eventos/",
    "status": "ok",
-   "eventos": 3
+   "eventos": 4
   },
   {
    "shopping": "JK Iguatemi",
@@ -65,7 +65,7 @@
    "shopping": "Tietê Plaza Shopping",
    "url": "https://tieteplaza.com.br/eventos/",
    "status": "ok",
-   "eventos": 6
+   "eventos": 5
   },
   {
    "shopping": "Shopping Cidade São Paulo",
@@ -107,7 +107,7 @@
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 20
+   "eventos": 17
   },
   {
    "shopping": "Shopping Cidade Jardim",
@@ -155,10 +155,37 @@
    "shopping": "Sesc SP",
    "url": "https://www.sescsp.org.br/programacao/",
    "status": "erro: HTTPError: HTTP Error 403: Forbidden",
-   "eventos": 84
+   "eventos": 58
   }
  ],
  "eventos": [
+  {
+   "titulo": "Cinematerna 2026",
+   "resumo": "Que tal passar uma manhã deliciosa no cinema com o seu bebê? Acompanhe as redes sociais do Shopping Vila Olímpia e confira as datas das próximas sessões do CineMaterna. As sessões CineMaterna são especialmente preparadas para receber as famílias e possuem os seguintes diferenciais: • Volume reduzido durante a…",
+   "inicio": "2025-01-02",
+   "fim": "2026-12-31",
+   "horario": null,
+   "faixa_etaria": "Livre",
+   "gratuito": null,
+   "agendamento": true,
+   "como_agendar": null,
+   "link_inscricao": "https://www.cinematerna.org.br/",
+   "natal": false,
+   "categorias": [
+    "Diversão"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "3b37216f6839",
+   "shopping": "Shopping Vila Olímpia",
+   "bairro": "Vila Olímpia",
+   "regiao": "Zona Sul",
+   "fonte": "Shopping Vila Olímpia",
+   "tipo_local": "Shopping",
+   "url": "https://www.shoppingvilaolimpia.com.br/eventos/ct3l0ierzp-cinematerna/",
+   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/7d/f2/7df294a4-8402-494c-9b76-8dc1bf00e540/hubimage__0x650_subsampling-2.png"
+  },
   {
    "titulo": "Vem pra Hotzone!",
    "resumo": "A Hotzone cresceu e as novas atrações já estão disponíveis com ainda mais emoção e experiências que vão surpreender toda a família. 🎮🚀 A Hotzone do MorumbiShopping é um espaço cheio de energia, atrações incríveis e muita alegria para toda a família aproveitar cada momento ao máximo. 🎮😄💚 ﻿ São 2 mil metros de diversão…",
@@ -235,6 +262,35 @@
    "tipo_local": "Shopping",
    "url": "https://www.shoppingitaquera.com.br/novidade/itaquerinha-parque-0",
    "imagem": "https://www.shoppingitaquera.com.br/sites/metro-itaquera/files/shopping-media/Novidade/2026-04/2700.2_Desdobramentos_Itaquerinha_V2Banner%20App_1238x500px.jpg"
+  },
+  {
+   "titulo": "Quintal no Terraço",
+   "resumo": "O Quintal no Terraço é um espaço gratuito pensado para estimular a imaginação e a diversão das crianças por meio de brinquedos lúdicos. Indicado para crianças de 2 a 8 anos, o espaço convida os pequenos a brincar, explorar e criar momentos especiais em família. Venha conhecer essa novidade no Terraço, 3º Piso do…",
+   "inicio": "2026-07-17",
+   "fim": "2026-12-31",
+   "horario": null,
+   "faixa_etaria": "Livre",
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Diversão",
+    "Ao ar livre",
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "ea9bfcfa4ca2",
+   "shopping": "Shopping Vila Olímpia",
+   "bairro": "Vila Olímpia",
+   "regiao": "Zona Sul",
+   "fonte": "Shopping Vila Olímpia",
+   "tipo_local": "Shopping",
+   "url": "https://www.shoppingvilaolimpia.com.br/eventos/nhozigchha-quintal-no-terraco/",
+   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/f3/ed/f3edca18-b4ec-4156-b60d-da99d57ad1c5/hubimage__0x650_subsampling-2.webp"
   },
   {
    "titulo": "Cinematerna",
@@ -416,33 +472,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/atelie-para-a-familia-criando-com-material-reciclavel-3",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/AtelieFamiliaMAterialReciclavel_StephanyTiveron.jpg"
-  },
-  {
-   "titulo": "Brincadeiras da Mata Encantada",
-   "resumo": "Com Ateliê Afro Cultural Público: Crianças Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc Vila Mariana",
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 21/11 às 17h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Encontros e Palestras"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "83fb03ebba0b",
-   "shopping": "Sesc Vila Mariana",
-   "bairro": "Vila Mariana",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/brincadeiras-da-mata-encantada",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/IMG_5593_2026-07-31-13-32-10.jpeg"
   },
   {
    "titulo": "Brincar Juntos",
@@ -850,60 +879,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Oficina-de-Modelagem-e-Criacao-de-Roupa-para-Bonecas-Foto-Doug-Picelli.png"
   },
   {
-   "titulo": "Orquestra de Cordas",
-   "resumo": "Com Pedro Beviláqua Público: Adulto, Crianças, Pessoas idosas Categorias: Cursos e Oficinas Atividade paga Unidade: Sesc Consolação",
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 21/11 às 16h",
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": true,
-   "analisado_por": "heuristica",
-   "id": "266635c9ec25",
-   "shopping": "Sesc Consolação",
-   "bairro": "Consolação",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/orquestra-de-cordas-2",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/07/Violino_e_Viola_Erudita___Iniciante_FT_JoanaGrigorio.jpg"
-  },
-  {
-   "titulo": "Pequenos Sons, Grandes Encontros",
-   "resumo": "com Suelen Aureo e Jac Oshima - Educadoras do Centro de Música Vila Mariana Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Vila Mariana",
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 14/11 às 12h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "005bcaedd2e6",
-   "shopping": "Sesc Vila Mariana",
-   "bairro": "Vila Mariana",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/pequenos-sons-grandes-encontros",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/07/Banner-Portal-Pequenos-Sons-Grandes-Encontros.png"
-  },
-  {
    "titulo": "Primeiros Afrobrincares",
    "resumo": "Com Brincar d'África Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Campo Limpo",
    "inicio": "2026-11-05",
@@ -931,60 +906,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Brincard´africa_foto-Mari-Ser114-1.png"
   },
   {
-   "titulo": "Prática de Orquestra para Crianças",
-   "resumo": "Com José Carlos Mendoza Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Consolação",
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 28/11 às 16h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": true,
-   "analisado_por": "heuristica",
-   "id": "26ef4cd226c2",
-   "shopping": "Sesc Consolação",
-   "bairro": "Consolação",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/pratica-de-orquestra-para-criancas",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/02/Foto-Divulgacao-3.png"
-  },
-  {
-   "titulo": "Que Som É Esse?",
-   "resumo": "Com Sheila Ferreira Público: Crianças Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc Casa Verde",
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 28/11 às 12h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Encontros e Palestras"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "bf2d12820929",
-   "shopping": "Sesc Casa Verde",
-   "bairro": "Casa Verde",
-   "regiao": "Zona Norte",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/que-som-e-esse-3",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/07/dd-1.png"
-  },
-  {
    "titulo": "Quintal do Curumim - Brinquedos e Brincadeiras",
    "resumo": "Com Equipe Educativa do Programa Curumim Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Itaquera",
    "inicio": "2026-11-05",
@@ -1010,60 +931,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/quintal-do-curumim-brinquedos-e-brincadeiras-2",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/08/Quintal-do-Curumim-Brinquedos-e-Brincadeiras-Divulgacao.jpg"
-  },
-  {
-   "titulo": "Quintal do Curumim - Entre folhas e histórias",
-   "resumo": "Com Milena de Oliveira e Safira Santos, Educadoras do Programa Curumim Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Itaquera",
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 14/11 às 12h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "b58496bc9ec2",
-   "shopping": "Sesc Itaquera",
-   "bairro": "Itaquera",
-   "regiao": "Zona Leste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/quintal-do-curumim-entre-folhas-e-historias-3",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/09/Quintal-do-Curumim-Entre-folhas-e-historias-Divulgacao.png"
-  },
-  {
-   "titulo": "Quintal do Curumim - Entre folhas e histórias",
-   "resumo": "Com Equipe Educativa do Programa Curumim Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Itaquera",
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 14/11 às 12h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "73b22ad0ec0b",
-   "shopping": "Sesc Itaquera",
-   "bairro": "Itaquera",
-   "regiao": "Zona Leste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/quintal-do-curumim-entre-folhas-e-historias-2",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/08/Quintal-do-Curumim-Entre-folhas-e-historias-Divulgacao.png"
   },
   {
    "titulo": "Quintal do Curumim: Brincadeiras na Praça",
@@ -1278,33 +1145,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/uma-coisa-puxa-a-outra-brinquedos-voadores",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Sem-titulo-2.png"
-  },
-  {
-   "titulo": "Violino para crianças - Continuidade",
-   "resumo": "com Regiane Dias Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Consolação",
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 7/11 às 12h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": true,
-   "analisado_por": "heuristica",
-   "id": "8e8efe376935",
-   "shopping": "Sesc Consolação",
-   "bairro": "Consolação",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/violino-para-criancas",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2025/08/violino-para-criancas.jpg"
   },
   {
    "titulo": "É Dia de Feira: Empreendorismo Solidário",
@@ -1550,60 +1390,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/naturalizados.png"
   },
   {
-   "titulo": "Esporte Jovem Consciente",
-   "resumo": "Diversidade, equidade e inclusão no esporte Público: Adulto, Crianças, Jovens, Pessoas idosas Categorias: Esporte e Atividade Física Atividade gratuita Unidade: Sesc Consolação",
-   "inicio": "2026-11-07",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 7/11 às 15h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Esporte e Atividade Física"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "e4dd03a35e04",
-   "shopping": "Sesc Consolação",
-   "bairro": "Consolação",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/esporte-jovem-consciente",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Masterclass-Diego-Perez-e-Gonzalo-Gravinacom-Diogo-Kauptez-1-1.png"
-  },
-  {
-   "titulo": "Jogos de Tabuleiro Africano",
-   "resumo": "com Erika Angelo Público: Crianças, Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Interlagos",
-   "inicio": "2026-11-07",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 7/11 às 16h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "a9c20e898522",
-   "shopping": "Sesc Interlagos",
-   "bairro": "Interlagos",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/jogos-de-tabuleiro-africano-2",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Design-sem-nome-40.png"
-  },
-  {
    "titulo": "Kizombinha",
    "resumo": "Com Cia Alcina da Palavra Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Ipiranga",
    "inicio": "2026-11-07",
@@ -1629,60 +1415,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/kizombinha_nov",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2024/06/Kinzombinha_Divulgacao.png"
-  },
-  {
-   "titulo": "LabIN - Seres aquáticos em aquarela",
-   "resumo": "Com Bru dos Santos e Laura Huzak Andreato, educadoras em Tecnologias e Artes Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Pompeia",
-   "inicio": "2026-11-07",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 7/11 às 16h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "df4e5fecea9d",
-   "shopping": "Sesc Pompeia",
-   "bairro": "Pompeia",
-   "regiao": "Zona Oeste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/labin-seres-aquaticos-em-aquarela",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/brush-96240_1920.jpg"
-  },
-  {
-   "titulo": "Livros Bichos",
-   "resumo": "com Coletivo Mínimo Diário Público: Crianças, Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Campo Limpo",
-   "inicio": "2026-11-07",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 7/11 às 13h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "14418305f2e4",
-   "shopping": "Sesc Campo Limpo",
-   "bairro": "Campo Limpo",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/livros-bichos",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Livro-bicho-minimo-diario-Credito_-Paulo-Olua-1.png"
   },
   {
    "titulo": "MOVIOLA LAB",
@@ -1739,33 +1471,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/09/palucia.jpg.png"
   },
   {
-   "titulo": "Sábados brincantes: brincadeiras tradicionais, do pião ao corre cotia",
-   "resumo": "com Recreart Brincar Público: Crianças, Diversas idades Categorias: Esporte e Atividade Física Atividade gratuita Unidade: Sesc 24 de Maio",
-   "inicio": "2026-11-07",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 7/11 às 16h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Esporte e Atividade Física"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "46e7a34fa9ae",
-   "shopping": "Sesc 24 de Maio",
-   "bairro": "República",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/sabados-brincantes-brincadeiras-tradicionais-do-piao-ao-corre-cotia",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Sabados-brincantes_peao-ao-corre-cotia.jpg"
-  },
-  {
    "titulo": "Vila do Carrossel Encantado",
    "resumo": "Vila do Carrossel Encantado | Tietê Plaza 07/11 sáb. 07/11 a 24/12 Vila do Carrossel Encantado Vila do Carrossel Encantado: O maior Natal da região é aqui! O Natal já chegou ao Tietê Plaza e, neste ano, a magia ganha vida com a Vila do Carrossel Encantado! Inspirada nas tradicionais vilas alpinas e com uma homenagem…",
    "inicio": "2026-11-07",
@@ -1789,60 +1494,6 @@
    "tipo_local": "Shopping",
    "url": "https://tieteplaza.com.br/evento/inauguracao-de-natal-vila-do-carrossel-encantado/",
    "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/10/Site_Natal-26_Chegada-do-Noel_Banner-acontece_2.jpg"
-  },
-  {
-   "titulo": "Vivência em RPG para família",
-   "resumo": "com Dados do Tabuleiros Público: Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Vila Mariana",
-   "inicio": "2026-11-07",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 21/11 às 17h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "7ff00768948e",
-   "shopping": "Sesc Vila Mariana",
-   "bairro": "Vila Mariana",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/vivencia-em-rpg-para-familia",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/0__OJ8tOUMsUuy6ZuL_2026-10-21-15-44-48.jpg"
-  },
-  {
-   "titulo": "Óculos de Realidade Virtual de Papelão",
-   "resumo": "com Coletivo Ginga que Acontece Público: Crianças, Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Interlagos",
-   "inicio": "2026-11-07",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 21/11 às 12h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "7a53db4f6767",
-   "shopping": "Sesc Interlagos",
-   "bairro": "Interlagos",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/oculos-de-realidade-virtual-de-papelao-3",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/oculos-de-realidade-virtual_divulgacao.jpeg"
   },
   {
    "titulo": "Eugênia E Os Robôs",
@@ -2218,60 +1869,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/6a/77/6a775aa2-0773-47f2-9945-914fd684073b/hubimage__0x650_subsampling-2.png"
   },
   {
-   "titulo": "Ancestralidade + Arteterapia",
-   "resumo": "Com Isidro Sanene Público: Crianças, Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Campo Limpo",
-   "inicio": "2026-11-14",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 14/11 às 15h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "fde4f789d01f",
-   "shopping": "Sesc Campo Limpo",
-   "bairro": "Campo Limpo",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/ancestralidade-arteterapia",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/fotos-prog-9.png"
-  },
-  {
-   "titulo": "Asas à imaginação: brinquedos que voam!",
-   "resumo": "Com Equipe Educativa do Espaço de Brincar Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Itaquera",
-   "inicio": "2026-11-14",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 14/11 às 11h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "0026b5b1d4bb",
-   "shopping": "Sesc Itaquera",
-   "bairro": "Itaquera",
-   "regiao": "Zona Leste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/asas-a-imaginacao-brinquedos-que-voam-2",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Asas-a-imaginacao_-brinquedos-que-voam-Foto_-Sandra-Alves-1.png"
-  },
-  {
    "titulo": "Cantatas de Natal Partage",
    "resumo": "Neste Natal, o Partage Santana preparou uma programação especial de Cantatas de Natal , com apresentações de corais, escolas e grupos musicais para celebrar essa época tão especial! Confira a programação e venha prestigiar esses momentos de música, alegria e encanto com toda a família. Programação: 17/11 (terça-feira)…",
    "inicio": "2026-11-14",
@@ -2295,87 +1892,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.partagesantana.com.br/eventos?novidade_id=54908",
    "imagem": "https://sites.madnezz.com.br/api/site/upload/Novidade/202611241132261.png"
-  },
-  {
-   "titulo": "Chaveiro-amuleto Adinkras",
-   "resumo": "com coletivo Nós Raízes Público: Crianças, Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Santo Amaro",
-   "inicio": "2026-11-14",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 28/11 às 17h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "eb8d722f9dee",
-   "shopping": "Sesc Santo Amaro",
-   "bairro": "Santo Amaro",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/chaveiro-amuleto-adinkras",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/ChaveiroAmuletoAdinkta_NosRaizes.jpg"
-  },
-  {
-   "titulo": "Maré de Histórias",
-   "resumo": "com educadores do Espaço de Brincar Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc 24 de Maio",
-   "inicio": "2026-11-14",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 21/11 às 12h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "35ff3dec9727",
-   "shopping": "Sesc 24 de Maio",
-   "bairro": "República",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/mare-de-historias-4",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Mare_de_historias_EB_foto_Ana_Souza_2026-01-17-14-28-36.jpg"
-  },
-  {
-   "titulo": "Sarau das Crianças",
-   "resumo": "com Cia Muvuca Público: Diversas idades Categorias: Shows, Espetáculos e Performances Atividade gratuita Unidade: Sesc Santana",
-   "inicio": "2026-11-14",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 14/11 às 13h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Shows, Espetáculos e Performances"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "a83e12c02586",
-   "shopping": "Sesc Santana",
-   "bairro": "Santana",
-   "regiao": "Zona Norte",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/sarau-das-criancas-3",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/MUVUCA_FOTO_2_Ulisses_Sulivan_2026-08-19-16-43-10.jpeg"
   },
   {
    "titulo": "Bolsas Impermeáveis de Lona - Domingos",
@@ -2483,33 +1999,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/7b/d4/7bd414f4-afd8-4897-8149-7a808a98a811/hubimage__0x650_subsampling-2.png"
   },
   {
-   "titulo": "MIAU DE NATAL | ONG DESABANDONE",
-   "resumo": "MIAU DE NATAL | ONG DESABANDONE No dia 28/11 , receberemos o Miau de Natal , com feirinha de adoção e duas oficinas com os gatinhos resgatados da ONG: Oficina de velas natalinas: das 11h às 12h, com Beatriz Salutti (Vela Soul). Oficina de bordado: das 15h às 16h, com Mucciolo (ateliê Behuten). Ingressos: turma única…",
-   "inicio": "2026-11-19",
-   "fim": "2026-11-28",
-   "horario": "das 11h às 12h",
-   "faixa_etaria": "Livre",
-   "gratuito": false,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://linktr.ee/desabandone",
-   "natal": true,
-   "categorias": [
-    "Evento"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "5537e462dfbf",
-   "shopping": "Shopping Vila Olímpia",
-   "bairro": "Vila Olímpia",
-   "regiao": "Zona Sul",
-   "fonte": "Shopping Vila Olímpia",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/sdy7pf4vm4-miau-de-natal-ong-desabandone/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/23/70/2370d85e-3433-4f51-911a-eb117761844c/hubimage__0x650_subsampling-2.png"
-  },
-  {
    "titulo": "O Quebra-Nozes – Apresentações especiais",
    "resumo": "A magia do quebra-nozes ganha vida no MorumbiShopping, com teatro, dança, música ao vivo e efeitos especiais, o espetáculo traz os personagens dessa história em uma jornada repleta de fantasia e emoção. De 22/11 à 20/12 Sextas, sábados e domingos. Sessões às 14h, 16h e 18h Duração aproximada: 15 minutos Evento…",
    "inicio": "2026-11-19",
@@ -2590,33 +2079,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.morumbishopping.com.br/eventos/gaul4l4qwh-parquinho-de-natal/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/64/0e/640e75d6-2949-48fd-9806-0ea0c3730a3b/hubimage__0x650_subsampling-2.png"
-  },
-  {
-   "titulo": "Banzo",
-   "resumo": "com Ateliê Afrocultural Público: Crianças, Diversas idades Categorias: Shows, Espetáculos e Performances Atividade gratuita Unidade: Sesc Interlagos",
-   "inicio": "2026-11-20",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 28/11 às 15h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Shows, Espetáculos e Performances"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "6757990d395b",
-   "shopping": "Sesc Interlagos",
-   "bairro": "Interlagos",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/banzo",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2023/05/Banzo_Sofia_Calabria_2_2023-01-03-13-01-55.jpg"
   },
   {
    "titulo": "Os Coloridos",
@@ -2752,60 +2214,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Fotos-para-Portal-26.png"
   },
   {
-   "titulo": "Diálogos sobre neurodiversidade e cuidado",
-   "resumo": "com Instituto Inclusive Todos Público: Crianças, Diversas idades Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc 14 Bis",
-   "inicio": "2026-11-25",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 25/11 às 12h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Encontros e Palestras"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "39ef6a04f06b",
-   "shopping": "Sesc 14 Bis",
-   "bairro": "Bela Vista",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/dialogos-sobre-neurodiversidade-e-cuidado",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/neurodiversidade.png"
-  },
-  {
-   "titulo": "A Hora da Carta",
-   "resumo": "com Giselle Santos, pesquisadora sobre tecnologia, inovação e infâncias. Público: Crianças Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc 24 de Maio",
-   "inicio": "2026-11-26",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 26/11 às 16h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Encontros e Palestras"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "bce84363bc70",
-   "shopping": "Sesc 24 de Maio",
-   "bairro": "República",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/a-hora-da-carta",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Fotos-para-Portal-44.png"
-  },
-  {
    "titulo": "Pernambucaninhus",
    "resumo": "Com Joanah Flor Público: Crianças Categorias: Shows, Espetáculos e Performances Atividade gratuita Unidade: Sesc 24 de Maio",
    "inicio": "2026-11-26",
@@ -2861,33 +2269,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/89/45/8945409b-f1c1-45a5-90cc-37c11e7bc743/hubimage__0x650_subsampling-2.webp"
   },
   {
-   "titulo": "Construção de boneco cabeção",
-   "resumo": "com Cordão Sucatas Ambulantes Público: Crianças, Jovens Categorias: Cursos e Oficinas Retirada de ingresso Unidade: Sesc Belenzinho",
-   "inicio": "2026-11-28",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 28/11 às 12h",
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "399152051c4b",
-   "shopping": "Sesc Belenzinho",
-   "bairro": "Belenzinho",
-   "regiao": "Zona Leste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/construcao-de-boneco-cabecao-3",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/SucatasambulantesSescGuarulhos_2_2026-07-31-11-46-5.jpg"
-  },
-  {
    "titulo": "FEIRA - Festival de Ideias e Realidades em Agroecologia - Floresta que Cresce",
    "resumo": "Com Mimos da Mata, Viveiro Escola, coletivo ÁguaFloresta, Sitio João de Barro, Trabalhadores de Gaia, Aldeia Indígena do Jaraguá e Associação de Pequenos Agricultores Público: Diversas idades Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc Itaquera",
    "inicio": "2026-11-28",
@@ -2913,33 +2294,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/feira-festival-de-ideias-e-realidades-em-agroecologia-floresta-que-cresce",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/FEIRA-Festival-de-Ideias-e-Realidades-em-Agroecologia-Floresta-que-Cresce-Foto_-Sandro-Casarini.png"
-  },
-  {
-   "titulo": "Histórias bordadas em Libras: fotografia, arte e Libras",
-   "resumo": "com Gabriela Garcia Público: Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Pinheiros",
-   "inicio": "2026-11-28",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 28/11 às 17h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "d825e8aa4aaf",
-   "shopping": "Sesc Pinheiros",
-   "bairro": "Pinheiros",
-   "regiao": "Zona Oeste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/historias-bordadas-em-libras-fotografia-arte-e-libras",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/historias-bordadas.png"
   },
   {
    "titulo": "IBEJADA",
@@ -2994,139 +2348,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/jogos-e-brincadeiras-africanas-6",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Jogos-e-Brincadeiras-Africanas.jpg"
-  },
-  {
-   "titulo": "Rock Band",
-   "resumo": "Eder Martins Palco Praça Gratuito Horários: 17h Atividade infantil",
-   "inicio": "2026-11-28",
-   "fim": "2026-11-28",
-   "horario": "17h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "3261e512a12e",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#rock-band",
-   "imagem": null
-  },
-  {
-   "titulo": "Território e o Samba Cantado, Tocado e Escrito: apresentação artística",
-   "resumo": "Com Jônatas Petróleo e Luana Bayô Público: Crianças, Diversas idades Categorias: Shows, Espetáculos e Performances Atividade gratuita Unidade: Sesc Campo Limpo",
-   "inicio": "2026-11-28",
-   "fim": "2026-11-28",
-   "horario": "próxima sessão 28/11 às 17h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Shows, Espetáculos e Performances"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "c8adfc6a91f8",
-   "shopping": "Sesc Campo Limpo",
-   "bairro": "Campo Limpo",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/territorio-e-o-samba-cantado-tocado-e-escrito-apresentacao-artistica",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/fotos-prog-10.png"
-  },
-  {
-   "titulo": "Tributo Djavan",
-   "resumo": "por Felipe Soul Palco Praça Gratuito Horários: 14h Atividade infantil",
-   "inicio": "2026-11-28",
-   "fim": "2026-11-28",
-   "horario": "14h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "aa8b16651bda",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#tributo-djavan",
-   "imagem": null
-  },
-  {
-   "titulo": "Tributo Elvis Natal",
-   "resumo": "Memphis Palco Praça Gratuito Horários: 20h Atividade infantil",
-   "inicio": "2026-11-28",
-   "fim": "2026-11-28",
-   "horario": "20h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "04cc898e2a2f",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#tributo-elvis-natal",
-   "imagem": null
-  },
-  {
-   "titulo": "Vacinação contra Meningite",
-   "resumo": "Tietê Saúde | Vacinação contra Meningite | Tietê Plaza 28/11 sáb. 28/11 a 28/11 Tietê Saúde | Vacinação contra Meningite O Tietê Plaza cuidando de você e da sua família ❤ No dia 28 de novembro , o Tietê Plaza em parceria com a Sub Prefeitura de Pirituba e Secretaria da Saúde de São Paulo, recebe uma ação gratuita de…",
-   "inicio": "2026-11-28",
-   "fim": "2026-11-28",
-   "horario": "das 11h às 16h",
-   "faixa_etaria": "11 a 14 anos",
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "0802c7f96ca2",
-   "shopping": "Tietê Plaza Shopping",
-   "bairro": "Jardim Íris / Pirituba",
-   "regiao": "Zona Oeste",
-   "fonte": "Tietê Plaza Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://tieteplaza.com.br/evento/tiete-saude-vacinacao-sarampo/",
-   "imagem": "https://tieteplaza.com.br/wp-content/uploads/2025/08/Header_mobile.jpg"
   },
   {
    "titulo": "Banda Saracutaia",
@@ -3924,7 +3145,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_xy5_HbdXHEQ7kNvwG-YCtz&_nc_oc=AdrYua_68qoaAskr-yhmFCf5aX_35Lv9bI0oUmFploLzGRASZG_kMUG5OsSyKmELebs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=FaT2RW8G_o1lpODDQpSgPw&_nc_tpa=Q5bMBQJOfhgnN20f2QSXxDlj2AdM47j1WEIwITp53FZydXprQq2arIBhTvzpju5tVGj-XqAd7QEVYfTB&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQUMtBlbhIeLaLhq_s3bxu-qvpUVIaGW2vm7LDWQnVMg2A&oe=6B10F96B"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_xy5_HbdXHEQ7kNvwG-YCtz&_nc_oc=AdrYua_68qoaAskr-yhmFCf5aX_35Lv9bI0oUmFploLzGRASZG_kMUG5OsSyKmELebs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=KJCU8l85fixvZl2SCnezTA&_nc_tpa=Q5bMBQL-YPF0TlAL9a-Q7iylKmz98VfH8LC1NCFg-W7Ta14R9RrPKe67_UjPJL2gcL0kxaUEi0jIMlHQ&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQUjOFu_Je_nrb07Uen5YSfli75EDf05xBhuzHcR0UI0fQ&oe=6B1169EB"
   },
   {
    "titulo": "Atenção, passageiros!",
@@ -3949,7 +3170,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df8BzbxDJKv/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/914798926_1708198664195725_6295280109043490028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4kkfxJNu4e4Q7kNvwE8fbZq&_nc_oc=AdoQBOlXwNRiqQDp9Xx8CrvYIr6SuCh_I_NKIpSxZvSqZhERcSsImKwV1NvkStxxaD4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=FaT2RW8G_o1lpODDQpSgPw&_nc_tpa=Q5bMBQJ9vZEELGnpk1OAFZSmds_ueEJieMNGjcKXWPXoRIkIRl2sQUxd7ZkR63i5kKjpLu1T8livEkSG&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVt77-AgHfOnnQHejv9ml_KbKta3tHYKPiARDY7p_dXsw&oe=6B112D1F"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/914798926_1708198664195725_6295280109043490028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4kkfxJNu4e4Q7kNvwE8fbZq&_nc_oc=AdoQBOlXwNRiqQDp9Xx8CrvYIr6SuCh_I_NKIpSxZvSqZhERcSsImKwV1NvkStxxaD4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=KJCU8l85fixvZl2SCnezTA&_nc_tpa=Q5bMBQLt_qHHY3sDQARZk2BeH8guaFZfCpvaecfEP7vXrebiaFDbG0RPKxX_aqH-0dW7hfCTo2dsYuxY&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWMAVyRgFd-5-Jq8KuzisH-K1HJp2Eo4dYqqlHK2_z07g&oe=6B11655F"
   },
   {
    "titulo": "Cinematerna",
@@ -4024,7 +3245,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df__lDul6HB/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=etxoNgUqwksQ7kNvwEC1AZU&_nc_oc=Adq4zyHZxjEAIB76yrdwjcNTU1-3s-a6Ps15jXJVw73czsues4huSnzXjPrDuuBI5jY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=FaT2RW8G_o1lpODDQpSgPw&_nc_tpa=Q5bMBQKNinZuJSsDeXzRjDdayPdZSvysqBizXMap8onZXBkHbmDVn6vkqSguffmvykOhZDzkKOL5K6q8&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXiDHuQ-Bcf097r9qvmgYgnk3LbTIe6x7EYUUw95sncLA&oe=6B10FF4F"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=etxoNgUqwksQ7kNvwEC1AZU&_nc_oc=Adq4zyHZxjEAIB76yrdwjcNTU1-3s-a6Ps15jXJVw73czsues4huSnzXjPrDuuBI5jY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=KJCU8l85fixvZl2SCnezTA&_nc_tpa=Q5bMBQL4LzEwrieM0ZHO_WlqH2JY3m0brg7EAsv3AJ2ORZqBLlZ78gmqO9BhR37vLLWxLxI_OKTl7BYQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQX4G7ltYwyDpBsVEpLmK564kuPjTPU1patClwOZnnSC_g&oe=6B116FCF"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
@@ -4099,7 +3320,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgAcwQ8F7sy/",
-   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DNqL3nHF9F4Q7kNvwFpxBKd&_nc_oc=Adq9QKi0kP2sgeriPLptwquya0WW8_cS7SVFk0t6538D6oVWSvC9dP7x3xFSWWxVeoY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=FaT2RW8G_o1lpODDQpSgPw&_nc_tpa=Q5bMBQJhGEhFWnS3jiyF9Og4EYBZoiojKYfSSnjXLgr0No3GG9H3fNG-jPBE4ubZWpxR0-MmqG1n32Ef&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWAatNeBARbimbJlewmHm1KJtVzlIkkp48zNCqYTMytWA&oe=6B112B6C"
+   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DNqL3nHF9F4Q7kNvwFpxBKd&_nc_oc=Adq9QKi0kP2sgeriPLptwquya0WW8_cS7SVFk0t6538D6oVWSvC9dP7x3xFSWWxVeoY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=KJCU8l85fixvZl2SCnezTA&_nc_tpa=Q5bMBQKT_OsCYgRPS6pf_Z_KVCurbLFIDuMouT1-zGKyibNG3WkkBSakMscl_4RyZd05O02c6YEGyVE2&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWOExU0asbm_5vn-WidZi80yA0hNIiTXsEJVQSCOcmAPw&oe=6B1163AC"
   }
  ]
 }
