@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T06:03-03:00",
+ "gerado_em": "2026-12-01T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -71,7 +71,7 @@
    "shopping": "Shopping Cidade São Paulo",
    "url": "https://shoppingcidadesp.com.br/eventos/",
    "status": "ok",
-   "eventos": 4
+   "eventos": 3
   },
   {
    "shopping": "Villa Romana Shopping",
@@ -107,7 +107,7 @@
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 16
+   "eventos": 22
   },
   {
    "shopping": "Shopping Cidade Jardim",
@@ -993,7 +993,7 @@
    "fim": "2026-12-24",
    "horario": "das 12h às 22h",
    "faixa_etaria": "03 a 12 anos",
-   "gratuito": true,
+   "gratuito": null,
    "agendamento": true,
    "como_agendar": null,
    "link_inscricao": null,
@@ -1570,33 +1570,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Ibejada-CRD-Foto-de-Sergio-Fernandes-40.jpg"
   },
   {
-   "titulo": "Rock Le Pop",
-   "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
-   "inicio": "2026-11-29",
-   "fim": "2026-12-13",
-   "horario": "14h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "242928c86498",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#rock-le-pop",
-   "imagem": null
-  },
-  {
    "titulo": "Arena Saúde",
    "resumo": "Arena Saúde | Tietê Plaza 01/01 a 01/12 Arena Saúde Como forma de incentivar o público a praticar atividades físicas, a iniciativa conta com professores especializados em aulas de ioga, pilates, ritbox e ritmos, além de exercícios para crianças, adultos e idosos melhorarem o condicionamento físico e desempenho da…",
    "inicio": "2026-12-01",
@@ -1623,18 +1596,18 @@
   },
   {
    "titulo": "Café com o Noel",
-   "resumo": "Evento em produção",
+   "resumo": "Café com o Noel Que tal começar a manhã em clima de Natal? O Shopping Frei Caneca convida os pequenos para uma experiência especial ao lado do Noel! Nos dias 05 e 12 de dezembro , crianças de 4 a 12 anos poderão participar de um delicioso café da manhã próximo ao trono do Papai Noel, em um momento recheado de magia…",
    "inicio": "2026-12-03",
    "fim": "2026-12-13",
-   "horario": null,
-   "faixa_etaria": null,
+   "horario": "das 8h às 9h",
+   "faixa_etaria": "4 a 12 anos",
    "gratuito": true,
    "agendamento": true,
    "como_agendar": null,
    "link_inscricao": "https://eventos.besistemas.com.br/freicaneca/event/78xcjhvx24kfcgq6/cafe+com+o+noel",
    "natal": true,
    "categorias": [],
-   "inscricoes_abrem": null,
+   "inscricoes_abrem": "2026-12-03",
    "esgotado": false,
    "analisado_por": "heuristica",
    "id": "06b1ac9a49e1",
@@ -1644,7 +1617,34 @@
    "fonte": "Shopping Frei Caneca",
    "tipo_local": "Shopping",
    "url": "https://eventos.besistemas.com.br/freicaneca/event/78xcjhvx24kfcgq6/cafe+com+o+noel",
-   "imagem": "https://eventos.besistemas.com.br/freicaneca/marketing/event/banners/_banner.jpg"
+   "imagem": "https://eventos.besistemas.com.br/freicaneca/marketing/event/banners/q7VTknIEKMTvuDXl_banner.jpg"
+  },
+  {
+   "titulo": "Trio Jam",
+   "resumo": "Show gratuito Horários: 21h Atividade infantil",
+   "inicio": "2026-12-04",
+   "fim": "2026-12-04",
+   "horario": "21h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "b67df8e1658f",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#trio-jam",
+   "imagem": null
   },
   {
    "titulo": "Cidade-Brinquedo",
@@ -1672,6 +1672,33 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/cidade-brinquedo-14",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/11/Cidade-Brinquedo-FTSissyEiko.jpg"
+  },
+  {
+   "titulo": "Dix",
+   "resumo": "Show gratuito Horários: 21h30 Atividade infantil",
+   "inicio": "2026-12-05",
+   "fim": "2026-12-05",
+   "horario": "21h30",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "76fab5318c77",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#dix",
+   "imagem": null
   },
   {
    "titulo": "Dudu Machado",
@@ -1729,10 +1756,10 @@
   },
   {
    "titulo": "Fundação Bradesco",
-   "resumo": "Palco Praça Gratuito Horários: 17h Atividade infantil",
+   "resumo": "Palco Praça Gratuito Horários: 19h Atividade infantil",
    "inicio": "2026-12-05",
    "fim": "2026-12-05",
-   "horario": "17h",
+   "horario": "19h",
    "faixa_etaria": null,
    "gratuito": true,
    "agendamento": false,
@@ -1783,10 +1810,10 @@
   },
   {
    "titulo": "Papai Noel",
-   "resumo": "Show gratuito Atividade infantil",
+   "resumo": "12H-20H Show gratuito Atividade infantil",
    "inicio": "2026-12-05",
    "fim": "2026-12-20",
-   "horario": null,
+   "horario": "das 12h às 20h",
    "faixa_etaria": null,
    "gratuito": true,
    "agendamento": false,
@@ -1806,6 +1833,33 @@
    "fonte": "Open Mall The Square",
    "tipo_local": "Shopping",
    "url": "https://openmallthesquare.com.br/eventos-nova/#papai-noel",
+   "imagem": null
+  },
+  {
+   "titulo": "Trio Meio de Campo",
+   "resumo": "Palco Praça Gratuito Horários: 20h, 14h Atividade infantil",
+   "inicio": "2026-12-05",
+   "fim": "2026-12-19",
+   "horario": "20h, 14h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "a95045e7ffcb",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#trio-meio-de-campo",
    "imagem": null
   },
   {
@@ -1888,6 +1942,33 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/afetos-e-prazer-da-populacao-lgbtqiapn-nao-tem-idade",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/11/Modelo-Portal-4.png"
+  },
+  {
+   "titulo": "Capitão Jack",
+   "resumo": "Show gratuito Horários: 21h Atividade infantil",
+   "inicio": "2026-12-11",
+   "fim": "2026-12-11",
+   "horario": "21h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "88f3a95e4ea5",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#capitao-jack",
+   "imagem": null
   },
   {
    "titulo": "Gaby Cunha",
@@ -1998,6 +2079,60 @@
    "imagem": null
   },
   {
+   "titulo": "Vibe Certa",
+   "resumo": "Show gratuito Horários: 21h30 Atividade infantil",
+   "inicio": "2026-12-12",
+   "fim": "2026-12-12",
+   "horario": "21h30",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "3924fe8f6e6a",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#vibe-certa",
+   "imagem": null
+  },
+  {
+   "titulo": "Rock Le Pop",
+   "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
+   "inicio": "2026-12-13",
+   "fim": "2026-12-13",
+   "horario": "14h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "242928c86498",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#rock-le-pop",
+   "imagem": null
+  },
+  {
    "titulo": "Samuel Mousse Trio",
    "resumo": "Show gratuito Horários: 17h Atividade infantil",
    "inicio": "2026-12-13",
@@ -2025,6 +2160,60 @@
    "imagem": null
   },
   {
+   "titulo": "Banda Totten",
+   "resumo": "Aniversário Show gratuito Horários: 21h Atividade infantil",
+   "inicio": "2026-12-18",
+   "fim": "2026-12-18",
+   "horario": "21h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "db72a027bda0",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#banda-totten",
+   "imagem": null
+  },
+  {
+   "titulo": "Dom Paulinho Lima",
+   "resumo": "& A Fantástica Banda de Soul Music Show gratuito Horários: 21h30 Atividade infantil",
+   "inicio": "2026-12-19",
+   "fim": "2026-12-19",
+   "horario": "21h30",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "34ef5beddef4",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#dom-paulinho-lima",
+   "imagem": null
+  },
+  {
    "titulo": "The Fisches",
    "resumo": "Palco Praça Gratuito Horários: 17h Atividade infantil",
    "inicio": "2026-12-19",
@@ -2049,33 +2238,6 @@
    "fonte": "Open Mall The Square",
    "tipo_local": "Shopping",
    "url": "https://openmallthesquare.com.br/eventos-nova/#the-fisches",
-   "imagem": null
-  },
-  {
-   "titulo": "Trio Meio de Campo",
-   "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
-   "inicio": "2026-12-19",
-   "fim": "2026-12-19",
-   "horario": "14h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "a95045e7ffcb",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#trio-meio-de-campo",
    "imagem": null
   },
   {
@@ -2239,31 +2401,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/thumb_25E166D1-2B98-4270-B965-80A76AEB0F18.jpg"
   },
   {
-   "titulo": "Experiências Imersivas no Espaço VR",
-   "resumo": "Experiências Imersivas no Espaço VR | Shopping Cidade São Paulo 23/06 a 15/01 Experiências Imersivas no Espaço VR Viaje no tempo sem sair da Avenida Paulista: conheça as experiências imersivas do Espaço VR Já imaginou caminhar entre dinossauros, explorar os segredos do Egito Antigo ou visitar a Catedral de Notre-Dame…",
-   "inicio": "2027-01-15",
-   "fim": "2027-06-23",
-   "horario": null,
-   "faixa_etaria": "a partir de 8 anos",
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "029467ff03ef",
-   "shopping": "Shopping Cidade São Paulo",
-   "bairro": "Bela Vista (Av. Paulista)",
-   "regiao": "Centro",
-   "fonte": "Shopping Cidade São Paulo",
-   "tipo_local": "Shopping",
-   "url": "https://shoppingcidadesp.com.br/evento/experiencias-imersivas-no-espaco-vr/",
-   "imagem": "https://shoppingcidadesp.com.br/wp-content/uploads/2026/06/Exposicao-Impressionistas-VR-21.jpg"
-  },
-  {
    "titulo": "A magia do Natal desembarcou por aqui!",
    "resumo": "A magia do Natal desembarcou por aqui! 🎅🎄 Cada detalhe foi preparado para fazer os olhos brilharem e o coração ficar quentinho. Nosso Papai Noel já está no seu trono, pronto para receber as crianças, ouvir seus pedidos e criar lembranças especiais! Dê o play e faça um tour pelo Trono do Bom Velhinho, mas não deixe de…",
    "inicio": null,
@@ -2286,7 +2423,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_xy5_HbdXHEQ7kNvwG-YCtz&_nc_oc=AdrYua_68qoaAskr-yhmFCf5aX_35Lv9bI0oUmFploLzGRASZG_kMUG5OsSyKmELebs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=rHKKsoWIV3uKdgQfmMIKgw&_nc_tpa=Q5bMBQJaMF0JP0wFqIU77E2slRn9xIT43ipYvBLpZ_gUacfhtTGoafgNewH_qqtvna0Ld8ZnptY1ZaKx&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQXnKxldntlFWHs1C_t72UjRDoxfylirEdRXtB1M4w1Lgg&oe=6B140CEB"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_U1RwLc1aVsQ7kNvwHHS5a1&_nc_oc=Adppq5Kq90kZT-NKZ6bzcY_f2CPSweXSkpCoIoqbZGDH7OO0rsNOYvx0HqIZbhiMmhA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0eedYomdHvbK__y3S6A3zA&_nc_tpa=Q5bMBQIo4i4DNEwUEDxMCMFxz_ftmRB5Wq3-MYtEWqGeBd6YvVWpzz0z-V2HmNZL51OeQDfMlQq_Hf2y&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQW39KHVcblwbrt4XjfV8KaC3JaxnN4BHMmGhRdu-Rhvsg&oe=6B14EDEB"
   },
   {
    "titulo": "Atenção, passageiros!",
@@ -2311,7 +2448,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df8BzbxDJKv/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/914798926_1708198664195725_6295280109043490028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4kkfxJNu4e4Q7kNvwE8fbZq&_nc_oc=AdoQBOlXwNRiqQDp9Xx8CrvYIr6SuCh_I_NKIpSxZvSqZhERcSsImKwV1NvkStxxaD4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=rHKKsoWIV3uKdgQfmMIKgw&_nc_tpa=Q5bMBQK-YusWtxp6e5syIRUTlGI-McUXrgE5nedgg0qW8exQT4FvP4ysVJFfVOSLu8eXL9j06bTDTpQi&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUj5PKJlpvrouK9YElc-5r1BgCWJQIw-ApfhNR_0AHcyQ&oe=6B14085F"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/914798926_1708198664195725_6295280109043490028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-R1J6MemnPIQ7kNvwEv1Z-h&_nc_oc=AdrkgboZTzPpOSn-wvjSJGjSFV3MIFIJSrRgiUR8tG1Ab8ikJvRV43QOcgfpWqBUXrQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0eedYomdHvbK__y3S6A3zA&_nc_tpa=Q5bMBQLfulZjRk8eIfRGPKSvuWOPyNo-sOAdi9xbC9Wiu4UJGEwaizCJ2El00-L2_pnd9F15hbvaLWvT&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUpccgFopbTo4LOrsZGQ8-gA81f7vpwuqTMoXadH1KotQ&oe=6B15219F"
   },
   {
    "titulo": "Cinematerna",
@@ -2386,7 +2523,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df__lDul6HB/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SRczm2Pv_HEQ7kNvwH4jA_S&_nc_oc=AdrRHeg8NckC1NBjm7Okjadznw9ugn6x8p-lTKJoFeMCYmGHAJeQI389YGg8zQ4R8m8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=rHKKsoWIV3uKdgQfmMIKgw&_nc_tpa=Q5bMBQKVIApfpCtDc0DsAGYtUldXm5Xdv8-CdZ7wHrwFaucNu_nWm5pmMLPofsR_U865MKfLsyc_cXnv&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUNQNjukwgJFGOWOC67n1X8JQBszfS-xWAOJJDx4jSvXg&oe=6B1412CF"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SRczm2Pv_HEQ7kNvwH4jA_S&_nc_oc=AdrRHeg8NckC1NBjm7Okjadznw9ugn6x8p-lTKJoFeMCYmGHAJeQI389YGg8zQ4R8m8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0eedYomdHvbK__y3S6A3zA&_nc_tpa=Q5bMBQJ_R6CjeByZXO37Q6-YquPb2YinBe4uIsxCXsmLA2NbjRcX52fjhGbj74f4ApXeVeaEXF1sU12b&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXXc03QrzuY2MNk4gnfnlnXyUgQ3YTK4FxFapQpaUcZhQ&oe=6B14F3CF"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
@@ -2461,7 +2598,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgAcwQ8F7sy/",
-   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DNqL3nHF9F4Q7kNvwFpxBKd&_nc_oc=Adq9QKi0kP2sgeriPLptwquya0WW8_cS7SVFk0t6538D6oVWSvC9dP7x3xFSWWxVeoY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=rHKKsoWIV3uKdgQfmMIKgw&_nc_tpa=Q5bMBQKG1u9skiiYO3u4Eu11aYoVuSeDxRMXOiVTL6yzS8obKbO2QC9q0hohksAbg97qe6ZtGp_S4N_0&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUXGZKHYt677a1xMnPslhJ47MCBgzErYpv4_iOC4JHGCQ&oe=6B1406AC"
+   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jhCrqvZYIboQ7kNvwHSZgyE&_nc_oc=AdrnygNe6EWW5H4S_oPusYN5BxsTSik1GnmlatTUnpMzHQHeMLGifzBZpZN2OscYgN4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0eedYomdHvbK__y3S6A3zA&_nc_tpa=Q5bMBQK1Sq_l5ymniwWMQ7bchbONkCNHqKnRHBNzkF8B6uh33-1nKBs32RjaCqSdb32K0MjUoiU_Ften&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVFaHwC5ltP9CeMpgH5vMawiRF6i-iUilNofujNhCEMQg&oe=6B151FEC"
   }
  ]
 }
