@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T18:02-03:00",
+ "gerado_em": "2026-12-02T06:03-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -65,7 +65,7 @@
    "shopping": "Tietê Plaza Shopping",
    "url": "https://tieteplaza.com.br/eventos/",
    "status": "ok",
-   "eventos": 5
+   "eventos": 4
   },
   {
    "shopping": "Shopping Cidade São Paulo",
@@ -1570,31 +1570,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Ibejada-CRD-Foto-de-Sergio-Fernandes-40.jpg"
   },
   {
-   "titulo": "Arena Saúde",
-   "resumo": "Arena Saúde | Tietê Plaza 01/01 a 01/12 Arena Saúde Como forma de incentivar o público a praticar atividades físicas, a iniciativa conta com professores especializados em aulas de ioga, pilates, ritbox e ritmos, além de exercícios para crianças, adultos e idosos melhorarem o condicionamento físico e desempenho da…",
-   "inicio": "2026-12-01",
-   "fim": "2027-01-01",
-   "horario": null,
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "35881b318f0d",
-   "shopping": "Tietê Plaza Shopping",
-   "bairro": "Jardim Íris / Pirituba",
-   "regiao": "Zona Oeste",
-   "fonte": "Tietê Plaza Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://tieteplaza.com.br/evento/arena-saude/",
-   "imagem": "https://tieteplaza.com.br/wp-content/uploads/2025/02/IMG_9201-scaled.jpg"
-  },
-  {
    "titulo": "Café com o Noel",
    "resumo": "Café com o Noel Que tal começar a manhã em clima de Natal? O Shopping Frei Caneca convida os pequenos para uma experiência especial ao lado do Noel! Nos dias 05 e 12 de dezembro , crianças de 4 a 12 anos poderão participar de um delicioso café da manhã próximo ao trono do Papai Noel, em um momento recheado de magia…",
    "inicio": "2026-12-03",
@@ -2350,7 +2325,7 @@
   },
   {
    "titulo": "Arena Star Laser",
-   "resumo": "ARENA STAR LASER | Tietê Plaza qua. 01/01 a 31/12 ARENA STAR LASER A Arena Star Laser chega ao Tietê Plaza trazendo diversão e adrenalina. A atração conta com um sensorial espacial totalmente temático, com robôs, luzes e lasers logo na fachada, ao passar pelo túnel de led na entrada, você encontra bolas infláveis de…",
+   "resumo": "ARENA STAR LASER | Tietê Plaza 01/01 qua. 01/01 a 31/12 ARENA STAR LASER A Arena Star Laser chega ao Tietê Plaza trazendo diversão e adrenalina. A atração conta com um sensorial espacial totalmente temático, com robôs, luzes e lasers logo na fachada, ao passar pelo túnel de led na entrada, você encontra bolas…",
    "inicio": "2026-12-31",
    "fim": "2027-01-01",
    "horario": "das 10h às 22h",
@@ -2423,7 +2398,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_U1RwLc1aVsQ7kNvwHHS5a1&_nc_oc=Adppq5Kq90kZT-NKZ6bzcY_f2CPSweXSkpCoIoqbZGDH7OO0rsNOYvx0HqIZbhiMmhA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0eedYomdHvbK__y3S6A3zA&_nc_tpa=Q5bMBQIo4i4DNEwUEDxMCMFxz_ftmRB5Wq3-MYtEWqGeBd6YvVWpzz0z-V2HmNZL51OeQDfMlQq_Hf2y&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQW39KHVcblwbrt4XjfV8KaC3JaxnN4BHMmGhRdu-Rhvsg&oe=6B14EDEB"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_U1RwLc1aVsQ7kNvwHHS5a1&_nc_oc=Adppq5Kq90kZT-NKZ6bzcY_f2CPSweXSkpCoIoqbZGDH7OO0rsNOYvx0HqIZbhiMmhA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=f_iTDiu-Ghl4fUhKHEpm-w&_nc_tpa=Q5bMBQJYzngvRdNeJVsoKexg0n-ynG_kRysa9bAS-6S6VouWqRUaj25SIMYXdgxA2hSuDW0SizTBiQ5N&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQUEbb7bT3X8YLB-hB4qlkW_ZfhpJ0OKUb65ZmxqvHTTFw&oe=6B155E6B"
   },
   {
    "titulo": "Atenção, passageiros!",
@@ -2448,7 +2423,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df8BzbxDJKv/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/914798926_1708198664195725_6295280109043490028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-R1J6MemnPIQ7kNvwEv1Z-h&_nc_oc=AdrkgboZTzPpOSn-wvjSJGjSFV3MIFIJSrRgiUR8tG1Ab8ikJvRV43QOcgfpWqBUXrQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0eedYomdHvbK__y3S6A3zA&_nc_tpa=Q5bMBQLfulZjRk8eIfRGPKSvuWOPyNo-sOAdi9xbC9Wiu4UJGEwaizCJ2El00-L2_pnd9F15hbvaLWvT&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUpccgFopbTo4LOrsZGQ8-gA81f7vpwuqTMoXadH1KotQ&oe=6B15219F"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/914798926_1708198664195725_6295280109043490028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-R1J6MemnPIQ7kNvwEv1Z-h&_nc_oc=AdrkgboZTzPpOSn-wvjSJGjSFV3MIFIJSrRgiUR8tG1Ab8ikJvRV43QOcgfpWqBUXrQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=f_iTDiu-Ghl4fUhKHEpm-w&_nc_tpa=Q5bMBQKdwhOjO7iM_Aggb3mjsUtByz0os3VSk_qHF3XTl5mBqqcxEHYZ7KJd2XLVI5HVs-00nIzNeoj6&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQV3-ESFFbCM2bDryUz7tmDi-g8y8GvP52R-6JGbRc9tAg&oe=6B1559DF"
   },
   {
    "titulo": "Cinematerna",
@@ -2523,7 +2498,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df__lDul6HB/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SRczm2Pv_HEQ7kNvwH4jA_S&_nc_oc=AdrRHeg8NckC1NBjm7Okjadznw9ugn6x8p-lTKJoFeMCYmGHAJeQI389YGg8zQ4R8m8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0eedYomdHvbK__y3S6A3zA&_nc_tpa=Q5bMBQJ_R6CjeByZXO37Q6-YquPb2YinBe4uIsxCXsmLA2NbjRcX52fjhGbj74f4ApXeVeaEXF1sU12b&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXXc03QrzuY2MNk4gnfnlnXyUgQ3YTK4FxFapQpaUcZhQ&oe=6B14F3CF"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SRczm2Pv_HEQ7kNvwH4jA_S&_nc_oc=AdrRHeg8NckC1NBjm7Okjadznw9ugn6x8p-lTKJoFeMCYmGHAJeQI389YGg8zQ4R8m8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=f_iTDiu-Ghl4fUhKHEpm-w&_nc_tpa=Q5bMBQKRtFpA5K_YHYzS4FC7QKvYXm1vz19nirKvF7vLTCZzXfZL_7_xpAf-YYqyihrevwYGdPDaEpmg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVPkm2VrqCv55Y7fuj3VwNGzm1BwxVVadX3Upjn3kFp6w&oe=6B15644F"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
@@ -2598,7 +2573,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgAcwQ8F7sy/",
-   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jhCrqvZYIboQ7kNvwHSZgyE&_nc_oc=AdrnygNe6EWW5H4S_oPusYN5BxsTSik1GnmlatTUnpMzHQHeMLGifzBZpZN2OscYgN4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0eedYomdHvbK__y3S6A3zA&_nc_tpa=Q5bMBQK1Sq_l5ymniwWMQ7bchbONkCNHqKnRHBNzkF8B6uh33-1nKBs32RjaCqSdb32K0MjUoiU_Ften&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVFaHwC5ltP9CeMpgH5vMawiRF6i-iUilNofujNhCEMQg&oe=6B151FEC"
+   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jhCrqvZYIboQ7kNvwHSZgyE&_nc_oc=AdrnygNe6EWW5H4S_oPusYN5BxsTSik1GnmlatTUnpMzHQHeMLGifzBZpZN2OscYgN4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=f_iTDiu-Ghl4fUhKHEpm-w&_nc_tpa=Q5bMBQKHqt0Qqq85vTYNrFEGSrUV-aJdDuYGDCY81ouVfdnlhyFskzNLSg3vNxMumBuVTxUGKg4O1l7q&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXjO_01V-WiglX5oo8Cd7vk_w45im7UrpdOkynWklxXxQ&oe=6B15582C"
   }
  ]
 }
