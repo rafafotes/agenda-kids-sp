@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T18:03-03:00",
+ "gerado_em": "2026-12-04T06:03-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -83,7 +83,7 @@
    "shopping": "Shopping Itaquera",
    "url": "https://www.shoppingitaquera.com.br/novidades",
    "status": "ok",
-   "eventos": 5
+   "eventos": 6
   },
   {
    "shopping": "Shopping D",
@@ -1485,6 +1485,31 @@
    "imagem": "https://eventos.besistemas.com.br/freicaneca/marketing/event/banners/q7VTknIEKMTvuDXl_banner.jpg"
   },
   {
+   "titulo": "Pintando no Escuro",
+   "resumo": "Que tal viver um momento artístico cheio de cor, brilho e imaginação neste fim de ano? O Shopping Metrô Itaquera recebe o Pintando no Escuro — Ateliê & Splash, uma atração interativa em que a arte ganha vida com tintas neon sob luz negra, criando um cenário encantador com clima natalino para toda a família. O espaço…",
+   "inicio": "2026-12-03",
+   "fim": "2026-12-27",
+   "horario": "das 14h às 22h",
+   "faixa_etaria": null,
+   "gratuito": null,
+   "agendamento": true,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": true,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "63452eaaa3ac",
+   "shopping": "Shopping Itaquera",
+   "bairro": "Itaquera",
+   "regiao": "Zona Leste",
+   "fonte": "Shopping Itaquera",
+   "tipo_local": "Shopping",
+   "url": "https://www.shoppingitaquera.com.br/novidade/pintando-no-escuro-atelie-splash-uma-experiencia-criativa-e-luminosa-no-shopping-metro",
+   "imagem": "https://www.shoppingitaquera.com.br/sites/metro-itaquera/files/shopping-media/Novidade/2026-12/2998.1_Enxoval_de_Pecas_Pintando_no_Escuro_Ita_Banner_app_1238x500.jpg"
+  },
+  {
    "titulo": "Trio Jam",
    "resumo": "Show gratuito Horários: 21h Atividade infantil",
    "inicio": "2026-12-04",
@@ -2288,7 +2313,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_U1RwLc1aVsQ7kNvwHHS5a1&_nc_oc=Adppq5Kq90kZT-NKZ6bzcY_f2CPSweXSkpCoIoqbZGDH7OO0rsNOYvx0HqIZbhiMmhA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xme9ZsE68gIWWMqUyOIQOA&_nc_tpa=Q5bMBQK2qVRr_x6pDUzDMfeWNaokUUfoPqVWvehUB-1TgmkigSoQruXXV53Nnatc0rwUIfI9lPr0m7Tr&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQV5qfmNy4smdzG_ruyuq_6miFxASImHV7_mUO41dCQGUA&oe=6B1790EB"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_U1RwLc1aVsQ7kNvwHHS5a1&_nc_oc=Adppq5Kq90kZT-NKZ6bzcY_f2CPSweXSkpCoIoqbZGDH7OO0rsNOYvx0HqIZbhiMmhA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=iQu8e89O0Ehe9FQvC2uKlg&_nc_tpa=Q5bMBQI6fsGO98-__LNo9EgOKbga3wNxFUpz5wZkRwfo-slGAVFQw_x_YdeOiBEYI50IYNH_duCJ691u&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVB4eQrykRPDqMWcp4EEx0JKbNV_eohQVDMkQmrfHZ3sw&oe=6B18016B"
   },
   {
    "titulo": "Cinematerna",
@@ -2363,7 +2388,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9Ii217hnAqsQ7kNvwHVYLO2&_nc_oc=AdrUXufWJdrfw9-k502DGq980qFFlVF-ysxT5TDHOYfd-P-fsw8JGyq_sWwezPj6VmI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xme9ZsE68gIWWMqUyOIQOA&_nc_tpa=Q5bMBQLAJlYBimrVYwAxKh6CLPGT-5hcMrgeR5jvQc_z-0NgojeE1434iXYLtVKgNcahpshzzdhdsdNn&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQUjeZWrP2zeNcn0WMrHy9uemSiUGBN0hdqrGJHpwy50SA&oe=6B1792F7"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9Ii217hnAqsQ7kNvwHVYLO2&_nc_oc=AdrUXufWJdrfw9-k502DGq980qFFlVF-ysxT5TDHOYfd-P-fsw8JGyq_sWwezPj6VmI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=iQu8e89O0Ehe9FQvC2uKlg&_nc_tpa=Q5bMBQJ4U4US8VbhryjVmJ3a5bNMnNcGQWxU6ZjGrlGJHgXJ95KTvG3R5XfvrZoXa-AK-k_EA9tj6t2m&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVrQNexpqYzMM91K8-w3WcKqHeAoGy1esjCHV1SmZS3QQ&oe=6B180377"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -2388,7 +2413,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2jFf4r5rfaAQ7kNvwFSeiG6&_nc_oc=Adp57LKLT-o339iw5tyjAXmsIWXQXVNvdAAJYCaV6cS8qLdT6v7EGJ2VsC-vVOAQfyw&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xme9ZsE68gIWWMqUyOIQOA&_nc_tpa=Q5bMBQIdji6_pIDyCbSVl2A7b0PAFCVFk2M3qxBX_QbBfmtCBDRDaJp5B40LanVhwhxEswmYkHBZRYwZ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXOjOrNeAA1F95PBY1v9JariqKcSVzWzSyUMiDk0Ija_A&oe=6B17A543"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2jFf4r5rfaAQ7kNvwFSeiG6&_nc_oc=Adp57LKLT-o339iw5tyjAXmsIWXQXVNvdAAJYCaV6cS8qLdT6v7EGJ2VsC-vVOAQfyw&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=iQu8e89O0Ehe9FQvC2uKlg&_nc_tpa=Q5bMBQJkvE6aQ0MdNGnYh5bx6Ay92BDRcoaf-AtdAdPD2RfIb_fr0vYjm0GTpk24Ro3S3knStl93xcAO&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXBKYNp8C0G-G9cw6qEKnG_XDlBvoJy92G1_OAZKmGJ4w&oe=6B1815C3"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -2413,7 +2438,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lXtv0KYQlooQ7kNvwEbsWUw&_nc_oc=Adrw6G6xgs5SSZRjMXMd1m8yvraP8NwIdj3s3o3TS3GZAZhPgVVFR1LQsHVmAGDa2Z0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xme9ZsE68gIWWMqUyOIQOA&_nc_tpa=Q5bMBQLkGgdGiyzLGlL5w5f3yvVotqFLmSV1C5Cij7weL3-Cw7huhPyQTqhSN8LiOcd02iEJFFd-9W81&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUheDApQjZK9gTxUERlxaQSbLLHhi8vGtBNGJHMTcdaqg&oe=6B179E29"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lXtv0KYQlooQ7kNvwEbsWUw&_nc_oc=Adrw6G6xgs5SSZRjMXMd1m8yvraP8NwIdj3s3o3TS3GZAZhPgVVFR1LQsHVmAGDa2Z0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=iQu8e89O0Ehe9FQvC2uKlg&_nc_tpa=Q5bMBQLvVrYW-FtHvxpOs4_f7_nNabsykD07Yln5cxtnR9tyK_Yy0iiVkc0J6y0JG_l9X04I-_UBybeV&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXhxP2A9V5KTyR6YGh3h2bmUqDK0JuQ5BgGjI_FvKHj2Q&oe=6B180EA9"
   },
   {
    "titulo": "Tem um passageiro muito especial chegando por aqui hoje",
@@ -2438,7 +2463,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df__lDul6HB/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=thys_0plb7YQ7kNvwEk4ICA&_nc_oc=AdrjmtHlpaypr2YcpoER1SRfWu_g_y83AecDHN-MNkKgEhZ2--Bca_BI9-Sd11SEesI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xme9ZsE68gIWWMqUyOIQOA&_nc_tpa=Q5bMBQI19n2QCAuyTxoSkfH9NANj_-i7jm5kQ1riCneOR0HJaemZ2Oupg5BTjwNiH8L1Sauy83_2LtMa&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWj99CiG8iQH99Mr_V4GrmscBwMKfFYs_lqCfY8a_yeXA&oe=6B1796CF"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=thys_0plb7YQ7kNvwEk4ICA&_nc_oc=AdrjmtHlpaypr2YcpoER1SRfWu_g_y83AecDHN-MNkKgEhZ2--Bca_BI9-Sd11SEesI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=iQu8e89O0Ehe9FQvC2uKlg&_nc_tpa=Q5bMBQJB0FegXMWkQHu8q2DCKfTzbTwsl6dCPRNRDdGXoZjMaItY0SZueGZl3uyC7720zYbW4g3P3gda&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVhkJiXtPPpHqldO0gePjkU5UlzRlucV6RJZuHCo9MNfA&oe=6B18074F"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
@@ -2513,7 +2538,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgAcwQ8F7sy/",
-   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jhCrqvZYIboQ7kNvwHSZgyE&_nc_oc=AdrnygNe6EWW5H4S_oPusYN5BxsTSik1GnmlatTUnpMzHQHeMLGifzBZpZN2OscYgN4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xme9ZsE68gIWWMqUyOIQOA&_nc_tpa=Q5bMBQLNyAji93O8h_ahcPoRgdSrNDsboKQwRAvs3ItOw98pBMmtWivtTNXIg0Xc__s8m-ySCRyWg4Dq&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWxUydZI5gOo8B_3nweYThO8VKoRub1wSEG31RjMLzAJg&oe=6B17C2EC"
+   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jhCrqvZYIboQ7kNvwHSZgyE&_nc_oc=AdrnygNe6EWW5H4S_oPusYN5BxsTSik1GnmlatTUnpMzHQHeMLGifzBZpZN2OscYgN4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=iQu8e89O0Ehe9FQvC2uKlg&_nc_tpa=Q5bMBQIoPqkGNBcUg3gFpzjozhRvBhJ61f-Td047Gdw4yRvQKIuPl_7ciuCX34jvE0LvNwXYSV6Gzo5O&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWGbOr13LWMP9NDBeylXNU1WthE0aFF0qQctPutvcsmKg&oe=6B17FB2C"
   }
  ]
 }
