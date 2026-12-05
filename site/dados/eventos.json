@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T06:03-03:00",
+ "gerado_em": "2026-12-05T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -107,7 +107,7 @@
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 21
+   "eventos": 16
   },
   {
    "shopping": "Shopping Cidade Jardim",
@@ -1418,8 +1418,8 @@
    "link_inscricao": "https://eventos.besistemas.com.br/freicaneca/event/78xcjhvx24kfcgq6/cafe+com+o+noel",
    "natal": true,
    "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": true,
+   "inscricoes_abrem": "2026-12-10",
+   "esgotado": false,
    "analisado_por": "heuristica",
    "id": "06b1ac9a49e1",
    "shopping": "Shopping Frei Caneca",
@@ -1481,33 +1481,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/cidade-brinquedo-14",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/11/Cidade-Brinquedo-FTSissyEiko.jpg"
-  },
-  {
-   "titulo": "Dix",
-   "resumo": "Show gratuito Horários: 21h30 Atividade infantil",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "horario": "21h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "76fab5318c77",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#dix",
-   "imagem": null
   },
   {
    "titulo": "Dudu Machado",
@@ -1753,33 +1726,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/11/Modelo-Portal-4.png"
   },
   {
-   "titulo": "Capitão Jack",
-   "resumo": "Show gratuito Horários: 21h Atividade infantil",
-   "inicio": "2026-12-11",
-   "fim": "2026-12-11",
-   "horario": "21h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "88f3a95e4ea5",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#capitao-jack",
-   "imagem": null
-  },
-  {
    "titulo": "Gaby Cunha",
    "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
    "inicio": "2026-12-12",
@@ -1888,33 +1834,6 @@
    "imagem": null
   },
   {
-   "titulo": "Vibe Certa",
-   "resumo": "Show gratuito Horários: 21h30 Atividade infantil",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-12",
-   "horario": "21h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "3924fe8f6e6a",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#vibe-certa",
-   "imagem": null
-  },
-  {
    "titulo": "Rock Le Pop",
    "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
    "inicio": "2026-12-13",
@@ -1966,60 +1885,6 @@
    "fonte": "Open Mall The Square",
    "tipo_local": "Shopping",
    "url": "https://openmallthesquare.com.br/eventos-nova/#samuel-mousse-trio",
-   "imagem": null
-  },
-  {
-   "titulo": "Banda Totten",
-   "resumo": "Aniversário Show gratuito Horários: 21h Atividade infantil",
-   "inicio": "2026-12-18",
-   "fim": "2026-12-18",
-   "horario": "21h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "db72a027bda0",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#banda-totten",
-   "imagem": null
-  },
-  {
-   "titulo": "Dom Paulinho Lima",
-   "resumo": "& A Fantástica Banda de Soul Music Show gratuito Horários: 21h30 Atividade infantil",
-   "inicio": "2026-12-19",
-   "fim": "2026-12-19",
-   "horario": "21h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "34ef5beddef4",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#dom-paulinho-lima",
    "imagem": null
   },
   {
@@ -2232,7 +2097,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MuupVPuVW1QQ7kNvwFoDAgN&_nc_oc=AdohYLBnufkB2OQETaAkcgtBmhECRm9Zcu7C1UgF0Vv2K_Ow7aR0xY3P2GVrBoJMDi0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=TJG_q_vxD_w1wneULls_Ug&_nc_tpa=Q5bMBQLCf6_T1esgsRQ9uYJA8TmKInZKJ35Q2eYJ3CWenrjPB_2LqDPn7NgHmznehjVagQcAp7rf6a85&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVw7eOJ5L5mEW-oxNG5YXWR9BRchlJcWewteUo_3opZfA&oe=6B1952EB"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MuupVPuVW1QQ7kNvwFoDAgN&_nc_oc=AdohYLBnufkB2OQETaAkcgtBmhECRm9Zcu7C1UgF0Vv2K_Ow7aR0xY3P2GVrBoJMDi0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQIzZJmnFrsQPl1MW53c1crHki9QiCfQmjpeGNO0UyZV43NGL7gc_5gSdZYwg4pMscOzT4LeFuIa&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWyTrdre8F7CHQjCxxDQYQg58eLcjorJdFbHn1I2HS5CA&oe=6B1A33EB"
   },
   {
    "titulo": "Cinematerna",
@@ -2307,7 +2172,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Ja6OztrqsucQ7kNvwGEYcOp&_nc_oc=Ado0rAVOoTiLfYm6WUDhvBVBJadKd_T8iXmzOwG3O3m_RLIZZR8rfnNLKiibwspQMm4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=TJG_q_vxD_w1wneULls_Ug&_nc_tpa=Q5bMBQJR5ly5aSjkhl_Xpavs_ykopXGvpjEmeyEVyYOJWBjQTmmxmi5zM8o4xN0EMnE2uhsCCxqGaZNA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXH_JlS4Fj1vItw3srOocC9NRjtgiWowolMot6hugyDnA&oe=6B1954F7"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Ja6OztrqsucQ7kNvwGEYcOp&_nc_oc=Ado0rAVOoTiLfYm6WUDhvBVBJadKd_T8iXmzOwG3O3m_RLIZZR8rfnNLKiibwspQMm4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQL6B7hrwNDL0aUqKfKF-ZHJ-_ddFT56vEBqnvpfy-jialrGTFOfA8wntnoQXDgBFKwA8WriU7fD&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXyIZpfhYM7u3D7GWzB8ctudULfK1WS5UuWYyl6LvbI7g&oe=6B1A35F7"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -2332,7 +2197,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2jFf4r5rfaAQ7kNvwFSeiG6&_nc_oc=Adp57LKLT-o339iw5tyjAXmsIWXQXVNvdAAJYCaV6cS8qLdT6v7EGJ2VsC-vVOAQfyw&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=TJG_q_vxD_w1wneULls_Ug&_nc_tpa=Q5bMBQKzwoYQnBt6xUOpMvbLhVbrZ0i2P3t_EcGPI12nQF-dxQeUovub6wAffnyHvH9XlXQoGPj3Ecno&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVs8zRXJXd7Eqbk2EJArpX_8Gg1zfAh_5TKkupFrdPbsQ&oe=6B196743"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IG4V-FDpnyMQ7kNvwHeTpTj&_nc_oc=AdrvwMXd2zlVd3JLRsF_QnAkVSi55lRuLF1lzpT_pajTEsGqGmROvYJ5eeKjQ0ffoT4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQJVF4G2tnuuu7KNYKYuORyHfen0e1TLC1NoMmRkOS_Fus269uMRYpO_tRh0mKedsHLbTfot7KWx&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXloXLPEnh8hEN5XhRKYPEqzmTlWNJyuA_MOnUAJzdJ9g&oe=6B1A4843"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -2357,7 +2222,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lXtv0KYQlooQ7kNvwEbsWUw&_nc_oc=Adrw6G6xgs5SSZRjMXMd1m8yvraP8NwIdj3s3o3TS3GZAZhPgVVFR1LQsHVmAGDa2Z0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=TJG_q_vxD_w1wneULls_Ug&_nc_tpa=Q5bMBQKFErEI__UmXv4-jhHyik4PuTL8BObsCMZml2ASD3tMmT-J7Ff9Zv2ozoLY8JVIouAvLqd5uzYO&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXFPDVZj397eLlBzynyIZm1kQS7-CUuLoaoPvHegylL7A&oe=6B196029"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lXtv0KYQlooQ7kNvwEbsWUw&_nc_oc=Adrw6G6xgs5SSZRjMXMd1m8yvraP8NwIdj3s3o3TS3GZAZhPgVVFR1LQsHVmAGDa2Z0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQI_sm0z3iCQqdn_XnWWccrdk_1x1QpuAodfDOZcaOzJ07VDSZcG4PJP_f9PwBdgVtj0kV4AkT1A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVGHfunkLAFDQCBxaf_10rUwo2YavPB-roEbSQN_R96Hg&oe=6B1A4129"
   },
   {
    "titulo": "Tem um passageiro muito especial chegando por aqui hoje",
@@ -2382,7 +2247,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df__lDul6HB/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=thys_0plb7YQ7kNvwEk4ICA&_nc_oc=AdrjmtHlpaypr2YcpoER1SRfWu_g_y83AecDHN-MNkKgEhZ2--Bca_BI9-Sd11SEesI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=TJG_q_vxD_w1wneULls_Ug&_nc_tpa=Q5bMBQLgA4HFO6NIXU9xvJ3-4Tf2SsK4rzkcJftBSMG4R3pzbT2u1GvqCt_h9PlL1--mEE3dVojVO2mH&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUXc6V0DoStxsdqXNUPk04hNa3oVQC29L0cMKxQh1n0fQ&oe=6B1958CF"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=thys_0plb7YQ7kNvwEk4ICA&_nc_oc=AdrjmtHlpaypr2YcpoER1SRfWu_g_y83AecDHN-MNkKgEhZ2--Bca_BI9-Sd11SEesI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQJtxvN1i5tX4nHMoOR4vleukAlIlqZFYlLrJw04dgf2sPhiTLx84fWspDylkXWZT8ESwZWn9fli&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVavB3uRL7HJDNx0jsbUmUkybotgy7O8aHIs3cWBmJpgg&oe=6B1A39CF"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
@@ -2457,7 +2322,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgAcwQ8F7sy/",
-   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZQuPWVnQZmYQ7kNvwEatR8T&_nc_oc=AdoKxgwC0HYmlnz5UyrinfP8hZ9ajOTBVIsTdpqDnslHludd7bSt11XBq2iDtWeJwKs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=TJG_q_vxD_w1wneULls_Ug&_nc_tpa=Q5bMBQIA3EdjuqalxN29XCtzoNj1XFB_Pn8n5ml7_jEfavCt42HjDnXSZslW6TcYVzLHpEXJjrAWpZFZ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX3llNvw-VlhMvmIofH9LrpKyGvC8avTxHl9na5PKJHgQ&oe=6B194CAC"
+   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZQuPWVnQZmYQ7kNvwEatR8T&_nc_oc=AdoKxgwC0HYmlnz5UyrinfP8hZ9ajOTBVIsTdpqDnslHludd7bSt11XBq2iDtWeJwKs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQLMmVqIzCRMBkhXxNh99jrpcbh43AKNoupEKN0koV0YnaKd45q6PeuJLyeMjcALnPwHO2hmMkz1&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV5jWHsYJvTQQ1G2-5G7qVuQTwKn4Bp1bypnsiPW5jlkQ&oe=6B1A65EC"
   }
  ]
 }
