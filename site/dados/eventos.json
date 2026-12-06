@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T18:02-03:00",
+ "gerado_em": "2026-12-06T06:03-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -16,7 +16,7 @@
   {
    "shopping": "Shopping Vila Olímpia",
    "url": "https://www.shoppingvilaolimpia.com.br/eventos/",
-   "status": "ok",
+   "status": "erro: HTTPError: HTTP Error 500: Internal Server Error",
    "eventos": 2
   },
   {
@@ -107,7 +107,7 @@
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 16
+   "eventos": 13
   },
   {
    "shopping": "Shopping Cidade Jardim",
@@ -155,7 +155,7 @@
    "shopping": "Sesc SP",
    "url": "https://www.sescsp.org.br/programacao/",
    "status": "erro: HTTPError: HTTP Error 403: Forbidden",
-   "eventos": 25
+   "eventos": 20
   }
  ],
  "eventos": [
@@ -742,33 +742,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/ateliepano.png"
   },
   {
-   "titulo": "Barulhos",
-   "resumo": "Com 28 patas furiosas Público: Adulto, Crianças, Diversas idades, Jovens, Pessoas idosas Categorias: Shows, Espetáculos e Performances Unidade: Sesc Consolação",
-   "inicio": "2026-11-07",
-   "fim": "2026-12-05",
-   "horario": "próxima sessão 7/11 às 11h",
-   "faixa_etaria": null,
-   "gratuito": false,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://www.sescsp.org.br/programacao/barulhos-4",
-   "natal": false,
-   "categorias": [
-    "Shows, Espetáculos e Performances"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "b823b945e2b1",
-   "shopping": "Sesc Consolação",
-   "bairro": "Consolação",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/barulhos-4",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/09/Helena_Wolfenson.png"
-  },
-  {
    "titulo": "Corpo brincante: brincadeiras e cantigas",
    "resumo": "Com Ossaiê e Blenda Souto Público: Crianças Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc 14 Bis",
    "inicio": "2026-11-07",
@@ -794,33 +767,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/corpo-brincante-brincadeiras-e-cantigas",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/cantigas.png"
-  },
-  {
-   "titulo": "MOVIOLA LAB",
-   "resumo": "com André Grynwask e Pri Argoud Público: Crianças, Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Santo Amaro",
-   "inicio": "2026-11-07",
-   "fim": "2026-12-05",
-   "horario": "próxima sessão 21/11 às 14h15",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "230f87f6bf0f",
-   "shopping": "Sesc Santo Amaro",
-   "bairro": "Santo Amaro",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/moviola-lab",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Moviolab_oficina_Divulgacao.jpg"
   },
   {
    "titulo": "Vila do Carrossel Encantado",
@@ -1325,33 +1271,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/64/0e/640e75d6-2949-48fd-9806-0ea0c3730a3b/hubimage__0x650_subsampling-2.png"
   },
   {
-   "titulo": "Vivência de Impressão 3D para as famílias",
-   "resumo": "com Bruno Fioreli Público: Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Vila Mariana",
-   "inicio": "2026-11-20",
-   "fim": "2026-12-05",
-   "horario": "próxima sessão 5/12 às 16h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "43663ecc3517",
-   "shopping": "Sesc Vila Mariana",
-   "bairro": "Vila Mariana",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/vivencia-de-impressao-3d-para-as-familias",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/modelagem_3d_BrunoFiorelliReis1_2026-07-30-20-52-15.jpeg"
-  },
-  {
    "titulo": "Mãos que brincam",
    "resumo": "com Coletivo Rua Brincante Público: Crianças Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc 24 de Maio",
    "inicio": "2026-11-21",
@@ -1454,141 +1373,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.shoppingitaquera.com.br/novidade/pintando-no-escuro-atelie-splash-uma-experiencia-criativa-e-luminosa-no-shopping-metro",
    "imagem": "https://www.shoppingitaquera.com.br/sites/metro-itaquera/files/shopping-media/Novidade/2026-12/2998.1_Enxoval_de_Pecas_Pintando_no_Escuro_Ita_Banner_app_1238x500.jpg"
-  },
-  {
-   "titulo": "Cidade-Brinquedo",
-   "resumo": "com Grupo Esparrama Público: Adulto, Crianças, Diversas idades, Jovens, Pessoas idosas Categorias: Shows, Espetáculos e Performances Atividade gratuita Unidade: Sesc Consolação",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "horario": "próxima sessão 5/12 às 18h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Shows, Espetáculos e Performances"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "227a25244899",
-   "shopping": "Sesc Consolação",
-   "bairro": "Consolação",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/cidade-brinquedo-14",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/11/Cidade-Brinquedo-FTSissyEiko.jpg"
-  },
-  {
-   "titulo": "Dudu Machado",
-   "resumo": "Palco Praça Gratuito Horários: 17h Atividade infantil",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "horario": "17h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "1ee5d7263d22",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#dudu-machado",
-   "imagem": null
-  },
-  {
-   "titulo": "Explorando a Natureza com as Mãos",
-   "resumo": "com Karolina dos Santos - Desvendando Libras Público: Crianças Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc Casa Verde",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "horario": "próxima sessão 5/12 às 12h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Encontros e Palestras"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "1fd08bdadf2b",
-   "shopping": "Sesc Casa Verde",
-   "bairro": "Casa Verde",
-   "regiao": "Zona Norte",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/explorando-a-natureza-com-as-maos-3",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/11/01_.png"
-  },
-  {
-   "titulo": "Fundação Bradesco",
-   "resumo": "Palco Praça Gratuito Horários: 19h Atividade infantil",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "horario": "19h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "f941cecfaf47",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#fundacao-bradesco",
-   "imagem": null
-  },
-  {
-   "titulo": "Giga Acústico",
-   "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-05",
-   "horario": "14h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "275369b1a573",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#giga-acustico",
-   "imagem": null
   },
   {
    "titulo": "Papai Noel",
@@ -2097,7 +1881,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MuupVPuVW1QQ7kNvwFoDAgN&_nc_oc=AdohYLBnufkB2OQETaAkcgtBmhECRm9Zcu7C1UgF0Vv2K_Ow7aR0xY3P2GVrBoJMDi0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQIzZJmnFrsQPl1MW53c1crHki9QiCfQmjpeGNO0UyZV43NGL7gc_5gSdZYwg4pMscOzT4LeFuIa&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWyTrdre8F7CHQjCxxDQYQg58eLcjorJdFbHn1I2HS5CA&oe=6B1A33EB"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MuupVPuVW1QQ7kNvwFoDAgN&_nc_oc=AdohYLBnufkB2OQETaAkcgtBmhECRm9Zcu7C1UgF0Vv2K_Ow7aR0xY3P2GVrBoJMDi0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=q7OfrWAWUoWHYbN54chrdw&_nc_tpa=Q5bMBQLKQI2-ulqwzK2jU_HjFR1572DbfuA7bPiNCbB1_V8WD-HBa57IcQeomSB-WMxncmThioQiw17r&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWyqQ08qYJ9wXaHAOZZw0aqYpYDZq8cCUesHVvkQcvhrw&oe=6B1AA46B"
   },
   {
    "titulo": "Cinematerna",
@@ -2172,7 +1956,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Ja6OztrqsucQ7kNvwGEYcOp&_nc_oc=Ado0rAVOoTiLfYm6WUDhvBVBJadKd_T8iXmzOwG3O3m_RLIZZR8rfnNLKiibwspQMm4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQL6B7hrwNDL0aUqKfKF-ZHJ-_ddFT56vEBqnvpfy-jialrGTFOfA8wntnoQXDgBFKwA8WriU7fD&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXyIZpfhYM7u3D7GWzB8ctudULfK1WS5UuWYyl6LvbI7g&oe=6B1A35F7"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Ja6OztrqsucQ7kNvwGEYcOp&_nc_oc=Ado0rAVOoTiLfYm6WUDhvBVBJadKd_T8iXmzOwG3O3m_RLIZZR8rfnNLKiibwspQMm4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=q7OfrWAWUoWHYbN54chrdw&_nc_tpa=Q5bMBQJwOYhp2qgS7_hi4I3KcDQbzwpx3_u00iuoZ3faYfMkz1bx-DCzdhZfDpArabigA1NFEb9Bh8Qu&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXANEMxxfFYmaI4gtj5upAj-H3bJiRvvbzFi8cx-Gy8RQ&oe=6B1AA677"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -2197,7 +1981,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IG4V-FDpnyMQ7kNvwHeTpTj&_nc_oc=AdrvwMXd2zlVd3JLRsF_QnAkVSi55lRuLF1lzpT_pajTEsGqGmROvYJ5eeKjQ0ffoT4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQJVF4G2tnuuu7KNYKYuORyHfen0e1TLC1NoMmRkOS_Fus269uMRYpO_tRh0mKedsHLbTfot7KWx&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXloXLPEnh8hEN5XhRKYPEqzmTlWNJyuA_MOnUAJzdJ9g&oe=6B1A4843"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IG4V-FDpnyMQ7kNvwHeTpTj&_nc_oc=AdrvwMXd2zlVd3JLRsF_QnAkVSi55lRuLF1lzpT_pajTEsGqGmROvYJ5eeKjQ0ffoT4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=q7OfrWAWUoWHYbN54chrdw&_nc_tpa=Q5bMBQKQXzQDYieVQrSYSFHqWFL-Hrmg2UxZjaCZYjP1lxrdGHNC7Bl4TZpKygcguTtO_KSGD-NaWCbr&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVDtKYqShCGfpqbbhvKLeEStnSkuKLHZHmDFpBy4XwfkQ&oe=6B1AB8C3"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -2222,7 +2006,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lXtv0KYQlooQ7kNvwEbsWUw&_nc_oc=Adrw6G6xgs5SSZRjMXMd1m8yvraP8NwIdj3s3o3TS3GZAZhPgVVFR1LQsHVmAGDa2Z0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQI_sm0z3iCQqdn_XnWWccrdk_1x1QpuAodfDOZcaOzJ07VDSZcG4PJP_f9PwBdgVtj0kV4AkT1A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVGHfunkLAFDQCBxaf_10rUwo2YavPB-roEbSQN_R96Hg&oe=6B1A4129"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lXtv0KYQlooQ7kNvwEbsWUw&_nc_oc=Adrw6G6xgs5SSZRjMXMd1m8yvraP8NwIdj3s3o3TS3GZAZhPgVVFR1LQsHVmAGDa2Z0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=q7OfrWAWUoWHYbN54chrdw&_nc_tpa=Q5bMBQKERUIUc4IVUIiq5zAMiNXXz-S1MlKeQejao97onBsvBG-6Heyoik1XtD03x_lkDm5fNY2V_57o&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWW0y1W6GGdTiDbksjGZnvsF41Wdy4pf22fewXyRf2iDA&oe=6B1AB1A9"
   },
   {
    "titulo": "Tem um passageiro muito especial chegando por aqui hoje",
@@ -2247,7 +2031,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/Df__lDul6HB/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=thys_0plb7YQ7kNvwEk4ICA&_nc_oc=AdrjmtHlpaypr2YcpoER1SRfWu_g_y83AecDHN-MNkKgEhZ2--Bca_BI9-Sd11SEesI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQJtxvN1i5tX4nHMoOR4vleukAlIlqZFYlLrJw04dgf2sPhiTLx84fWspDylkXWZT8ESwZWn9fli&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVavB3uRL7HJDNx0jsbUmUkybotgy7O8aHIs3cWBmJpgg&oe=6B1A39CF"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/920823913_18499187368108869_1759026874840678789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=thys_0plb7YQ7kNvwEk4ICA&_nc_oc=AdrjmtHlpaypr2YcpoER1SRfWu_g_y83AecDHN-MNkKgEhZ2--Bca_BI9-Sd11SEesI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=q7OfrWAWUoWHYbN54chrdw&_nc_tpa=Q5bMBQIs7BDrhHF_hYvrVKlyHatEyTJPqbSRCsi7RParfH1O8I-Zsc98soELoyJQOd5BaBpbi6EC_BSG&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUd5mbKfzCqCrth9dDSJCsggtAt7rIPq8P1ZNpexF4J9g&oe=6B1AAA4F"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
@@ -2322,7 +2106,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgAcwQ8F7sy/",
-   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZQuPWVnQZmYQ7kNvwEatR8T&_nc_oc=AdoKxgwC0HYmlnz5UyrinfP8hZ9ajOTBVIsTdpqDnslHludd7bSt11XBq2iDtWeJwKs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lec0AvBCBWRPN4SEh2x7PQ&_nc_tpa=Q5bMBQLMmVqIzCRMBkhXxNh99jrpcbh43AKNoupEKN0koV0YnaKd45q6PeuJLyeMjcALnPwHO2hmMkz1&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV5jWHsYJvTQQ1G2-5G7qVuQTwKn4Bp1bypnsiPW5jlkQ&oe=6B1A65EC"
+   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZQuPWVnQZmYQ7kNvwEatR8T&_nc_oc=AdoKxgwC0HYmlnz5UyrinfP8hZ9ajOTBVIsTdpqDnslHludd7bSt11XBq2iDtWeJwKs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=q7OfrWAWUoWHYbN54chrdw&_nc_tpa=Q5bMBQI_-ZQsZBEslGg5LTxO-5af3fjFtyzxgqew2GDVc9UtI-9UUiHXK3WNYQLVjyyYIomKnZQbqqEb&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW5hR0d-kCAe0eI2Mdf8TD1o-uRv9gZUBOztoleb2hg4Q&oe=6B1A9E2C"
   }
  ]
 }
