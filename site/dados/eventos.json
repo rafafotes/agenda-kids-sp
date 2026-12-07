@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T18:02-03:00",
+ "gerado_em": "2026-12-07T06:03-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -11,7 +11,7 @@
    "shopping": "Shopping Anália Franco",
    "url": "https://www.shoppinganaliafranco.com.br/eventos/",
    "status": "ok",
-   "eventos": 5
+   "eventos": 3
   },
   {
    "shopping": "Shopping Vila Olímpia",
@@ -107,7 +107,7 @@
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 13
+   "eventos": 11
   },
   {
    "shopping": "Shopping Cidade Jardim",
@@ -155,7 +155,7 @@
    "shopping": "Sesc SP",
    "url": "https://www.sescsp.org.br/programacao/",
    "status": "erro: HTTPError: HTTP Error 403: Forbidden",
-   "eventos": 20
+   "eventos": 16
   }
  ],
  "eventos": [
@@ -397,33 +397,6 @@
    "imagem": "https://shoppings.jhsfstatic.com/assets/FASHION_WEEKEND_KIDS_ACONTECE_700x500px_2_a72c1da2ca.webp"
   },
   {
-   "titulo": "Human Bodies – Maravilhas do Corpo Humano",
-   "resumo": "Explore os mistérios da anatomia humana em uma experiência que une ciência, educação e arte. A exposição apresenta corpos reais preservados pela técnica de plastinação, permitindo observar de perto músculos, órgãos e sistemas do corpo humano com riqueza de detalhes. 📅 A partir de 01/10 ⏱️Horário de Funcionamento…",
-   "inicio": "2026-09-23",
-   "fim": "2026-12-06",
-   "horario": "das 14h às 21h",
-   "faixa_etaria": "Livre",
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://feverup.com/m/754128",
-   "natal": false,
-   "categorias": [
-    "Exposição"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "8cb91728c4e0",
-   "shopping": "Shopping Anália Franco",
-   "bairro": "Anália Franco",
-   "regiao": "Zona Leste",
-   "fonte": "Shopping Anália Franco",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/20/5d/205d2b53-5e07-4c0f-a11c-626d0e401d55/hubimage__0x650_subsampling-2.webp"
-  },
-  {
    "titulo": "Nacional Kart",
    "resumo": "Nacional Kart | Tietê Plaza 23/10 sex. 23/10 a 31/03 Nacional Kart Acelere a diversão no Tietê Plaza! Prepare-se para viver uma experiência cheia de adrenalina e velocidade! O Tietê Plaza recebe o Nacional Kart , a primeira pista de kart indoor da região Noroeste de São Paulo, trazendo uma nova opção de lazer para os…",
    "inicio": "2026-10-23",
@@ -636,60 +609,6 @@
    "imagem": "https://shoppingcidadesp.com.br/wp-content/uploads/2026/11/cupom_rodagigante.jpg"
   },
   {
-   "titulo": "Seres encantados e assombrados em papelão",
-   "resumo": "Com a equipe de educadores de Tecnologias e Artes Público: Crianças, Jovens Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Avenida Paulista",
-   "inicio": "2026-11-05",
-   "fim": "2026-12-06",
-   "horario": "próxima sessão 6/12 às 12h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "7086b179c3b7",
-   "shopping": "Sesc Avenida Paulista",
-   "bairro": "Bela Vista",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/seres-encantados-e-assombrados-em-papelao",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/09/Azul_e_Dourado_Moderno_Festa_de_Aniversario_com_Colagem_Convite_Virtual_2026-09-01-17-37-56.png"
-  },
-  {
-   "titulo": "TÈTÈRÈGÚN: estação de escuta da criança",
-   "resumo": "Com Onilé Produções Público: Diversas idades Categorias: Encontros e Palestras Atividade gratuita Unidade: Sesc Bom Retiro",
-   "inicio": "2026-11-05",
-   "fim": "2026-12-06",
-   "horario": "próxima sessão 12/11 às 13h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Encontros e Palestras"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "d4034eab9539",
-   "shopping": "Sesc Bom Retiro",
-   "bairro": "Bom Retiro",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/teteregun-estacao-de-escuta-da-crianca",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/09/TETEREGUN-capa.jpg"
-  },
-  {
    "titulo": "Uma Coisa Puxa a Outra - Brinquedos Voadores",
    "resumo": "com educadores do Curumim Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Pompeia",
    "inicio": "2026-11-05",
@@ -715,33 +634,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/uma-coisa-puxa-a-outra-brinquedos-voadores",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Sem-titulo-2.png"
-  },
-  {
-   "titulo": "Arte Brasileira em Feltragem a Seco",
-   "resumo": "Com Guta Moraes Público: Adulto, Crianças, Diversas idades, Jovens, Pessoas idosas Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Avenida Paulista",
-   "inicio": "2026-11-07",
-   "fim": "2026-12-06",
-   "horario": "próxima sessão 8/11 às 16h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "997000636fbb",
-   "shopping": "Sesc Avenida Paulista",
-   "bairro": "Bela Vista",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/arte-brasileira-em-feltragem-a-seco",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/WhatsApp_Image_2026_08_28_at_15.22.27_2026-08-30-15-52-13.png"
   },
   {
    "titulo": "Ateliê Criativo",
@@ -903,33 +795,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.shoppingvilaolimpia.com.br/eventos/urovlczida-natal-no-bosque/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/c4/1c/c41c3312-5e82-4ed2-b116-1208da4513e5/hubimage__0x650_subsampling-2.webp"
-  },
-  {
-   "titulo": "Oficina Solidária de Natal",
-   "resumo": "Dois bonecos de neve. Um deles tem uma missão especial! ☃️❤️ De 11 de novembro a 6 de dezembro, os pequenos poderão colocar a criatividade em prática na Oficina Solidária de Natal. A brincadeira começa com a criação de dois bonecos de neve feitos com meia: um para levar para casa e outro para ser doado pelo Papai Noel…",
-   "inicio": "2026-11-08",
-   "fim": "2026-12-06",
-   "horario": "das 14h às 22h",
-   "faixa_etaria": "+3 anos",
-   "gratuito": true,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://bileto.sympla.com.br/event/129744",
-   "natal": true,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "d279d3bddbdf",
-   "shopping": "Shopping Anália Franco",
-   "bairro": "Anália Franco",
-   "regiao": "Zona Leste",
-   "fonte": "Shopping Anália Franco",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/eventos/3gg1agadlh-oficina-solidaria-de-natal/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/94/4e/944eec43-a065-4114-a13f-7c9df03a7857/hubimage__0x650_subsampling-2.png"
   },
   {
    "titulo": "Natal de Ouro - 50 anos para celebrar!",
@@ -1354,33 +1219,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Fotos-para-Portal-26.png"
   },
   {
-   "titulo": "IBEJADA",
-   "resumo": "com Núcleo Ajeum Público: Crianças, Diversas idades Categorias: Shows, Espetáculos e Performances Atividade gratuita Unidade: Sesc Pompeia",
-   "inicio": "2026-11-28",
-   "fim": "2026-12-06",
-   "horario": "próxima sessão 6/12 às 12h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Shows, Espetáculos e Performances"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "b49af748148e",
-   "shopping": "Sesc Pompeia",
-   "bairro": "Pompeia",
-   "regiao": "Zona Oeste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/ibejada-6",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Ibejada-CRD-Foto-de-Sergio-Fernandes-40.jpg"
-  },
-  {
    "titulo": "Café com o Noel",
    "resumo": "Café com o Noel Que tal começar a manhã em clima de Natal? O Shopping Frei Caneca convida os pequenos para uma experiência especial ao lado do Noel! Nos dias 05 e 12 de dezembro , crianças de 4 a 12 anos poderão participar de um delicioso café da manhã próximo ao trono do Papai Noel, em um momento recheado de magia…",
    "inicio": "2026-12-03",
@@ -1482,60 +1320,6 @@
    "fonte": "Open Mall The Square",
    "tipo_local": "Shopping",
    "url": "https://openmallthesquare.com.br/eventos-nova/#trio-meio-de-campo",
-   "imagem": null
-  },
-  {
-   "titulo": "Lia Lira",
-   "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
-   "inicio": "2026-12-06",
-   "fim": "2026-12-06",
-   "horario": "14h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "53b0ddc53bbd",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#lia-lira",
-   "imagem": null
-  },
-  {
-   "titulo": "Old Chevy",
-   "resumo": "Palco Praça Gratuito Horários: 17h Atividade infantil",
-   "inicio": "2026-12-06",
-   "fim": "2026-12-06",
-   "horario": "17h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "888d0a3f4235",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#old-chevy",
    "imagem": null
   },
   {
@@ -1937,7 +1721,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MuupVPuVW1QQ7kNvwFoDAgN&_nc_oc=AdohYLBnufkB2OQETaAkcgtBmhECRm9Zcu7C1UgF0Vv2K_Ow7aR0xY3P2GVrBoJMDi0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=k9OJSojnGicFHN6-VKrJbQ&_nc_tpa=Q5bMBQKHkOk-zVSue9JVh2cf44x2wy0SSLodZfm8TAYx_bBslYC0sZUN6YEOSUXiRKRuWidZNLQv8YIQ&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQXdkHVtY4I7-RnMm_5RJG3_uhk_M71W8u9oYP-hpvZ8pQ&oe=6B1B856B"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MuupVPuVW1QQ7kNvwFoDAgN&_nc_oc=AdohYLBnufkB2OQETaAkcgtBmhECRm9Zcu7C1UgF0Vv2K_Ow7aR0xY3P2GVrBoJMDi0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=JzInke0WEl-Ifd6YJhQG9g&_nc_tpa=Q5bMBQIyR5VO0ukmLxeWOmXKI0SSQ23s96KR7bwTlB74FYzfFXDpLFp43f_mI4R50yuIStm2HYSztFdU&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQXkbTdeTVCUlUkaVCC66p8nTdTHDvBeGmfzwtaoMkCTMw&oe=6B1BF5EB"
   },
   {
    "titulo": "Cinematerna",
@@ -2012,7 +1796,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Ja6OztrqsucQ7kNvwGEYcOp&_nc_oc=Ado0rAVOoTiLfYm6WUDhvBVBJadKd_T8iXmzOwG3O3m_RLIZZR8rfnNLKiibwspQMm4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=k9OJSojnGicFHN6-VKrJbQ&_nc_tpa=Q5bMBQLx3sZ2OQkyYwbKRXxtn5Znz5Rn2MBbQh-drvPkUpmXMmOCm9KVYdRsd4Vdi02eHHICLatM3rq5&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQX6Xi-d_WUgb5Xhx9HO8NZUGgGgA_1cMBfb-65RCy4DUQ&oe=6B1B8777"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Ja6OztrqsucQ7kNvwGEYcOp&_nc_oc=Ado0rAVOoTiLfYm6WUDhvBVBJadKd_T8iXmzOwG3O3m_RLIZZR8rfnNLKiibwspQMm4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=JzInke0WEl-Ifd6YJhQG9g&_nc_tpa=Q5bMBQKyyOvSTRRLWW6Zq1hFxWvDoWoaxPZWgY_ou2S3rQp3O9Ol52iGsQ052bJ6Ml3yYGhB__z0YQCs&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQV0aVxhc6wrq_IAYMW2MrRswHmxasQA3sYHOuGMbzwVcw&oe=6B1BF7F7"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -2037,7 +1821,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IG4V-FDpnyMQ7kNvwHeTpTj&_nc_oc=AdrvwMXd2zlVd3JLRsF_QnAkVSi55lRuLF1lzpT_pajTEsGqGmROvYJ5eeKjQ0ffoT4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=k9OJSojnGicFHN6-VKrJbQ&_nc_tpa=Q5bMBQL9TAc7-BxpNCpZhQ7ESHh-xiyTIiXK9g8hNEBJchTIQeskxbYFo0Wj-rzNxOhmvUFJ4aRqhIYS&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX_fccrZ3C2F4FcqwXPfWV1T84mkDsOH9Hi2paBqfn1Qw&oe=6B1B99C3"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IG4V-FDpnyMQ7kNvwHeTpTj&_nc_oc=AdrvwMXd2zlVd3JLRsF_QnAkVSi55lRuLF1lzpT_pajTEsGqGmROvYJ5eeKjQ0ffoT4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=JzInke0WEl-Ifd6YJhQG9g&_nc_tpa=Q5bMBQLqVD9mveNuQKIujBo_R9ndDoK045waTfkE8xauyeWPN9gFJyQs0y1EP-IlZ-jHSTVxV3LBOq3_&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUhyeMGYe6cHBFx6oGsqk_HWR962Ucn44-tulyBH7VwTg&oe=6B1C0A43"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -2062,7 +1846,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rY93cGwHfbQQ7kNvwEjF_l3&_nc_oc=Adp8vsQfmQgW4k_TnD16hFTVxDiCU7wj9-4kPfFksOOcwrTHPPjMh10w2DHNAaaYB0E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=k9OJSojnGicFHN6-VKrJbQ&_nc_tpa=Q5bMBQIhZRdRVQZKCDIN5Gamo5aoE0iqWArVMBpaS3uwxF86LFtBcLujZk9PP3NDi-O55vN13H5ddBet&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV734_4F9Sc7f2Bw_Qr3RxWtOyFXPhwkBhzAhc0d0JmOw&oe=6B1B92A9"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rY93cGwHfbQQ7kNvwEjF_l3&_nc_oc=Adp8vsQfmQgW4k_TnD16hFTVxDiCU7wj9-4kPfFksOOcwrTHPPjMh10w2DHNAaaYB0E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=JzInke0WEl-Ifd6YJhQG9g&_nc_tpa=Q5bMBQJ7y9UJqGkCKXZyDz8Bg7dNAVmdM_Ope_OUOR5cdI1ro9ANaEFoTJfGLGs-9qV29jJfqvc3V6Iv&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVYf2gaJ7NlDOTxHifhddd7AuN63hQ6LVycpgdKU2q9mw&oe=6B1C0329"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
@@ -2137,7 +1921,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgAcwQ8F7sy/",
-   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZQuPWVnQZmYQ7kNvwEatR8T&_nc_oc=AdoKxgwC0HYmlnz5UyrinfP8hZ9ajOTBVIsTdpqDnslHludd7bSt11XBq2iDtWeJwKs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=k9OJSojnGicFHN6-VKrJbQ&_nc_tpa=Q5bMBQJSuezK9PTKxL9EGVXmLqGTVJHff1BmJUiqBPtGZpMZNbObk2UBO8GABl0GbisqnVqJLGEabuAK&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX1eN0TjO0l5ECyEYLQKszhbKlW8DC7QKSNt60Lwou1AQ&oe=6B1BB76C"
+   "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/919398784_18499221934108869_390165213436694499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZQuPWVnQZmYQ7kNvwEatR8T&_nc_oc=AdoKxgwC0HYmlnz5UyrinfP8hZ9ajOTBVIsTdpqDnslHludd7bSt11XBq2iDtWeJwKs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=JzInke0WEl-Ifd6YJhQG9g&_nc_tpa=Q5bMBQIvjv0U_k8EZRq03nX_Uj_2cKjvMsXoI9GBjhBIPzgasPZ1G3ZZ_D_3Nm24R5hw9-KpyXxOIN7k&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWKYYnuDDp9j8uXgv-vtjfbBxxS4pocZjXFNd9vjHkDyA&oe=6B1BEFAC"
   }
  ]
 }
