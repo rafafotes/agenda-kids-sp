@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T06:03-03:00",
+ "gerado_em": "2026-12-09T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -16,7 +16,7 @@
   {
    "shopping": "Shopping Vila Olímpia",
    "url": "https://www.shoppingvilaolimpia.com.br/eventos/",
-   "status": "erro: HTTPError: HTTP Error 500: Internal Server Error",
+   "status": "ok",
    "eventos": 4
   },
   {
@@ -414,13 +414,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "936026f6e48e",
+   "id": "8cb91728c4e0",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/20/5d/205d2b53-5e07-4c0f-a11c-626d0e401d55/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -891,13 +891,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "52cea71d9626",
+   "id": "5e9ad836faf9",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/dim8nzgpnx-carrossel-do-analia/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/dim8nzgpnx-carrossel-do-analia/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/30/01/30018bb9-0d89-4897-89ba-b1314f51b36b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -918,13 +918,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "dfed3f04ff06",
+   "id": "5befef14cae3",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/roa5zkqp6b-fotos-com-o-papai-noel/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/roa5zkqp6b-fotos-com-o-papai-noel/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/f4/99/f49904a6-9e5e-4286-881d-894d7f509d90/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -945,13 +945,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "69dfbdab00d3",
+   "id": "693e4f68a95f",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/tgodyan9fh-teatrinho-de-natal/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/tgodyan9fh-teatrinho-de-natal/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/66/42/66424d84-26b0-44a8-9b81-7b54c9b56152/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -1250,7 +1250,7 @@
    "resumo": "Cantatas de Natal | Tietê Plaza 01/12 ter. 01/12 a 15/12 Cantatas de Natal Cantatas de Natal As tradicionais Cantatas de Natal do Tietê Plaza prometem emocionar visitantes de todas as idades com apresentações repletas de música, alegria e espírito natalino. Escolas, corais e grupos convidados darão vida a uma…",
    "inicio": "2026-12-01",
    "fim": "2026-12-15",
-   "horario": "19h, 15h",
+   "horario": "19h",
    "faixa_etaria": null,
    "gratuito": null,
    "agendamento": false,
@@ -1319,33 +1319,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.shoppingitaquera.com.br/novidade/pintando-no-escuro-atelie-splash-uma-experiencia-criativa-e-luminosa-no-shopping-metro",
    "imagem": "https://www.shoppingitaquera.com.br/sites/metro-itaquera/files/shopping-media/Novidade/2026-12/2998.1_Enxoval_de_Pecas_Pintando_no_Escuro_Ita_Banner_app_1238x500.jpg"
-  },
-  {
-   "titulo": "Trio Meio de Campo",
-   "resumo": "Palco Praça Gratuito Horários: 20h, 14h Atividade infantil",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-19",
-   "horario": "20h, 14h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "a95045e7ffcb",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#trio-meio-de-campo",
-   "imagem": null
   },
   {
    "titulo": "Gaby Cunha",
@@ -1564,6 +1537,33 @@
    "imagem": null
   },
   {
+   "titulo": "Trio Meio de Campo",
+   "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
+   "inicio": "2026-12-19",
+   "fim": "2026-12-19",
+   "horario": "14h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "a95045e7ffcb",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#trio-meio-de-campo",
+   "imagem": null
+  },
+  {
    "titulo": "Garçons Cantores",
    "resumo": "Palco Praça Gratuito Horários: 17h Atividade infantil",
    "inicio": "2026-12-20",
@@ -1771,7 +1771,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RwCdz__EmkwQ7kNvwEqqiFD&_nc_oc=AdpJSPXKNGYQQpDXzqiaF2gkzNS72NKbLLn6PxsCaruStyoiVaCutmEr-cJz3j3UH5U&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=dVBb1X694rukSCGqIPB9lw&_nc_tpa=Q5bMBQJATjYAgKWpc9wz2d_dv_Gw9j5oowHo6k51iCa42n0_xdbJDhNpgW2-7X-R_AemU5evrSUcsLdo&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQXeeT1qddFcKrWnDy2TL1eLfTxI8hb1fNoEl3Ixn57i7A&oe=6B1E98EB"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RwCdz__EmkwQ7kNvwEqqiFD&_nc_oc=AdpJSPXKNGYQQpDXzqiaF2gkzNS72NKbLLn6PxsCaruStyoiVaCutmEr-cJz3j3UH5U&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQIHpuWROJ51oRECcZ6951bzGiocpCzV1Q0fGhKS4xsxLKenwLupDzj_rAflaRrgpduUypeWpzVP&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWXnMTwU6QABhiDrjCfSWL7pXm4UbZb3BtOTOH2W70xsg&oe=6B1F79EB"
   },
   {
    "titulo": "Cinematerna",
@@ -1846,7 +1846,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=whW54Vu8T0kQ7kNvwEZuT2O&_nc_oc=AdqRsL6Zxt95ARFHr0U9sFhR2E47AQ1u5vA-E7x45WA4FJ1U-hfFr5A5JFksR6VhDLU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=dVBb1X694rukSCGqIPB9lw&_nc_tpa=Q5bMBQKK_cf-uQEWzKHPRKO9Gpvhf1FsDmCSuHjP_RkzGZtWVuObNVqy8vRdnPRP1wOCsztLsFeIEt1K&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUyZIzveAi8KEcMAyalY5GrVhPZU7AxnXovAfxVL7_zCw&oe=6B1E9AF7"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=whW54Vu8T0kQ7kNvwEZuT2O&_nc_oc=AdqRsL6Zxt95ARFHr0U9sFhR2E47AQ1u5vA-E7x45WA4FJ1U-hfFr5A5JFksR6VhDLU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQLX_vkqc0bprUUYkoHH5MZTU3gIkjH7c250ZehZ1i9rSXe5Xbgw3EIKcp8Z7gxrOIQgDLk22WT8&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUa2JR_sl0NVuzR0RymJrxUKqnL-qzKFo0hGb-GZtMtqQ&oe=6B1F7BF7"
   },
   {
    "titulo": "Parece que a lista de presentes do Papai Noel não para de crescer",
@@ -1871,7 +1871,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgqCWcKJaWD/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=onlA7w5eJNIQ7kNvwHSYZXN&_nc_oc=AdpImBvAYKpj_K4aefUuFO96r3lYh8h8LWtzzXFdc0iNZbcFLYQvxAJvKGs0haIZFYg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=dVBb1X694rukSCGqIPB9lw&_nc_tpa=Q5bMBQIoQ98Nhg1YVmToBysnQElbaTmtJfQu_cOUp4SmWFnULh_seuauuqYL4dN3-CLAdCYl9LKo7Ihq&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWnxEkv-ffP8PTXy6F2S43WkcK0KJOnrn8gHe7jP2F5aw&oe=6B1E794D"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=onlA7w5eJNIQ7kNvwHSYZXN&_nc_oc=AdpImBvAYKpj_K4aefUuFO96r3lYh8h8LWtzzXFdc0iNZbcFLYQvxAJvKGs0haIZFYg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQLKwQCv7WANGXAfWICSO6KGvikTtYjAIzxY6fsX3btNg_O70Cd9uBxHg1NKcFzUUlK8ZJE2jB2_&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQU7PMSe1p8xTREQytJmHmSght1tqkKh8i_ATAY8dLmbEw&oe=6B1F928D"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -1896,7 +1896,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mlqw_3Zsz9EQ7kNvwEJE5_N&_nc_oc=AdqScTreWEdagHP_Vxk4A5mRFzJloee6iumYx7B9dnvi-7h4_uTTaMFesluI_ksMB7M&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=dVBb1X694rukSCGqIPB9lw&_nc_tpa=Q5bMBQIQAf2YygJd7qtJTHuXfFd7Ax1lHh4nj8brrZxdNdJ_MhDkd6h9RpZvLGzV7-IJK7BQPEr7rfKu&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXM0G07yXlloyKCI3ouaNal8zxzi4bZbcKf7JZGaWr9cw&oe=6B1EAD43"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mlqw_3Zsz9EQ7kNvwEJE5_N&_nc_oc=AdqScTreWEdagHP_Vxk4A5mRFzJloee6iumYx7B9dnvi-7h4_uTTaMFesluI_ksMB7M&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQJxwUoWpiFdbe1jBeXMmRtiVhskyJwJxMyj1ggmf1wcq0vGW75hc_5cToAxH-ETT45kLFhbvQqi&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXVEgK5sxmD2f5cOEkTS6n5sSmlCJpm9gVDzmWDiSYNXQ&oe=6B1F8E43"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -1921,7 +1921,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rY93cGwHfbQQ7kNvwEjF_l3&_nc_oc=Adp8vsQfmQgW4k_TnD16hFTVxDiCU7wj9-4kPfFksOOcwrTHPPjMh10w2DHNAaaYB0E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=dVBb1X694rukSCGqIPB9lw&_nc_tpa=Q5bMBQI9zMswNyr-aW1sl87EDmsPblDEPtnUASBZG8rbRW8PUt3dePCqeoYJEV5ye_auaqvySQwkwYn5&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW1wj8PykpaM3dSewXP4ifSdLo5RKOSQSpgMEeK0IgB6g&oe=6B1EA629"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OIWc5OwdZfwQ7kNvwF9i8by&_nc_oc=Ado3JIE9SrtVM3039VzQz01j-bsdMmgwlblUCqbXgvg1bOaB6JwsUVSuBTPqabRE8fM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQJTtk0rBoSBdFFmGqBjdjNNZQrkW_29YCQHM-x7sEBKC9OpO5B3p_FW6p_j9E8RUpcnmNzIcopB&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVxc6xQWloI_ghdpeW1rT3EavBiIG9w7pKtpkzGVA9L6g&oe=6B1F8729"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
