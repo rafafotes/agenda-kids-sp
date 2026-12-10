@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T18:02-03:00",
+ "gerado_em": "2026-12-10T06:03-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -204,13 +204,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "add0858f046e",
+   "id": "6ffe604a9d31",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
+   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/12/2d/122df6c7-2d3d-4958-ac17-554ced8d647f/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -1024,13 +1024,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "c9785f089446",
+   "id": "ad83cd485bad",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/sh4a8jvs0i-natal-2026/",
+   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/sh4a8jvs0i-natal-2026/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/6a/77/6a775aa2-0773-47f2-9945-914fd684073b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -1127,13 +1127,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "84625879fa03",
+   "id": "258307dbce4b",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/etdsmqtqfm-encontro-com-o-papai-noel/",
+   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/etdsmqtqfm-encontro-com-o-papai-noel/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/7b/d4/7bd414f4-afd8-4897-8149-7a808a98a811/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -1154,13 +1154,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "dac316b53263",
+   "id": "f4a3b1949735",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/rep7gbx5lw-o-quebra-nozes-apresentacoes-especiais/",
+   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/rep7gbx5lw-o-quebra-nozes-apresentacoes-especiais/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/2c/45/2c4538de-67cf-43e6-ab1a-e7f4c719fb0a/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -1182,13 +1182,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "6d78b377c83b",
+   "id": "7bafea7f72d1",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/faqdet7ayw-oficina-de-cartinhas/",
+   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/faqdet7ayw-oficina-de-cartinhas/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/76/cd/76cd4241-6e13-485e-bd1c-437d88e2ddf1/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -1209,13 +1209,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "a0f2e1cf257f",
+   "id": "afeb36a099b7",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/gaul4l4qwh-parquinho-de-natal/",
+   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/gaul4l4qwh-parquinho-de-natal/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/64/0e/640e75d6-2949-48fd-9806-0ea0c3730a3b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -1771,7 +1771,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgI2yhrNyRx/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RwCdz__EmkwQ7kNvwEqqiFD&_nc_oc=AdpJSPXKNGYQQpDXzqiaF2gkzNS72NKbLLn6PxsCaruStyoiVaCutmEr-cJz3j3UH5U&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQIHpuWROJ51oRECcZ6951bzGiocpCzV1Q0fGhKS4xsxLKenwLupDzj_rAflaRrgpduUypeWpzVP&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWXnMTwU6QABhiDrjCfSWL7pXm4UbZb3BtOTOH2W70xsg&oe=6B1F79EB"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928403877_18499842025108869_6398433005302032779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RwCdz__EmkwQ7kNvwEqqiFD&_nc_oc=AdpJSPXKNGYQQpDXzqiaF2gkzNS72NKbLLn6PxsCaruStyoiVaCutmEr-cJz3j3UH5U&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=vkpflnt3DmRvd58lM-6ejg&_nc_tpa=Q5bMBQKFyJNisn_LPKwwytdr82FiK1bnznCmR65RFf2N9LiuPtjDbDGURM1g2AVf1gCURt1zjz_SDrCt&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVV0botXZO3seGOuNbUzhYrN1rlFZcEuUuKjvwkZ6KjxQ&oe=6B1FEA6B"
   },
   {
    "titulo": "Cinematerna",
@@ -1846,7 +1846,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=whW54Vu8T0kQ7kNvwEZuT2O&_nc_oc=AdqRsL6Zxt95ARFHr0U9sFhR2E47AQ1u5vA-E7x45WA4FJ1U-hfFr5A5JFksR6VhDLU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQLX_vkqc0bprUUYkoHH5MZTU3gIkjH7c250ZehZ1i9rSXe5Xbgw3EIKcp8Z7gxrOIQgDLk22WT8&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUa2JR_sl0NVuzR0RymJrxUKqnL-qzKFo0hGb-GZtMtqQ&oe=6B1F7BF7"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=whW54Vu8T0kQ7kNvwEZuT2O&_nc_oc=AdqRsL6Zxt95ARFHr0U9sFhR2E47AQ1u5vA-E7x45WA4FJ1U-hfFr5A5JFksR6VhDLU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=vkpflnt3DmRvd58lM-6ejg&_nc_tpa=Q5bMBQL0wdiI48ngLFBqdBWI9kY6Tcefu4DLuSnt4stA_E-384s3eVVHYKR4n3rKkVtK2eWja0b8TH0Z&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXDI1BWkFCej2v2PaZ_p4jhMBgiHTQ_uDyR0OD6I99Vmw&oe=6B1FEC77"
   },
   {
    "titulo": "Parece que a lista de presentes do Papai Noel não para de crescer",
@@ -1871,7 +1871,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgqCWcKJaWD/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=onlA7w5eJNIQ7kNvwHSYZXN&_nc_oc=AdpImBvAYKpj_K4aefUuFO96r3lYh8h8LWtzzXFdc0iNZbcFLYQvxAJvKGs0haIZFYg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQLKwQCv7WANGXAfWICSO6KGvikTtYjAIzxY6fsX3btNg_O70Cd9uBxHg1NKcFzUUlK8ZJE2jB2_&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQU7PMSe1p8xTREQytJmHmSght1tqkKh8i_ATAY8dLmbEw&oe=6B1F928D"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=onlA7w5eJNIQ7kNvwHSYZXN&_nc_oc=AdpImBvAYKpj_K4aefUuFO96r3lYh8h8LWtzzXFdc0iNZbcFLYQvxAJvKGs0haIZFYg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=vkpflnt3DmRvd58lM-6ejg&_nc_tpa=Q5bMBQLYkCm0qpSHGity7EzguDZWeIg9mbiED-3e95158yOYnHu_scxwEtXtO-h0QlGU5ZM1fBx3doo2&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUXO86mZO_7QKhE-TtbqHBgCZN196fvhYvUnAmLXxCXsQ&oe=6B1FCACD"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -1896,7 +1896,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mlqw_3Zsz9EQ7kNvwEJE5_N&_nc_oc=AdqScTreWEdagHP_Vxk4A5mRFzJloee6iumYx7B9dnvi-7h4_uTTaMFesluI_ksMB7M&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQJxwUoWpiFdbe1jBeXMmRtiVhskyJwJxMyj1ggmf1wcq0vGW75hc_5cToAxH-ETT45kLFhbvQqi&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXVEgK5sxmD2f5cOEkTS6n5sSmlCJpm9gVDzmWDiSYNXQ&oe=6B1F8E43"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mlqw_3Zsz9EQ7kNvwEJE5_N&_nc_oc=AdqScTreWEdagHP_Vxk4A5mRFzJloee6iumYx7B9dnvi-7h4_uTTaMFesluI_ksMB7M&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=vkpflnt3DmRvd58lM-6ejg&_nc_tpa=Q5bMBQLnIcixv4dkQK4wBvoKlzJqnUFi4Qs3swNq-M7-Xxaf82FH8hDKWDV-EoDmxULciaxlP_YiJ7Q4&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXisDRP5DG-hlmWPnRHgD61fMXsTyb8JAfOkurkRcOnhA&oe=6B1FFEC3"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -1921,7 +1921,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OIWc5OwdZfwQ7kNvwF9i8by&_nc_oc=Ado3JIE9SrtVM3039VzQz01j-bsdMmgwlblUCqbXgvg1bOaB6JwsUVSuBTPqabRE8fM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=fOpBCLfnh0f-a858inyEXg&_nc_tpa=Q5bMBQJTtk0rBoSBdFFmGqBjdjNNZQrkW_29YCQHM-x7sEBKC9OpO5B3p_FW6p_j9E8RUpcnmNzIcopB&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVxc6xQWloI_ghdpeW1rT3EavBiIG9w7pKtpkzGVA9L6g&oe=6B1F8729"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OIWc5OwdZfwQ7kNvwF9i8by&_nc_oc=Ado3JIE9SrtVM3039VzQz01j-bsdMmgwlblUCqbXgvg1bOaB6JwsUVSuBTPqabRE8fM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=vkpflnt3DmRvd58lM-6ejg&_nc_tpa=Q5bMBQKu9-zmOrlapxZhWo2k7OvgulNYTy7k3crNymr-UH4sP22b5BNjDj_A-41cM-n_pTYHLvS8Knxn&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWqwC64WJ57tf2E-Veu2KO1FJEyIPFY9oXt_hb-V2uSNA&oe=6B1FF7A9"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
