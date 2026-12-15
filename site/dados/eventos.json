@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T06:02-03:00",
+ "gerado_em": "2026-12-15T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -47,7 +47,7 @@
    "shopping": "Shopping Ibirapuera",
    "url": "https://ibirapuera.com.br/acontece-2025/",
    "status": "ok",
-   "eventos": 0
+   "eventos": 1
   },
   {
    "shopping": "Bourbon Shopping São Paulo",
@@ -71,7 +71,7 @@
    "shopping": "Shopping Cidade São Paulo",
    "url": "https://shoppingcidadesp.com.br/eventos/",
    "status": "ok",
-   "eventos": 3
+   "eventos": 4
   },
   {
    "shopping": "Villa Romana Shopping",
@@ -1506,6 +1506,31 @@
    "imagem": "https://tieteplaza.com.br/wp-content/uploads/2025/08/Site_Arena-Star-Laser_Acontece_780x1146.jpg"
   },
   {
+   "titulo": "Expedição Kids - Evento de Férias",
+   "resumo": "Expedição Kids - Evento de Férias - Ibirapuera Expedição Kids – Evento de Férias De 8 a 31 de janeiro de 2027 , o Ibirapuera Shopping traz uma novidade especial para as férias para as crianças de 03 a 10 anos: a Expedição Kids, uma atração inédita e gratuita que convida as crianças a embarcarem em uma jornada repleta…",
+   "inicio": "2027-01-02",
+   "fim": "2027-01-31",
+   "horario": "das 13h às 19h",
+   "faixa_etaria": "03 a 10 anos",
+   "gratuito": true,
+   "agendamento": true,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "d6977856a7c6",
+   "shopping": "Shopping Ibirapuera",
+   "bairro": "Moema",
+   "regiao": "Zona Sul",
+   "fonte": "Shopping Ibirapuera",
+   "tipo_local": "Shopping",
+   "url": "https://ibirapuera.com.br/novidades/expedicao-kids-evento-de-ferias/",
+   "imagem": "https://ibirapuera.com.br/wp-content/uploads/2026/12/Ibirapuera_Expedicao_Kids_Banner_Site_Novidades_1920x1080px.jpg.jpeg"
+  },
+  {
    "titulo": "Wolfwalkers",
    "resumo": "Dir. Tomm Moore e Ross Stewart Público: Crianças, Diversas idades Categorias: Cinema Unidade: Sesc Pompeia",
    "inicio": "2027-01-03",
@@ -1531,6 +1556,31 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/wolfwalkers-2",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/thumb_25E166D1-2B98-4270-B965-80A76AEB0F18.jpg"
+  },
+  {
+   "titulo": "Experiências Imersivas no Espaço VR",
+   "resumo": "Experiências Imersivas no Espaço VR | Shopping Cidade São Paulo 23/06 a 15/01 Experiências Imersivas no Espaço VR Viaje no tempo sem sair da Avenida Paulista: conheça as experiências imersivas do Espaço VR Já imaginou caminhar entre dinossauros, explorar os segredos do Egito Antigo ou visitar a Catedral de Notre-Dame…",
+   "inicio": "2027-01-15",
+   "fim": "2027-06-23",
+   "horario": null,
+   "faixa_etaria": "a partir de 8 anos",
+   "gratuito": null,
+   "agendamento": true,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "029467ff03ef",
+   "shopping": "Shopping Cidade São Paulo",
+   "bairro": "Bela Vista (Av. Paulista)",
+   "regiao": "Centro",
+   "fonte": "Shopping Cidade São Paulo",
+   "tipo_local": "Shopping",
+   "url": "https://shoppingcidadesp.com.br/evento/experiencias-imersivas-no-espaco-vr/",
+   "imagem": "https://shoppingcidadesp.com.br/wp-content/uploads/2026/06/Exposicao-Impressionistas-VR-21.jpg"
   },
   {
    "titulo": "Cinematerna",
@@ -1605,7 +1655,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-pZMFe-evaMQ7kNvwG94HHG&_nc_oc=AdrhQcT9j07BblwcMUeVAgUMIg3M9-gcIEs-p66K5NSAOBnX7QxQ152Ny_NeuBLHJZ8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jq_VDI6iY2RKql-yTfMayg&_nc_tpa=Q5bMBQIBnkcQAT7wOVOFyMlloUPJsxwDBMo9nilOpaoE9UitwZDIQMbGArEdaKXdSzFgveuawSVdr64u&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWyR45L8xOtDlUnJ938eD0ftg-oUFfrG9LWswpolNiYAg&oe=6B2683F7"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-pZMFe-evaMQ7kNvwG94HHG&_nc_oc=AdrhQcT9j07BblwcMUeVAgUMIg3M9-gcIEs-p66K5NSAOBnX7QxQ152Ny_NeuBLHJZ8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQK_67UkkbqTAVAZd16ljWAITASHL0spHdLQfkGXrIu1neVEZtZvnVgLSx4jEC_kA7yLh7td08q3&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVzuvJx8yxa1lgqCX_3pEsNEnICoVESn7y2oSUSFZnH5w&oe=6B2764F7"
   },
   {
    "titulo": "O Papai Noel já fez o convite e está esperando por você",
@@ -1630,7 +1680,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgyNKX7JFFQ/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOgeXGS2_CkQ7kNvwHwpHku&_nc_oc=AdqzO9lRZfugU0q5p7nRIH5FcdedUcenIu0KJXklHvQbBZSbB_gzPKJj8_eCXDf_ikY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jq_VDI6iY2RKql-yTfMayg&_nc_tpa=Q5bMBQKpHexvHgqQWpEm1rA_ANCbTPOAF_SYKTQWxrGtdDmffL5nkoOAd4n_50fGHTZt7ABIYzC4t5Qu&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXQnys_MEemtdvWKmDEmsm33NU1ghsXbe30_M_2M94dSg&oe=6B267489"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOgeXGS2_CkQ7kNvwHwpHku&_nc_oc=AdqzO9lRZfugU0q5p7nRIH5FcdedUcenIu0KJXklHvQbBZSbB_gzPKJj8_eCXDf_ikY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQJCAHn40QkjShkP1f-6QoeD3UVIBl_uDXVj_WeLz1PsEU3QKABYRecinAm8C6YwlazOo5Ar6_ie&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWHEvtjDjG6K-rxwSFyCgVjyLM-ycQ5ZCsfzhO15t0S4w&oe=6B278DC9"
   },
   {
    "titulo": "Parece que a lista de presentes do Papai Noel não para de crescer",
@@ -1655,7 +1705,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgqCWcKJaWD/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=e1uDVDeVy04Q7kNvwG8NQAW&_nc_oc=AdrpIcraibWmfPlDg2HTIM9OdIuqaQ9SxbEmBMib1vuNGAQ7Jw-hm7g2CsY_u6D_w7E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jq_VDI6iY2RKql-yTfMayg&_nc_tpa=Q5bMBQJCGOTbQN04cjXNrs-WOFJ6E_2nGQuU-q_MSxWjGw4nAsQ272S2bLKPudud6SW9yOuy73qEMSR_&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWZK51OqnUzL_mQV4RVYGZj9QAPepS-0YPgodAII5bUPA&oe=6B26624D"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=e1uDVDeVy04Q7kNvwG8NQAW&_nc_oc=AdrpIcraibWmfPlDg2HTIM9OdIuqaQ9SxbEmBMib1vuNGAQ7Jw-hm7g2CsY_u6D_w7E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQIshzEDflB_MzNsoPtpzibYql-LZr59qAJdc_LTRf4yNtpth0HDb-OPRaN62qKhv56ILSvsbkHL&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQU1-7Dg9kH8ssNNVOTnNaT6SkyGGMUEV_TV8wKW_UTuew&oe=6B277B8D"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -1680,7 +1730,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RQol0xB7WH0Q7kNvwF1ns5j&_nc_oc=AdrB5gR1ib1lkTWLDC2or1werm6MEV4qd3OK7BGNSXrfKreoV2a2MCiHgmLQBaDpsh0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jq_VDI6iY2RKql-yTfMayg&_nc_tpa=Q5bMBQJpbMrZ7SH3ihxOy20GWrF2atYiivdaGmOo3VsMv-ggaPjRn9BTmk6vjPbmtaocx1IrBceYiP0M&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWH8jaxx4KSWEQQV_vgP0zBy8IQlUX6V5UgA1nSNxiDOQ&oe=6B269643"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RQol0xB7WH0Q7kNvwF1ns5j&_nc_oc=AdrB5gR1ib1lkTWLDC2or1werm6MEV4qd3OK7BGNSXrfKreoV2a2MCiHgmLQBaDpsh0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQLH-3cuQyXtGjm8k1l3es1kBChsF5EcbKtrbQyBmdgry61mk6pDGUlUYpvKUAdRD2iayd98lmQn&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWhspGGx5vhc0_wrxZfI67qCMlOCC22WfYtSjaWa4jwzg&oe=6B277743"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -1705,7 +1755,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=wx3wpDz2vOgQ7kNvwFdN7PD&_nc_oc=AdqEDIPY4gUneT4JQ7VdERmgBYujWzegtbQyFOCooJ9bj86e_V-1FoRCNzdnVexbkk4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jq_VDI6iY2RKql-yTfMayg&_nc_tpa=Q5bMBQJgh0-ZmaHGJ6fhkm_4QvWyQb9t2ENHauyMj_53QLrEkwkAriz_A4nU00VKbEH-yPUC6UIqjr-N&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUoZd18Rdu46pxEVcWHajG56HKple_aMXAgal-4tk1iXA&oe=6B268F29"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Mp7fQnogg6kQ7kNvwG7Y3yc&_nc_oc=AdrAdyfD5FupTt09bunoNlI7S6xGJwC62CvkEDLGVnS0UuvoWLysMdSHtR3tAq01Qak&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQIRdoFW6ts49cqNhJ_z1hplAmKFKMirZs1PQ8leWhhGlMI5Gquu7xJn7pdwKxre5CgGtIpJkf0u&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX_1xqvzSsnHJ08pu78tzqjRU9eJ8gBIxlPh0zY6LxyQw&oe=6B277029"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
