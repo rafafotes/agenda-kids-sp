@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T18:02-03:00",
+ "gerado_em": "2026-12-16T06:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -65,7 +65,7 @@
    "shopping": "Tietê Plaza Shopping",
    "url": "https://tieteplaza.com.br/eventos/",
    "status": "ok",
-   "eventos": 6
+   "eventos": 5
   },
   {
    "shopping": "Shopping Cidade São Paulo",
@@ -107,7 +107,7 @@
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 7
+   "eventos": 8
   },
   {
    "shopping": "Shopping Cidade Jardim",
@@ -639,7 +639,7 @@
   },
   {
    "titulo": "Vila do Carrossel Encantado",
-   "resumo": "Vila do Carrossel Encantado | Tietê Plaza 07/11 sáb. 07/11 a 24/12 Vila do Carrossel Encantado Vila do Carrossel Encantado: O maior Natal da região é aqui! O Natal já chegou ao Tietê Plaza e, neste ano, a magia ganha vida com a Vila do Carrossel Encantado! Inspirada nas tradicionais vilas alpinas e com uma homenagem…",
+   "resumo": "Vila do Carrossel Encantado | Tietê Plaza 07/11 07/11 a 24/12 Vila do Carrossel Encantado Vila do Carrossel Encantado: O maior Natal da região é aqui! O Natal já chegou ao Tietê Plaza e, neste ano, a magia ganha vida com a Vila do Carrossel Encantado! Inspirada nas tradicionais vilas alpinas e com uma homenagem…",
    "inicio": "2026-11-07",
    "fim": "2026-12-24",
    "horario": "das 12h às 22h",
@@ -1038,31 +1038,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/64/0e/640e75d6-2949-48fd-9806-0ea0c3730a3b/hubimage__0x650_subsampling-2.png"
   },
   {
-   "titulo": "Cantatas de Natal",
-   "resumo": "Cantatas de Natal | Tietê Plaza 01/12 ter. 01/12 a 15/12 Cantatas de Natal Cantatas de Natal As tradicionais Cantatas de Natal do Tietê Plaza prometem emocionar visitantes de todas as idades com apresentações repletas de música, alegria e espírito natalino. Escolas, corais e grupos convidados darão vida a uma…",
-   "inicio": "2026-12-01",
-   "fim": "2026-12-15",
-   "horario": "19h",
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "cebbd97e22f3",
-   "shopping": "Tietê Plaza Shopping",
-   "bairro": "Jardim Íris / Pirituba",
-   "regiao": "Zona Oeste",
-   "fonte": "Tietê Plaza Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://tieteplaza.com.br/evento/cantatas-de-natal/",
-   "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/12/Banner-acontece_corais_780x1146@4x-100-1-scaled.jpg"
-  },
-  {
    "titulo": "Pintando no Escuro",
    "resumo": "Que tal viver um momento artístico cheio de cor, brilho e imaginação neste fim de ano? O Shopping Metrô Itaquera recebe o Pintando no Escuro — Ateliê & Splash, uma atração interativa em que a arte ganha vida com tintas neon sob luz negra, criando um cenário encantador com clima natalino para toda a família. O espaço…",
    "inicio": "2026-12-03",
@@ -1113,33 +1088,6 @@
    "imagem": "https://www.shoppingjardimsul.com.br/sites/shopping-jardim-sul/files/shopping-media/Evento/2026-12/Banner%20Interno%20App%20-%201238%20x%20500%20px.jpg"
   },
   {
-   "titulo": "Papai Noel",
-   "resumo": "12H-20H Show gratuito Atividade infantil",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-20",
-   "horario": "das 12h às 20h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "84c97e0a0519",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#papai-noel",
-   "imagem": null
-  },
-  {
    "titulo": "Quintal de Vó",
    "resumo": "Coletivo Ajô-Arô Público: Crianças Categorias: Shows, Espetáculos e Performances Atividade gratuita Unidade: Sesc Pompeia",
    "inicio": "2026-12-12",
@@ -1168,7 +1116,7 @@
   },
   {
    "titulo": "Aniversário Tietê Plaza | Tietê Plaza",
-   "resumo": "Aniversário Tietê Plaza | Tietê Plaza 19/12 sáb. 19/12 a 19/12 Aniversário Tietê Plaza Tietê Plaza celebra seu aniversário com brindes exclusivos e atrações especiais de Natal! No dia 19 de dezembro , preparamos uma programação especial para celebrar mais um ano de histórias, encontros e momentos inesquecíveis ao seu…",
+   "resumo": "Aniversário Tietê Plaza | Tietê Plaza 19/12 19/12 a 19/12 Aniversário Tietê Plaza Tietê Plaza celebra seu aniversário com brindes exclusivos e atrações especiais de Natal! No dia 19 de dezembro , preparamos uma programação especial para celebrar mais um ano de histórias, encontros e momentos inesquecíveis ao seu lado…",
    "inicio": "2026-12-19",
    "fim": "2026-12-19",
    "horario": "das 14h às 18h",
@@ -1190,6 +1138,60 @@
    "tipo_local": "Shopping",
    "url": "https://tieteplaza.com.br/evento/aniversario-tiete-plaza/",
    "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/12/Banner-acontece_Aniversario_13-anos_780x1146@4x-100-1-scaled.jpg"
+  },
+  {
+   "titulo": "Beto Ribeiro",
+   "resumo": "Palco Praça Gratuito Horários: 19h Atividade infantil",
+   "inicio": "2026-12-19",
+   "fim": "2026-12-19",
+   "horario": "19h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "b4cfa98c8c00",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#beto-ribeiro",
+   "imagem": null
+  },
+  {
+   "titulo": "Papai Noel",
+   "resumo": "13H-20H Show gratuito Atividade infantil",
+   "inicio": "2026-12-19",
+   "fim": "2026-12-20",
+   "horario": "das 13h às 20h",
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": true,
+   "categorias": [
+    "Infantil"
+   ],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "84c97e0a0519",
+   "shopping": "Open Mall The Square",
+   "bairro": "Granja Viana (Cotia)",
+   "regiao": "Grande SP",
+   "fonte": "Open Mall The Square",
+   "tipo_local": "Shopping",
+   "url": "https://openmallthesquare.com.br/eventos-nova/#papai-noel",
+   "imagem": null
   },
   {
    "titulo": "Parada das Luzes",
@@ -1655,7 +1657,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-pZMFe-evaMQ7kNvwG94HHG&_nc_oc=AdrhQcT9j07BblwcMUeVAgUMIg3M9-gcIEs-p66K5NSAOBnX7QxQ152Ny_NeuBLHJZ8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQK_67UkkbqTAVAZd16ljWAITASHL0spHdLQfkGXrIu1neVEZtZvnVgLSx4jEC_kA7yLh7td08q3&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVzuvJx8yxa1lgqCX_3pEsNEnICoVESn7y2oSUSFZnH5w&oe=6B2764F7"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-pZMFe-evaMQ7kNvwG94HHG&_nc_oc=AdrhQcT9j07BblwcMUeVAgUMIg3M9-gcIEs-p66K5NSAOBnX7QxQ152Ny_NeuBLHJZ8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQId8A5BlFn6EJ-Wjse014XnzEZd5Y2ar7WfYhKWZmU5BJ6UeIeCapgzGssq6u2tVWy0bjM5Oadg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVNrkerpmlYb4pDjl4Cdr5uWJgY0-BFCskU3dzyIZQSpQ&oe=6B27D577"
   },
   {
    "titulo": "O Papai Noel já fez o convite e está esperando por você",
@@ -1680,7 +1682,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgyNKX7JFFQ/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOgeXGS2_CkQ7kNvwHwpHku&_nc_oc=AdqzO9lRZfugU0q5p7nRIH5FcdedUcenIu0KJXklHvQbBZSbB_gzPKJj8_eCXDf_ikY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQJCAHn40QkjShkP1f-6QoeD3UVIBl_uDXVj_WeLz1PsEU3QKABYRecinAm8C6YwlazOo5Ar6_ie&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWHEvtjDjG6K-rxwSFyCgVjyLM-ycQ5ZCsfzhO15t0S4w&oe=6B278DC9"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOgeXGS2_CkQ7kNvwHwpHku&_nc_oc=AdqzO9lRZfugU0q5p7nRIH5FcdedUcenIu0KJXklHvQbBZSbB_gzPKJj8_eCXDf_ikY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQJDRD-gM4pup_VZS7-h-nIhdKI9EEMhLM2q_o-plLIIQOB8SBscOKZ-8CFELejYEgToTLQ3ZuOH&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXHIq-JluyRw84OELxHkxY6iCLmIvpQ618adJrG5fzq1Q&oe=6B27C609"
   },
   {
    "titulo": "Parece que a lista de presentes do Papai Noel não para de crescer",
@@ -1705,7 +1707,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgqCWcKJaWD/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=e1uDVDeVy04Q7kNvwG8NQAW&_nc_oc=AdrpIcraibWmfPlDg2HTIM9OdIuqaQ9SxbEmBMib1vuNGAQ7Jw-hm7g2CsY_u6D_w7E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQIshzEDflB_MzNsoPtpzibYql-LZr59qAJdc_LTRf4yNtpth0HDb-OPRaN62qKhv56ILSvsbkHL&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQU1-7Dg9kH8ssNNVOTnNaT6SkyGGMUEV_TV8wKW_UTuew&oe=6B277B8D"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=e1uDVDeVy04Q7kNvwG8NQAW&_nc_oc=AdrpIcraibWmfPlDg2HTIM9OdIuqaQ9SxbEmBMib1vuNGAQ7Jw-hm7g2CsY_u6D_w7E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQKvPofKIpcr3NOasRwR2FzPZn05GM-F1zKu0fXRcSHD-1aO5FM_4hlTL9KNNuQGwPypVifPGqmr&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWvueAsgPlwNiISeKaeiDU9D3SyTqT6NVCacrXZGYltSA&oe=6B27B3CD"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -1730,7 +1732,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RQol0xB7WH0Q7kNvwF1ns5j&_nc_oc=AdrB5gR1ib1lkTWLDC2or1werm6MEV4qd3OK7BGNSXrfKreoV2a2MCiHgmLQBaDpsh0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQLH-3cuQyXtGjm8k1l3es1kBChsF5EcbKtrbQyBmdgry61mk6pDGUlUYpvKUAdRD2iayd98lmQn&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWhspGGx5vhc0_wrxZfI67qCMlOCC22WfYtSjaWa4jwzg&oe=6B277743"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RQol0xB7WH0Q7kNvwF1ns5j&_nc_oc=AdrB5gR1ib1lkTWLDC2or1werm6MEV4qd3OK7BGNSXrfKreoV2a2MCiHgmLQBaDpsh0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQJNFOJo2f4tvj3uG0psC5GTzTkiDsSP1E_e5UW27J-lKu3UB-1ZxnPCFj8f3WzCFMfZ1Mw7oJaE&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVZwfjIsv8MRhYMpY4EuY14xTdOah62ZA_NmCg3HO1gbQ&oe=6B27E7C3"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -1755,7 +1757,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Mp7fQnogg6kQ7kNvwG7Y3yc&_nc_oc=AdrAdyfD5FupTt09bunoNlI7S6xGJwC62CvkEDLGVnS0UuvoWLysMdSHtR3tAq01Qak&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=OV5IiwDTG_QpIpzwfv5MYA&_nc_tpa=Q5bMBQIRdoFW6ts49cqNhJ_z1hplAmKFKMirZs1PQ8leWhhGlMI5Gquu7xJn7pdwKxre5CgGtIpJkf0u&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX_1xqvzSsnHJ08pu78tzqjRU9eJ8gBIxlPh0zY6LxyQw&oe=6B277029"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Mp7fQnogg6kQ7kNvwG7Y3yc&_nc_oc=AdrAdyfD5FupTt09bunoNlI7S6xGJwC62CvkEDLGVnS0UuvoWLysMdSHtR3tAq01Qak&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQJfIHms85Hq0E4na7qT04hVp1YXK35fEjkNjWNtzHLh5azJllxVJm1Gwh48xW7OsWMKGPkCkLM0&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXI-t23gV_urJ9KTdQwESjiB6eiic1CoVbhABNF41Jzfg&oe=6B27E0A9"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
