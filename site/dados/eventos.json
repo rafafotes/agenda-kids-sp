@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T06:02-03:00",
+ "gerado_em": "2026-12-16T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -77,7 +77,7 @@
    "shopping": "Villa Romana Shopping",
    "url": "https://villaromanashopping.com.br/novidades/",
    "status": "ok",
-   "eventos": 3
+   "eventos": 4
   },
   {
    "shopping": "Shopping Itaquera",
@@ -1434,7 +1434,7 @@
   },
   {
    "titulo": "Programação De Cinema Para Dezembro: Vingadores: Doutor Destino, Duna 3 E Outras Estreias No Villa Romana Shopping - Villa Romana Shopping",
-   "resumo": "Do reencontro com personagens que marcaram a infância ao retorno de algumas das maiores franquias do cinema contemporâneo, dezembro de 2026 reúne atrações CineMaterna com Papai Noel e estreias de Vingadores e Duna marcam semana no Villa Romana Shopping Sessão especial de Natal para famílias com bebês acontece na…",
+   "resumo": "Do reencontro com personagens que marcaram a infância ao retorno de algumas das maiores franquias do cinema contemporâneo, dezembro de 2026 reúne atrações",
    "inicio": null,
    "fim": "2026-12-28",
    "horario": null,
@@ -1443,7 +1443,7 @@
    "agendamento": false,
    "como_agendar": null,
    "link_inscricao": null,
-   "natal": true,
+   "natal": false,
    "categorias": [],
    "inscricoes_abrem": null,
    "esgotado": false,
@@ -1456,6 +1456,31 @@
    "tipo_local": "Shopping",
    "url": "https://villaromanashopping.com.br/novidades/programacao-de-cinema-para-dezembro-vingadores-doutor-destino-duna-3-e-outras-estreias-no-villa-romana-shopping/",
    "imagem": "https://villaromanashopping.com.br/wp-content/uploads/2026/12/Design-sem-nome-16.jpg"
+  },
+  {
+   "titulo": "Guia De Opções De Presentes Para O Amigo Secreto: O Que Comprar Em Florianópolis?",
+   "resumo": "O nome sorteado no amigo secreto nem sempre vem acompanhado de uma ideia de presente. Quando a brincadeira acontece entre amigos próximos, conhecer os gostos Estreia de “Vingadores: Doutor Destino” reúne mais de 3 mil pessoas em shopping de Florianópolis durante a madrugada Cinesystem do Villa Romana Shopping terá de…",
+   "inicio": null,
+   "fim": "2026-12-30",
+   "horario": null,
+   "faixa_etaria": null,
+   "gratuito": null,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "1f108c231114",
+   "shopping": "Villa Romana Shopping",
+   "bairro": "Vila Romana",
+   "regiao": "Zona Oeste",
+   "fonte": "Villa Romana Shopping",
+   "tipo_local": "Shopping",
+   "url": "https://villaromanashopping.com.br/novidades/guia-de-opcoes-de-presentes-para-o-amigo-secreto-o-que-comprar-em-florianopolis/",
+   "imagem": "https://villaromanashopping.com.br/wp-content/uploads/2026/12/BORDAS-SITE-NOVIDADES-1.jpg"
   },
   {
    "titulo": "A Mente de um Serial Killer em São Paulo: exposição para maiores de 16 anos tem cupom de 10% em dezembro",
@@ -1657,7 +1682,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-pZMFe-evaMQ7kNvwG94HHG&_nc_oc=AdrhQcT9j07BblwcMUeVAgUMIg3M9-gcIEs-p66K5NSAOBnX7QxQ152Ny_NeuBLHJZ8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQId8A5BlFn6EJ-Wjse014XnzEZd5Y2ar7WfYhKWZmU5BJ6UeIeCapgzGssq6u2tVWy0bjM5Oadg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVNrkerpmlYb4pDjl4Cdr5uWJgY0-BFCskU3dzyIZQSpQ&oe=6B27D577"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=SKJiTv8bejoQ7kNvwETPu3m&_nc_oc=AdonLOhX8b7PK5lzgI1yl7mrG5Yh3dSHf0MSj5Ti7uquLQ4kG31VE9MKGN2XtkCqhfY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQIu7nCphe9kUWQP4KyGQS0tvUg38OBMcEx1G-QgA97uuAu8oS_3TqlMx8AjmYYNZ31ddlCaBq23&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV-Px5LOmu_WaBfErb8lEOYoojgpPStIhMPT_FuOj2G9A&oe=6B28B677"
   },
   {
    "titulo": "O Papai Noel já fez o convite e está esperando por você",
@@ -1682,7 +1707,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgyNKX7JFFQ/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOgeXGS2_CkQ7kNvwHwpHku&_nc_oc=AdqzO9lRZfugU0q5p7nRIH5FcdedUcenIu0KJXklHvQbBZSbB_gzPKJj8_eCXDf_ikY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQJDRD-gM4pup_VZS7-h-nIhdKI9EEMhLM2q_o-plLIIQOB8SBscOKZ-8CFELejYEgToTLQ3ZuOH&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXHIq-JluyRw84OELxHkxY6iCLmIvpQ618adJrG5fzq1Q&oe=6B27C609"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOgeXGS2_CkQ7kNvwHwpHku&_nc_oc=AdqzO9lRZfugU0q5p7nRIH5FcdedUcenIu0KJXklHvQbBZSbB_gzPKJj8_eCXDf_ikY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQK-kLwhuoGOiIdnqWt1QFIaSK9IkOY9p0jwfRdxNGhgWDa2BvDX9r0SJ8mwZX2VefNS8kxf8sh_&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQW7m2Lu2xcJcLjXuqQ_bNCnSTZnFcsat-oPpdMuhzVlQA&oe=6B28DF49"
   },
   {
    "titulo": "Parece que a lista de presentes do Papai Noel não para de crescer",
@@ -1707,7 +1732,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgqCWcKJaWD/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=e1uDVDeVy04Q7kNvwG8NQAW&_nc_oc=AdrpIcraibWmfPlDg2HTIM9OdIuqaQ9SxbEmBMib1vuNGAQ7Jw-hm7g2CsY_u6D_w7E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQKvPofKIpcr3NOasRwR2FzPZn05GM-F1zKu0fXRcSHD-1aO5FM_4hlTL9KNNuQGwPypVifPGqmr&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWvueAsgPlwNiISeKaeiDU9D3SyTqT6NVCacrXZGYltSA&oe=6B27B3CD"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MMXPwXqz6ukQ7kNvwFRoy7s&_nc_oc=Adr6ucXvzemGkV0FGJqVU6ypO-SjAjGV9hczrBo-vIW41iAoQ4WF0Vb_zqyztAnzfgA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQIe7hXv8B0VyT0sFisjqN0Dpn5bKlYxFfrbVOe7wHoxciWtXSTmnsLeW2KSJwDNvkxKBo3B1YkW&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWy_ac7uOw-QYd0XPR2rEuVEZeB_DEi0Kgvi9E1YG_1ug&oe=6B28CD0D"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -1732,7 +1757,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RQol0xB7WH0Q7kNvwF1ns5j&_nc_oc=AdrB5gR1ib1lkTWLDC2or1werm6MEV4qd3OK7BGNSXrfKreoV2a2MCiHgmLQBaDpsh0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQJNFOJo2f4tvj3uG0psC5GTzTkiDsSP1E_e5UW27J-lKu3UB-1ZxnPCFj8f3WzCFMfZ1Mw7oJaE&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVZwfjIsv8MRhYMpY4EuY14xTdOah62ZA_NmCg3HO1gbQ&oe=6B27E7C3"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RQol0xB7WH0Q7kNvwF1ns5j&_nc_oc=AdrB5gR1ib1lkTWLDC2or1werm6MEV4qd3OK7BGNSXrfKreoV2a2MCiHgmLQBaDpsh0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQI-Mhh3LYJn1L2olWk2u2BEwSl04GWZLHMuFBiGHAXHj0sVVakeSQS5R5RGMtBA2bQBSob8Fv9q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXtzMYXRjQgNyg3EjoNnnaWSTJyfltNZ6kMUuh2EoD9wg&oe=6B28C8C3"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -1757,7 +1782,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Mp7fQnogg6kQ7kNvwG7Y3yc&_nc_oc=AdrAdyfD5FupTt09bunoNlI7S6xGJwC62CvkEDLGVnS0UuvoWLysMdSHtR3tAq01Qak&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=w_TDcFHLSih3-9bn7ob5uA&_nc_tpa=Q5bMBQJfIHms85Hq0E4na7qT04hVp1YXK35fEjkNjWNtzHLh5azJllxVJm1Gwh48xW7OsWMKGPkCkLM0&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXI-t23gV_urJ9KTdQwESjiB6eiic1CoVbhABNF41Jzfg&oe=6B27E0A9"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Mp7fQnogg6kQ7kNvwG7Y3yc&_nc_oc=AdrAdyfD5FupTt09bunoNlI7S6xGJwC62CvkEDLGVnS0UuvoWLysMdSHtR3tAq01Qak&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQKOtS5e45Z06vgOkDEzyTc8t4TP1tDMLGWBhU2KYHfgpgG1UQu7QvQTmpAE_AmIz-F_OCDfeJ0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXmZR_ielgyM1geUtBaCDjD4R9V6POIHxYbCOCV-k8krg&oe=6B28C1A9"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
