@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T18:02-03:00",
+ "gerado_em": "2026-12-17T06:04-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -155,7 +155,7 @@
    "shopping": "Sesc SP",
    "url": "https://www.sescsp.org.br/programacao/",
    "status": "erro: HTTPError: HTTP Error 403: Forbidden",
-   "eventos": 9
+   "eventos": 8
   }
  ],
  "eventos": [
@@ -661,33 +661,6 @@
    "tipo_local": "Shopping",
    "url": "https://tieteplaza.com.br/evento/inauguracao-de-natal-vila-do-carrossel-encantado/",
    "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/10/Site_Natal-26_Chegada-do-Noel_Banner-acontece_2.jpg"
-  },
-  {
-   "titulo": "Marie e a Descoberta Luminosa",
-   "resumo": "Com Companhia Delas de Teatro; Direção de Rhena de Farias Público: Crianças, Diversas idades Categorias: Shows, Espetáculos e Performances Unidade: Sesc Ipiranga",
-   "inicio": "2026-11-08",
-   "fim": "2026-12-16",
-   "horario": "próxima sessão 8/11 às 11h",
-   "faixa_etaria": null,
-   "gratuito": false,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://www.sescsp.org.br/programacao/marie-e-a-descoberta-luminosa-5",
-   "natal": false,
-   "categorias": [
-    "Shows, Espetáculos e Performances"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "ad672eb5a1a0",
-   "shopping": "Sesc Ipiranga",
-   "bairro": "Ipiranga",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/marie-e-a-descoberta-luminosa-5",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/2-Marie-e-a-Descoberta-luminosa-foto-Ligia-Jardim-212.jpg"
   },
   {
    "titulo": "NATAL NO BOSQUE 🎅🎄",
@@ -1682,7 +1655,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dgf6P6nyEZX/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=SKJiTv8bejoQ7kNvwETPu3m&_nc_oc=AdonLOhX8b7PK5lzgI1yl7mrG5Yh3dSHf0MSj5Ti7uquLQ4kG31VE9MKGN2XtkCqhfY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQIu7nCphe9kUWQP4KyGQS0tvUg38OBMcEx1G-QgA97uuAu8oS_3TqlMx8AjmYYNZ31ddlCaBq23&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV-Px5LOmu_WaBfErb8lEOYoojgpPStIhMPT_FuOj2G9A&oe=6B28B677"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939274843_18501412648108869_5715852093204423978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=SKJiTv8bejoQ7kNvwETPu3m&_nc_oc=AdonLOhX8b7PK5lzgI1yl7mrG5Yh3dSHf0MSj5Ti7uquLQ4kG31VE9MKGN2XtkCqhfY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3IhR_0U62XH2t-GhC06iCw&_nc_tpa=Q5bMBQJ38_n40ZEAiTzgDZA0TC9gc1B0EwwtdeZ-tIV-p1BCW2gV9HDRFXTCSdZhJxls_JKqHoOf2jCL&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUKNRVebxN-zHxBh06UdtFAxNwZM1nNggy2iP1tnqPtaQ&oe=6B2926F7"
   },
   {
    "titulo": "O Papai Noel já fez o convite e está esperando por você",
@@ -1707,7 +1680,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgyNKX7JFFQ/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOgeXGS2_CkQ7kNvwHwpHku&_nc_oc=AdqzO9lRZfugU0q5p7nRIH5FcdedUcenIu0KJXklHvQbBZSbB_gzPKJj8_eCXDf_ikY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQK-kLwhuoGOiIdnqWt1QFIaSK9IkOY9p0jwfRdxNGhgWDa2BvDX9r0SJ8mwZX2VefNS8kxf8sh_&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQW7m2Lu2xcJcLjXuqQ_bNCnSTZnFcsat-oPpdMuhzVlQA&oe=6B28DF49"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOgeXGS2_CkQ7kNvwHwpHku&_nc_oc=AdqzO9lRZfugU0q5p7nRIH5FcdedUcenIu0KJXklHvQbBZSbB_gzPKJj8_eCXDf_ikY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3IhR_0U62XH2t-GhC06iCw&_nc_tpa=Q5bMBQJpW_IVGc2I8nlNC-3_9QrDK9fZvC-YQvSNOB1Y_0ht42TU4JnO98HuqQjruUul7Ty5CaRCS0ps&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUhMNBD8yEoIKBJlfyc33Zg0hjyvcnSXRc_OTS9NMdubw&oe=6B291789"
   },
   {
    "titulo": "Parece que a lista de presentes do Papai Noel não para de crescer",
@@ -1732,7 +1705,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgqCWcKJaWD/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MMXPwXqz6ukQ7kNvwFRoy7s&_nc_oc=Adr6ucXvzemGkV0FGJqVU6ypO-SjAjGV9hczrBo-vIW41iAoQ4WF0Vb_zqyztAnzfgA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQIe7hXv8B0VyT0sFisjqN0Dpn5bKlYxFfrbVOe7wHoxciWtXSTmnsLeW2KSJwDNvkxKBo3B1YkW&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWy_ac7uOw-QYd0XPR2rEuVEZeB_DEi0Kgvi9E1YG_1ug&oe=6B28CD0D"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MMXPwXqz6ukQ7kNvwFRoy7s&_nc_oc=Adr6ucXvzemGkV0FGJqVU6ypO-SjAjGV9hczrBo-vIW41iAoQ4WF0Vb_zqyztAnzfgA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3IhR_0U62XH2t-GhC06iCw&_nc_tpa=Q5bMBQKcG79q8ysYMyqxcHHupsaQNghhIrVWJuyjPay9Bx3hs6Z_JaTJvvIE3TtG_m4kyyohtiplcZPA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQX-5jowqf_XUyHBBaof-Kqj4VrhDlzrWNubUk_TEdp6CQ&oe=6B29054D"
   },
   {
    "titulo": "Parece que o Papai Noel resolveu testar a cor do ano antes de todo mundo",
@@ -1757,7 +1730,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgdXxHSl_Ue/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RQol0xB7WH0Q7kNvwF1ns5j&_nc_oc=AdrB5gR1ib1lkTWLDC2or1werm6MEV4qd3OK7BGNSXrfKreoV2a2MCiHgmLQBaDpsh0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQI-Mhh3LYJn1L2olWk2u2BEwSl04GWZLHMuFBiGHAXHj0sVVakeSQS5R5RGMtBA2bQBSob8Fv9q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXtzMYXRjQgNyg3EjoNnnaWSTJyfltNZ6kMUuh2EoD9wg&oe=6B28C8C3"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941959929_18501249919108869_342757058471912085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RQol0xB7WH0Q7kNvwF1ns5j&_nc_oc=AdrB5gR1ib1lkTWLDC2or1werm6MEV4qd3OK7BGNSXrfKreoV2a2MCiHgmLQBaDpsh0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3IhR_0U62XH2t-GhC06iCw&_nc_tpa=Q5bMBQJNBXPnj8mdIprwifpUXm3g1R-xZB4UuC_am2BDoob_EoMgZrmQzSB073KHKybbYxKw4YWdPq6v&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXDAcym7qcFeMzVdZgN2kzSW-fQATcSyx2shTYNU7y8pg&oe=6B293943"
   },
   {
    "titulo": "Seu 2026 no União chegou!",
@@ -1782,7 +1755,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DgfQi_xjUqU/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Mp7fQnogg6kQ7kNvwG7Y3yc&_nc_oc=AdrAdyfD5FupTt09bunoNlI7S6xGJwC62CvkEDLGVnS0UuvoWLysMdSHtR3tAq01Qak&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=49hgsrMHq8p7qa8v8ZJjAQ&_nc_tpa=Q5bMBQKOtS5e45Z06vgOkDEzyTc8t4TP1tDMLGWBhU2KYHfgpgG1UQu7QvQTmpAE_AmIz-F_OCDfeJ0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXmZR_ielgyM1geUtBaCDjD4R9V6POIHxYbCOCV-k8krg&oe=6B28C1A9"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943605432_18501359512108869_1602065162172672148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Mp7fQnogg6kQ7kNvwG7Y3yc&_nc_oc=AdrAdyfD5FupTt09bunoNlI7S6xGJwC62CvkEDLGVnS0UuvoWLysMdSHtR3tAq01Qak&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3IhR_0U62XH2t-GhC06iCw&_nc_tpa=Q5bMBQLJeVK2qc32WRs86WWXwgwtOq8w39jlKT-b0PKDcAuhVzH29D1WLnlwUFH1HMkfFpOpUE-XVrbc&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUwrXraGTd6BT-vhaM1IMi7O56ovDVLk_1YJyPd0uOAJg&oe=6B293229"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
