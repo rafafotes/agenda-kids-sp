@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-20T18:02-03:00",
+ "gerado_em": "2026-12-21T06:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
    "url": "https://www.morumbishopping.com.br/eventos/",
    "status": "ok",
-   "eventos": 6
+   "eventos": 5
   },
   {
    "shopping": "Shopping Anália Franco",
@@ -107,7 +107,7 @@
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 4
+   "eventos": 1
   },
   {
    "shopping": "Shopping Cidade Jardim",
@@ -155,7 +155,7 @@
    "shopping": "Sesc SP",
    "url": "https://www.sescsp.org.br/programacao/",
    "status": "erro: HTTPError: HTTP Error 403: Forbidden",
-   "eventos": 7
+   "eventos": 6
   }
  ],
  "eventos": [
@@ -902,33 +902,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/7b/d4/7bd414f4-afd8-4897-8149-7a808a98a811/hubimage__0x650_subsampling-2.png"
   },
   {
-   "titulo": "O Quebra-Nozes – Apresentações especiais",
-   "resumo": "A magia do quebra-nozes ganha vida no MorumbiShopping, com teatro, dança, música ao vivo e efeitos especiais, o espetáculo traz os personagens dessa história em uma jornada repleta de fantasia e emoção. De 22/11 à 20/12 Sextas, sábados e domingos. Sessões às 14h, 16h e 18h Duração aproximada: 15 minutos Evento…",
-   "inicio": "2026-11-19",
-   "fim": "2026-12-20",
-   "horario": "14h, 16h, 18h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Evento"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "dac316b53263",
-   "shopping": "MorumbiShopping",
-   "bairro": "Morumbi",
-   "regiao": "Zona Sul",
-   "fonte": "MorumbiShopping",
-   "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/rep7gbx5lw-o-quebra-nozes-apresentacoes-especiais/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/2c/45/2c4538de-67cf-43e6-ab1a-e7f4c719fb0a/hubimage__0x650_subsampling-2.png"
-  },
-  {
    "titulo": "Oficina de Cartinhas",
    "resumo": "Um espaço lúdico para as crianças soltarem a imaginação e escreverem suas cartinhas, compartilhando seus desejos para o Natal. De 21/11 a 24/12 Horários: Segunda à Sábado: 10h às 22h | Domingos e Feriados: 12h às 20h Idade permitida: Até 12 anos Local: Piso Superior | Próximo a ZARA Evento gratuito. Não é necessário…",
    "inicio": "2026-11-19",
@@ -1032,114 +1005,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.shoppingjardimsul.com.br/evento/vrland-estreia-temporada-inedita-no-shopping-jardim-sul",
    "imagem": "https://www.shoppingjardimsul.com.br/sites/shopping-jardim-sul/files/shopping-media/Evento/2026-12/Banner%20Interno%20App%20-%201238%20x%20500%20px.jpg"
-  },
-  {
-   "titulo": "Quintal de Vó",
-   "resumo": "Coletivo Ajô-Arô Público: Crianças Categorias: Shows, Espetáculos e Performances Atividade gratuita Unidade: Sesc Pompeia",
-   "inicio": "2026-12-12",
-   "fim": "2026-12-20",
-   "horario": "próxima sessão 20/12 às 17h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Shows, Espetáculos e Performances"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "564701b80883",
-   "shopping": "Sesc Pompeia",
-   "bairro": "Pompeia",
-   "regiao": "Zona Oeste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/quintal-de-vo",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/fotoquintalnico1_2026-09-29-19-24-52.jpg"
-  },
-  {
-   "titulo": "Garçons Cantores",
-   "resumo": "Palco Praça Gratuito Horários: 17h Atividade infantil",
-   "inicio": "2026-12-20",
-   "fim": "2026-12-20",
-   "horario": "17h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "253624a42e4f",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#garcons-cantores",
-   "imagem": null
-  },
-  {
-   "titulo": "Papai Noel",
-   "resumo": "13H-20H Show gratuito Atividade infantil",
-   "inicio": "2026-12-20",
-   "fim": "2026-12-20",
-   "horario": "das 13h às 20h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "84c97e0a0519",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#papai-noel",
-   "imagem": null
-  },
-  {
-   "titulo": "Soul Sou",
-   "resumo": "Palco Praça Gratuito Horários: 14h Atividade infantil",
-   "inicio": "2026-12-20",
-   "fim": "2026-12-20",
-   "horario": "14h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "ebc0ac8e251b",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#soul-sou",
-   "imagem": null
   },
   {
    "titulo": "Cosplayers De “A Bela E A Fera” São Atração De Domingo (6) No Villa Romana Shopping - Villa Romana Shopping",
@@ -1495,7 +1360,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgyNKX7JFFQ/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTM1NjkwMjQ0NzIwNjczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=0b5yurMOWscQ7kNvwG0Ia4k&_nc_oc=Adp9xuoRYdHWLN8qWCCBOiZmd-ksYsdvo7qsNWnUTzvlTAnsMhpwsfTk98QSxZf0NdM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=S8g1Xk-tIouFFT2E7ZrwIw&_nc_tpa=Q5bMBQLhCqg-wZ7GvbCkhm25iNlGzy8Ur_ejtRSHs4bELZtUcinx-jBzNhGo7yY0tZs4HRMAxBpfDZEt&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWnXatyjXSJtM9nwomHwIDAoNj1RcDi0SG4JPPxFDU5TQ&oe=6B2E2549"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTM1NjkwMjQ0NzIwNjczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=0b5yurMOWscQ7kNvwG0Ia4k&_nc_oc=Adp9xuoRYdHWLN8qWCCBOiZmd-ksYsdvo7qsNWnUTzvlTAnsMhpwsfTk98QSxZf0NdM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=8397JmjtVVrsdAfX7Qoc6g&_nc_tpa=Q5bMBQJ6nEyTociym1X0L9OypqsW_Sn8wHGCAahqVfaXwg6_7RFNAnpJ8-xM4ggHPCML5AefWdGDuc3W&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQX_thjRRHlmmUaXi2gtS2bi7KRnYGur81e8WpacpsSsXg&oe=6B2E5D89"
   },
   {
    "titulo": "Parece que a lista de presentes do Papai Noel não para de crescer",
@@ -1520,7 +1385,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgqCWcKJaWD/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzA1NzU1MzMwMjMzMjgwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=HQ0JANPTcikQ7kNvwF9Inug&_nc_oc=AdqCd1g057TvHRgYnN_E_vzY3U97aMu6Z6cGvdof70M_uBQoKy0Se1VFU4GjJvtzynw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=S8g1Xk-tIouFFT2E7ZrwIw&_nc_tpa=Q5bMBQL8G9HEVxMLdneTW6Vt05OxpVnIZMj8F4oCSzVNV9j8xjirduR-gjS0JNLe-N4leQ7WP-r3maNm&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWqCDphz-JV_f58yy1-cM39fGyRoxLxT-4Fur-kv-q5OQ&oe=6B2E130D"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzA1NzU1MzMwMjMzMjgwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=HQ0JANPTcikQ7kNvwF9Inug&_nc_oc=AdqCd1g057TvHRgYnN_E_vzY3U97aMu6Z6cGvdof70M_uBQoKy0Se1VFU4GjJvtzynw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=8397JmjtVVrsdAfX7Qoc6g&_nc_tpa=Q5bMBQLz6X2g2Nn1pOuLcozpl4eUqui6QrJcDArRYne3g929ukAHW6eeNkAgsBR9xLGyAypQoK2x_jqq&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQX239rrKuehrEvkuGDookNWuPxhKiM3HZbqan-hwyC71w&oe=6B2E4B4D"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
