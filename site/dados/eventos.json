@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T18:02-03:00",
+ "gerado_em": "2026-12-22T06:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -77,7 +77,7 @@
    "shopping": "Villa Romana Shopping",
    "url": "https://villaromanashopping.com.br/novidades/",
    "status": "ok",
-   "eventos": 4
+   "eventos": 3
   },
   {
    "shopping": "Shopping Itaquera",
@@ -177,13 +177,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "008707293209",
+   "id": "3b37216f6839",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/ct3l0ierzp-cinematerna/",
+   "url": "https://www.shoppingvilaolimpia.com.br/eventos/ct3l0ierzp-cinematerna/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/7d/f2/7df294a4-8402-494c-9b76-8dc1bf00e540/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -283,13 +283,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "4af18b724f78",
+   "id": "16a404d8d258",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/lq4hkob5nu-ebs-escola-brasileira-de-skate/",
+   "url": "https://www.shoppingvilaolimpia.com.br/eventos/lq4hkob5nu-ebs-escola-brasileira-de-skate/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/57/52/575295ee-a4af-49ff-865c-444146508d62/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -312,13 +312,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "519a8988e6e2",
+   "id": "ea9bfcfa4ca2",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/nhozigchha-quintal-no-terraco/",
+   "url": "https://www.shoppingvilaolimpia.com.br/eventos/nhozigchha-quintal-no-terraco/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/f3/ed/f3edca18-b4ec-4156-b60d-da99d57ad1c5/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -414,13 +414,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "936026f6e48e",
+   "id": "8cb91728c4e0",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/20/5d/205d2b53-5e07-4c0f-a11c-626d0e401d55/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -443,13 +443,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "6d9b4725f0bd",
+   "id": "3aaaa72c86d0",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/fjigfnncop-vr-land/",
+   "url": "https://www.shoppingvilaolimpia.com.br/eventos/fjigfnncop-vr-land/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/cc/29/cc29a88f-42c3-4ace-ba0f-7c63a127302f/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -654,13 +654,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "dd0d9e30bee4",
+   "id": "a0d47af241b3",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/urovlczida-natal-no-bosque/",
+   "url": "https://www.shoppingvilaolimpia.com.br/eventos/urovlczida-natal-no-bosque/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/c4/1c/c41c3312-5e82-4ed2-b116-1208da4513e5/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -681,13 +681,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "52cea71d9626",
+   "id": "5e9ad836faf9",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/dim8nzgpnx-carrossel-do-analia/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/dim8nzgpnx-carrossel-do-analia/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/30/01/30018bb9-0d89-4897-89ba-b1314f51b36b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -708,13 +708,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "dfed3f04ff06",
+   "id": "5befef14cae3",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/roa5zkqp6b-fotos-com-o-papai-noel/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/roa5zkqp6b-fotos-com-o-papai-noel/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/f4/99/f49904a6-9e5e-4286-881d-894d7f509d90/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -735,13 +735,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "69dfbdab00d3",
+   "id": "693e4f68a95f",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/tgodyan9fh-teatrinho-de-natal/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/tgodyan9fh-teatrinho-de-natal/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/66/42/66424d84-26b0-44a8-9b81-7b54c9b56152/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -1005,31 +1005,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.shoppingjardimsul.com.br/evento/vrland-estreia-temporada-inedita-no-shopping-jardim-sul",
    "imagem": "https://www.shoppingjardimsul.com.br/sites/shopping-jardim-sul/files/shopping-media/Evento/2026-12/Banner%20Interno%20App%20-%201238%20x%20500%20px.jpg"
-  },
-  {
-   "titulo": "Cosplayers De “A Bela E A Fera” São Atração De Domingo (6) No Villa Romana Shopping - Villa Romana Shopping",
-   "resumo": "Dupla caracterizada como personagens do contos de fadas estará na Praça de Eventos, das 14h às 18h, como parte da programação de Natal do empreendimento",
-   "inicio": null,
-   "fim": "2026-12-21",
-   "horario": "das 14h às 18h",
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "16e33013992e",
-   "shopping": "Villa Romana Shopping",
-   "bairro": "Vila Romana",
-   "regiao": "Zona Oeste",
-   "fonte": "Villa Romana Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://villaromanashopping.com.br/novidades/cosplayers-de-a-bela-e-a-fera-sao-atracao-de-domingo-6-no-villa-romana-shopping/",
-   "imagem": "https://villaromanashopping.com.br/wp-content/uploads/2026/12/CABECALHO-SITE-VILLA0712.png"
   },
   {
    "titulo": "Papai Noel e Quarteto Jazz",
@@ -1360,7 +1335,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgyNKX7JFFQ/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTM1NjkwMjQ0NzIwNjczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=0b5yurMOWscQ7kNvwG0Ia4k&_nc_oc=Adp9xuoRYdHWLN8qWCCBOiZmd-ksYsdvo7qsNWnUTzvlTAnsMhpwsfTk98QSxZf0NdM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=SBCOavzlsjFAkzrsSVjHng&_nc_tpa=Q5bMBQJjEDG4S6Jk7CapGwGYiuOX4Of0urAh9QeZy4H7zoK1a8R0o1oA7SOC-uQuJrpqxoyzy8dY31K1&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXgdEaYKglNMYola1OIDrsAJbHiekVO05bM9FHveiikXg&oe=6B2F76C9"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTM1NjkwMjQ0NzIwNjczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=0b5yurMOWscQ7kNvwG0Ia4k&_nc_oc=Adp9xuoRYdHWLN8qWCCBOiZmd-ksYsdvo7qsNWnUTzvlTAnsMhpwsfTk98QSxZf0NdM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=UeK-nrNiagk3E349gZGbyQ&_nc_tpa=Q5bMBQInAjf_CBBEFWpkTY5EBBlPWXA85CiWWZl7DcQRkNOhk3pAFbfC1tETQUVhGNg6i9hlLg7Cmicq&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWwHXKfXezYjKx3RiSkSDTfTyltkTvnM4gAb5uKiBBbqg&oe=6B2FAF09"
   },
   {
    "titulo": "Parece que a lista de presentes do Papai Noel não para de crescer",
@@ -1385,7 +1360,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgqCWcKJaWD/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzA1NzU1MzMwMjMzMjgwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=HQ0JANPTcikQ7kNvwF9Inug&_nc_oc=AdqCd1g057TvHRgYnN_E_vzY3U97aMu6Z6cGvdof70M_uBQoKy0Se1VFU4GjJvtzynw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=SBCOavzlsjFAkzrsSVjHng&_nc_tpa=Q5bMBQJ0twcs_25Je8wrf8sY2z0fZmwTyHYFpC4ZbBy_jvO94bd0p2PmPIB7KLZMdI1rm9V7U7Nb72Nt&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXWMGiuIhfyTaQEF1fgq7-ycvrsZ9BTgQ7nm9QflXntTQ&oe=6B2F648D"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946114706_18502019836108869_1017104398671248093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzA1NzU1MzMwMjMzMjgwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=HQ0JANPTcikQ7kNvwF9Inug&_nc_oc=AdqCd1g057TvHRgYnN_E_vzY3U97aMu6Z6cGvdof70M_uBQoKy0Se1VFU4GjJvtzynw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=UeK-nrNiagk3E349gZGbyQ&_nc_tpa=Q5bMBQIOkCdMHkU4VG4_i1oJ3Kx8hffDtVkgVJZG6Bu-YzZsKJkUhvzKXzGJWmKpCMM8KowEilGFcTde&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXiWMeA6WTHbfzuyBwQm2X-hDPGGpoRNDUQKQ9giQSSIQ&oe=6B2F9CCD"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
