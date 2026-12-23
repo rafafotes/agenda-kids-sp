@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T06:02-03:00",
+ "gerado_em": "2026-12-23T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -101,7 +101,7 @@
    "shopping": "Shopping União",
    "url": "https://www.shoppinguniao.com.br/",
    "status": "ok",
-   "eventos": 1
+   "eventos": 2
   },
   {
    "shopping": "Open Mall The Square",
@@ -414,13 +414,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "936026f6e48e",
+   "id": "8cb91728c4e0",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/20/5d/205d2b53-5e07-4c0f-a11c-626d0e401d55/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -681,13 +681,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "52cea71d9626",
+   "id": "5e9ad836faf9",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/dim8nzgpnx-carrossel-do-analia/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/dim8nzgpnx-carrossel-do-analia/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/30/01/30018bb9-0d89-4897-89ba-b1314f51b36b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -708,13 +708,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "dfed3f04ff06",
+   "id": "5befef14cae3",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/roa5zkqp6b-fotos-com-o-papai-noel/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/roa5zkqp6b-fotos-com-o-papai-noel/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/f4/99/f49904a6-9e5e-4286-881d-894d7f509d90/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -735,13 +735,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "69dfbdab00d3",
+   "id": "693e4f68a95f",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/tgodyan9fh-teatrinho-de-natal/",
+   "url": "https://www.shoppinganaliafranco.com.br/eventos/tgodyan9fh-teatrinho-de-natal/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/66/42/66424d84-26b0-44a8-9b81-7b54c9b56152/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -798,7 +798,7 @@
    "titulo": "Reino Mágico dos Quebra-nozes",
    "resumo": "GRANDE ESPETÁCULO DE NATAL E CHEGADA DO PAPAI NOEL: SÁBADO, 21/11 ÀS 19H - ATRIUM | ÁREA EXTERNA | PISO TÉRREO (ACESSO C) Confira todas as atrações: Decoração Inédita - Atrium | Piso Térreo - Vão Central | Piso Lazer – Rooftop | Piso G4 Árvore de Natal interna de 13 metros com Presépio de Gênova - Vão Central | Piso…",
    "inicio": "2026-11-13",
-   "fim": "2026-12-31",
+   "fim": "2026-12-23",
    "horario": "19h",
    "faixa_etaria": null,
    "gratuito": true,
@@ -931,9 +931,9 @@
   },
   {
    "titulo": "Parquinho de Natal",
-   "resumo": "Um espaço especial para as crianças aproveitarem o clima natalino com brinquedos temáticos. De 21/11 a 03/01 Horário: Segunda à Sábado: 10h às 22h | Domingos e Feriados: 12h às 20h Idade permitida: Livre Local: Atrium | Piso Térreo Bilheteria no local. Ingresso Individual: R$ 25,00 Atrações: Trenzinho de Natal Trenó…",
+   "resumo": "Um espaço especial para as crianças aproveitarem o clima natalino com brinquedos temáticos. De 21/11 a 06/01 Horário: Segunda à Sábado: 10h às 22h | Domingos e Feriados: 12h às 20h Idade permitida: Livre Local: Atrium | Piso Térreo Bilheteria no local. Ingresso Individual: R$ 25,00 Atrações: Trenzinho de Natal Trenó…",
    "inicio": "2026-11-19",
-   "fim": "2027-01-03",
+   "fim": "2027-01-06",
    "horario": "das 10h às 22h",
    "faixa_etaria": null,
    "gratuito": true,
@@ -1032,6 +1032,31 @@
    "tipo_local": "Shopping",
    "url": "https://openmallthesquare.com.br/eventos-nova/#papai-noel-e-quarteto-jazz",
    "imagem": null
+  },
+  {
+   "titulo": "Já imaginou passear por dentro dessa magia?",
+   "resumo": "Já imaginou passear por dentro dessa magia? 🎄✨ Dê o play e confira um pouquinho da nossa decoração de Natal, cheia de encanto, brilho e espírito natalino. Mas não fique só na tela! Ainda dá tempo de visitar a decoração, viver essa experiência de pertinho e garantir aquela foto especial com o Noel. O bom velhinho…",
+   "inicio": null,
+   "fim": "2026-12-24",
+   "horario": null,
+   "faixa_etaria": null,
+   "gratuito": null,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": true,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "7b60e8820dda",
+   "shopping": "Shopping União",
+   "bairro": "Osasco",
+   "regiao": "Grande SP",
+   "fonte": "Shopping União",
+   "tipo_local": "Shopping",
+   "url": "https://www.instagram.com/reel/DhS2WwcAGor/",
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/961630704_18505538797108869_3640475475223853506_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU0NTI3MjU2MzcyMjc5NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=9OBWKC_R-JQQ7kNvwG_P95M&_nc_oc=Adqnny0mSmwzNC_XOSfCwHqiNEvBJMqSJZbDLu7h7IWD6zvvPouiS_IQR_RxgeIg_3U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=icAQgNE1AfecLWXZLec8qQ&_nc_tpa=Q5bMBQJNnbhHj-Qd5tu1yXoW2LuytRDQvV6iX_0e5bDvlEnIIIbvQbN6KVW19-2PDAx8SIZfsjOjgPiR&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVBB-ccaq4uPr6SFvyaTam_zJyUdFgR9oXjhgRQO-5I6w&oe=6B320C66"
   },
   {
    "titulo": "Ernest & Celestine",
@@ -1335,7 +1360,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgyNKX7JFFQ/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTM1NjkwMjQ0NzIwNjczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=0b5yurMOWscQ7kNvwG0Ia4k&_nc_oc=Adp9xuoRYdHWLN8qWCCBOiZmd-ksYsdvo7qsNWnUTzvlTAnsMhpwsfTk98QSxZf0NdM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=TeNZlpP5_Xs0iq7zjxHmQA&_nc_tpa=Q5bMBQJT-FX5o919nTOc7AO7b2KsJf4dqPQSXkI9H5wIf4hLP97Ia21qIwmbTAYwLQpR_8QOKqQMKnwL&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVNkCAuG37oq9_qEMJZ_4eUg0l0cFc4isUQsaTepuwo-A&oe=6B310089"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTM1NjkwMjQ0NzIwNjczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=DeLoQ6mNiNQQ7kNvwE2B-Sr&_nc_oc=AdoeeglhgOeOLaFjmnxywgW3sxaPjkdww5WjOcFcV0VgU5Dhq-o4424c-OAISMuk0Vo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=icAQgNE1AfecLWXZLec8qQ&_nc_tpa=Q5bMBQLqEGL52qLymnlBaqDkg1CK4bf-Nmay96u_c7tJ2m2UvxpQrD0cn4B99apF_DoQUArIasMFSbNU&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVEM6O3lKqeUUMf77VMMFZSxR9U5HwiBrmaTpf1lsI28w&oe=6B3219C9"
   },
   {
    "titulo": "Visite O Trono Do Papai Noel",
