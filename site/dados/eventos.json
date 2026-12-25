@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-12-24T18:02-03:00",
+ "gerado_em": "2026-12-25T06:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
    "url": "https://www.morumbishopping.com.br/eventos/",
    "status": "ok",
-   "eventos": 4
+   "eventos": 2
   },
   {
    "shopping": "Shopping Anália Franco",
    "url": "https://www.shoppinganaliafranco.com.br/eventos/",
    "status": "ok",
-   "eventos": 3
+   "eventos": 2
   },
   {
    "shopping": "Shopping Vila Olímpia",
    "url": "https://www.shoppingvilaolimpia.com.br/eventos/",
    "status": "ok",
-   "eventos": 5
+   "eventos": 4
   },
   {
    "shopping": "JK Iguatemi",
@@ -65,13 +65,13 @@
    "shopping": "Tietê Plaza Shopping",
    "url": "https://tieteplaza.com.br/eventos/",
    "status": "ok",
-   "eventos": 4
+   "eventos": 3
   },
   {
    "shopping": "Shopping Cidade São Paulo",
    "url": "https://shoppingcidadesp.com.br/eventos/",
    "status": "ok",
-   "eventos": 4
+   "eventos": 2
   },
   {
    "shopping": "Villa Romana Shopping",
@@ -101,19 +101,19 @@
    "shopping": "Shopping União",
    "url": "https://www.shoppinguniao.com.br/",
    "status": "ok",
-   "eventos": 2
+   "eventos": 1
   },
   {
    "shopping": "Open Mall The Square",
    "url": "https://openmallthesquare.com.br/eventos-nova/",
    "status": "ok",
-   "eventos": 1
+   "eventos": 0
   },
   {
    "shopping": "Shopping Cidade Jardim",
    "url": "https://www.shoppingcidadejardim.com/acontece-no-cj",
    "status": "ok",
-   "eventos": 2
+   "eventos": 1
   },
   {
    "shopping": "Shopping Penha",
@@ -131,7 +131,7 @@
    "shopping": "Shopping Partage Santana",
    "url": "https://www.partagesantana.com.br/eventos",
    "status": "ok",
-   "eventos": 2
+   "eventos": 1
   },
   {
    "shopping": "Shopping Center Norte",
@@ -177,13 +177,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "3b37216f6839",
+   "id": "008707293209",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/ct3l0ierzp-cinematerna/",
+   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/ct3l0ierzp-cinematerna/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/7d/f2/7df294a4-8402-494c-9b76-8dc1bf00e540/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -204,13 +204,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "add0858f046e",
+   "id": "6ffe604a9d31",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
+   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/12/2d/122df6c7-2d3d-4958-ac17-554ced8d647f/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -283,13 +283,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "16a404d8d258",
+   "id": "4af18b724f78",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/lq4hkob5nu-ebs-escola-brasileira-de-skate/",
+   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/lq4hkob5nu-ebs-escola-brasileira-de-skate/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/57/52/575295ee-a4af-49ff-865c-444146508d62/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -312,13 +312,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "ea9bfcfa4ca2",
+   "id": "519a8988e6e2",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/nhozigchha-quintal-no-terraco/",
+   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/nhozigchha-quintal-no-terraco/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/f3/ed/f3edca18-b4ec-4156-b60d-da99d57ad1c5/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -414,13 +414,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "8cb91728c4e0",
+   "id": "936026f6e48e",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
+   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/20/5d/205d2b53-5e07-4c0f-a11c-626d0e401d55/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -443,13 +443,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "3aaaa72c86d0",
+   "id": "6d9b4725f0bd",
    "shopping": "Shopping Vila Olímpia",
    "bairro": "Vila Olímpia",
    "regiao": "Zona Sul",
    "fonte": "Shopping Vila Olímpia",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/fjigfnncop-vr-land/",
+   "url": "https://www.shoppingvilaolimpia.com.br/lazer-e-eventos/eventos/fjigfnncop-vr-land/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/2f/ad/2fad0a15-93db-43ed-9d90-2c016553f106/painelterreo_920x480.png__0x650_subsampling-2.webp"
   },
   {
@@ -559,31 +559,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Laboratorio-digital-para-Criancas-Com-quantos-blocos-se-faz-um-mundo-.jpg"
   },
   {
-   "titulo": "Roda Gigante Natal 2026",
-   "resumo": "RODA GIGANTE NATAL 2026 | Shopping Cidade São Paulo 13/11 sex. 13/11 a 24/12 RODA GIGANTE NATAL 2026 Aproveite para se divertir na Roda Gigante!🎡🎄✨ 📲Retire seu cupom gratuito no APP do Shopping Cidade São Paulo e apresente na decoração de Natal! O passeio por ordem de chegada, se programe! ⏰ Horário de funcionamento…",
-   "inicio": "2026-11-05",
-   "fim": "2026-12-24",
-   "horario": "das 11h às 22h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "344053583de6",
-   "shopping": "Shopping Cidade São Paulo",
-   "bairro": "Bela Vista (Av. Paulista)",
-   "regiao": "Centro",
-   "fonte": "Shopping Cidade São Paulo",
-   "tipo_local": "Shopping",
-   "url": "https://shoppingcidadesp.com.br/evento/roda-gigante-natal-2026/",
-   "imagem": "https://shoppingcidadesp.com.br/wp-content/uploads/2026/11/cupom_rodagigante.jpg"
-  },
-  {
    "titulo": "Ateliê Criativo",
    "resumo": "com educadores(as) de atividades infantojuvenis do Sesc Interlagos Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Interlagos",
    "inicio": "2026-11-07",
@@ -611,59 +586,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/IMG_2847.jpg"
   },
   {
-   "titulo": "Vila do Carrossel Encantado",
-   "resumo": "Vila do Carrossel Encantado | Tietê Plaza 07/11 sáb. 07/11 a 24/12 Vila do Carrossel Encantado Vila do Carrossel Encantado: O maior Natal da região é aqui! O Natal já chegou ao Tietê Plaza e, neste ano, a magia ganha vida com a Vila do Carrossel Encantado! Inspirada nas tradicionais vilas alpinas e com uma homenagem…",
-   "inicio": "2026-11-07",
-   "fim": "2026-12-24",
-   "horario": "das 12h às 22h",
-   "faixa_etaria": "03 a 12 anos",
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "ca0da920e803",
-   "shopping": "Tietê Plaza Shopping",
-   "bairro": "Jardim Íris / Pirituba",
-   "regiao": "Zona Oeste",
-   "fonte": "Tietê Plaza Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://tieteplaza.com.br/evento/inauguracao-de-natal-vila-do-carrossel-encantado/",
-   "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/10/Site_Natal-26_Chegada-do-Noel_Banner-acontece_2.jpg"
-  },
-  {
-   "titulo": "NATAL NO BOSQUE 🎅🎄",
-   "resumo": "O Natal no Bosque do Shopping Vila Olímpia traz uma programação especial para toda a família. Programe sua visita e venha viver essa experiência com a gente! 🎅 Trono do Papai Noel O Bom Velhinho espera crianças e famílias para o tradicional encontro e as fotos de Natal. Local: 2º piso, Trono do Noel Horário: todos os…",
-   "inicio": "2026-11-08",
-   "fim": "2026-12-24",
-   "horario": "das 12h às 20h",
-   "faixa_etaria": "Livre",
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Diversão",
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "a0d47af241b3",
-   "shopping": "Shopping Vila Olímpia",
-   "bairro": "Vila Olímpia",
-   "regiao": "Zona Sul",
-   "fonte": "Shopping Vila Olímpia",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/urovlczida-natal-no-bosque/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/c4/1c/c41c3312-5e82-4ed2-b116-1208da4513e5/hubimage__0x650_subsampling-2.webp"
-  },
-  {
    "titulo": "Carrossel do Anália",
    "resumo": "O Carrossel do Anália chegou à Praça de Eventos para deixar a temporada de Natal ainda mais divertida. Escolha seu cavalinho, entre na brincadeira e aproveite um programa especial para curtir em família. 🎠 E participar é simples: de 11 de novembro a 31 de dezembro, cadastre no app Multi uma nota fiscal com CPF, de…",
    "inicio": "2026-11-11",
@@ -681,41 +603,14 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "5e9ad836faf9",
+   "id": "52cea71d9626",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/eventos/dim8nzgpnx-carrossel-do-analia/",
+   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/dim8nzgpnx-carrossel-do-analia/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/30/01/30018bb9-0d89-4897-89ba-b1314f51b36b/hubimage__0x650_subsampling-2.png"
-  },
-  {
-   "titulo": "Fotos com o Papai Noel",
-   "resumo": "Prepare a cartinha e capriche no sorriso! A partir de 12 de novembro, é hora de encontrar o Bom Velhinho, entregar a cartinha, contar os pedidos e garantir aquela foto clássica para guardar com carinho. E os pets também estão convidados! 🐾 Com um trono reservado só para eles, toda a família pode fazer parte desse…",
-   "inicio": "2026-11-11",
-   "fim": "2026-12-24",
-   "horario": "das 10h às 22h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Evento"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "5befef14cae3",
-   "shopping": "Shopping Anália Franco",
-   "bairro": "Anália Franco",
-   "regiao": "Zona Leste",
-   "fonte": "Shopping Anália Franco",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/eventos/roa5zkqp6b-fotos-com-o-papai-noel/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/f4/99/f49904a6-9e5e-4286-881d-894d7f509d90/hubimage__0x650_subsampling-2.png"
   },
   {
    "titulo": "Encontro com o Papai Noel no Shopping Metrô Itaquera",
@@ -768,112 +663,6 @@
    "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-11-12-at-16.36.00.jpeg"
   },
   {
-   "titulo": "Horários de atendimento com o Papai Noel",
-   "resumo": "De 14/11 a 24/12, o Papai Noel estará no Partage Santana para receber as crianças e tirar fotos com toda a família! Terça a sábado: 13h às 22h Domingos e feriados: 13h às 20h 24/12: 12h às 18h Informações importantes: - Não haverá atendimento às segundas-feiras. - Intervalo das 17h às 18h. - A fila será encerrada 15…",
-   "inicio": "2026-11-17",
-   "fim": "2026-12-24",
-   "horario": "das 13h às 22h",
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "da5b262b0cba",
-   "shopping": "Shopping Partage Santana",
-   "bairro": "Santana",
-   "regiao": "Zona Norte",
-   "fonte": "Shopping Partage Santana",
-   "tipo_local": "Shopping",
-   "url": "https://www.partagesantana.com.br/eventos?novidade_id=54859",
-   "imagem": "https://sites.madnezz.com.br/api/site/upload/Novidade/202611171713281.png"
-  },
-  {
-   "titulo": "Decoração De Natal",
-   "resumo": "Neste Natal, o Shopping Cidade Jardim convida crianças e adultos a embarcarem em uma experiência mágica e cheia de encantamento! De 18 de novembro a 24 de dezembro, a Praça Central se transforma em um cenário especial inspirado nos bastidores do espetáculo natalino, com atrações interativas, brincadeiras e atividades…",
-   "inicio": "2026-11-18",
-   "fim": "2026-12-24",
-   "horario": null,
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "6b322b34354a",
-   "shopping": "Shopping Cidade Jardim",
-   "bairro": "Cidade Jardim",
-   "regiao": "Zona Oeste",
-   "fonte": "Shopping Cidade Jardim",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingcidadejardim.com/acontece-no-cj#decoracao-de-natal",
-   "imagem": "https://shoppings.jhsfstatic.com/assets/ACONTECE_NATAL_2_jpg_db35f62855.jpeg"
-  },
-  {
-   "titulo": "Encontro com o Papai Noel",
-   "resumo": "As crianças poderão encontrar o Bom Velhinho, compartilhar seus pedidos de Natal e registrar esse momento especial em família. De 22/11 a 24/12 Horários: Segunda à Sábado: 10h às 22h | Intervalos: Das 13h às 14h | Das 15h50 às 16h10 | Das 19h às 20h Domingos e Feriados: 12h às 21h | Intervalos: Das 16h às 17h Idade…",
-   "inicio": "2026-11-19",
-   "fim": "2026-12-24",
-   "horario": "das 10h às 22h",
-   "faixa_etaria": "Livre",
-   "gratuito": true,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Diversão",
-    "Evento"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "84625879fa03",
-   "shopping": "MorumbiShopping",
-   "bairro": "Morumbi",
-   "regiao": "Zona Sul",
-   "fonte": "MorumbiShopping",
-   "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/etdsmqtqfm-encontro-com-o-papai-noel/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/7b/d4/7bd414f4-afd8-4897-8149-7a808a98a811/hubimage__0x650_subsampling-2.png"
-  },
-  {
-   "titulo": "Oficina de Cartinhas",
-   "resumo": "Um espaço lúdico para as crianças soltarem a imaginação e escreverem suas cartinhas, compartilhando seus desejos para o Natal. De 21/11 a 24/12 Horários: Segunda à Sábado: 10h às 22h | Domingos e Feriados: 12h às 20h Idade permitida: Até 12 anos Local: Piso Superior | Próximo a ZARA Evento gratuito. Não é necessário…",
-   "inicio": "2026-11-19",
-   "fim": "2026-12-24",
-   "horario": "das 10h às 22h",
-   "faixa_etaria": "até 12 anos",
-   "gratuito": true,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Infantil",
-    "Oficina"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "6d78b377c83b",
-   "shopping": "MorumbiShopping",
-   "bairro": "Morumbi",
-   "regiao": "Zona Sul",
-   "fonte": "MorumbiShopping",
-   "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/faqdet7ayw-oficina-de-cartinhas/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/76/cd/76cd4241-6e13-485e-bd1c-437d88e2ddf1/hubimage__0x650_subsampling-2.png"
-  },
-  {
    "titulo": "Parquinho de Natal",
    "resumo": "Um espaço especial para as crianças aproveitarem o clima natalino com brinquedos temáticos. De 21/11 a 06/01 Horário: Segunda à Sábado: 10h às 22h | Domingos e Feriados: 12h às 20h Idade permitida: Livre Local: Atrium | Piso Térreo Bilheteria no local. Ingresso Individual: R$ 25,00 Atrações: Trenzinho de Natal Trenó…",
    "inicio": "2026-11-19",
@@ -891,13 +680,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "a0f2e1cf257f",
+   "id": "afeb36a099b7",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/gaul4l4qwh-parquinho-de-natal/",
+   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/gaul4l4qwh-parquinho-de-natal/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/64/0e/640e75d6-2949-48fd-9806-0ea0c3730a3b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -949,58 +738,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.shoppingjardimsul.com.br/evento/vrland-estreia-temporada-inedita-no-shopping-jardim-sul",
    "imagem": "https://www.shoppingjardimsul.com.br/sites/shopping-jardim-sul/files/shopping-media/Evento/2026-12/Banner%20Interno%20App%20-%201238%20x%20500%20px.jpg"
-  },
-  {
-   "titulo": "Papai Noel e Quarteto Jazz",
-   "resumo": "Palco Praça Gratuito Atividade infantil",
-   "inicio": "2026-12-21",
-   "fim": "2026-12-24",
-   "horario": null,
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "08808a5072f1",
-   "shopping": "Open Mall The Square",
-   "bairro": "Granja Viana (Cotia)",
-   "regiao": "Grande SP",
-   "fonte": "Open Mall The Square",
-   "tipo_local": "Shopping",
-   "url": "https://openmallthesquare.com.br/eventos-nova/#papai-noel-e-quarteto-jazz",
-   "imagem": null
-  },
-  {
-   "titulo": "Já imaginou passear por dentro dessa magia?",
-   "resumo": "Já imaginou passear por dentro dessa magia? 🎄✨ Dê o play e confira um pouquinho da nossa decoração de Natal, cheia de encanto, brilho e espírito natalino. Mas não fique só na tela! Ainda dá tempo de visitar a decoração, viver essa experiência de pertinho e garantir aquela foto especial com o Noel. O bom velhinho…",
-   "inicio": null,
-   "fim": "2026-12-24",
-   "horario": null,
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "7b60e8820dda",
-   "shopping": "Shopping União",
-   "bairro": "Osasco",
-   "regiao": "Grande SP",
-   "fonte": "Shopping União",
-   "tipo_local": "Shopping",
-   "url": "https://www.instagram.com/reel/DhS2WwcAGor/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/961630704_18505538797108869_3640475475223853506_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU0NTI3MjU2MzcyMjc5NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=9OBWKC_R-JQQ7kNvwG_P95M&_nc_oc=Adqnny0mSmwzNC_XOSfCwHqiNEvBJMqSJZbDLu7h7IWD6zvvPouiS_IQR_RxgeIg_3U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xdahXY01HdmKR-betCvsuw&_nc_tpa=Q5bMBQJZNNzJ07u37xKPVx4y7SbZTITkxVfRbD9zwyqT-ruopI1bSycQtFRXStfP_JqpDX_Yb9N2eSpR&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUN7lI4k5xKcykqSdytVBfaRdKjdOTtwmSZcpqZfZYAGw&oe=6B335DE6"
   },
   {
    "titulo": "Ernest & Celestine",
@@ -1304,32 +1041,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/DgyNKX7JFFQ/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTM1NjkwMjQ0NzIwNjczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=DeLoQ6mNiNQQ7kNvwE2B-Sr&_nc_oc=AdoeeglhgOeOLaFjmnxywgW3sxaPjkdww5WjOcFcV0VgU5Dhq-o4424c-OAISMuk0Vo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xdahXY01HdmKR-betCvsuw&_nc_tpa=Q5bMBQI3J9CZP2U57XmJnDUoCzEBa6PxlM_DFK5yJY_JQrVvFUo9HU8hFwOjtTEqhhaiYuCVu_GDlAy8&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWG0AKKC7rbyV33fOF3gRyjGxOvmx0yOqAWE6YNpEjYGQ&oe=6B336B49"
-  },
-  {
-   "titulo": "Visite O Trono Do Papai Noel",
-   "resumo": "VISITE O TRONO DO PAPAI NOEL | Shopping Cidade São Paulo VISITE O TRONO DO PAPAI NOEL O Natal chegou no Cidade SP! Venha visitar o Trono do Papai Noel🎄 📲Registre esse momento especial e marque o Shopping no Instagram @shoppingcidadesp ⏰ Horário de atendimento: Segunda a sábado: das 12h às 20h Atendimento por ordem de…",
-   "inicio": null,
-   "fim": null,
-   "horario": "das 12h às 20h",
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "eb2bc33f2f44",
-   "shopping": "Shopping Cidade São Paulo",
-   "bairro": "Bela Vista (Av. Paulista)",
-   "regiao": "Centro",
-   "fonte": "Shopping Cidade São Paulo",
-   "tipo_local": "Shopping",
-   "url": "https://shoppingcidadesp.com.br/evento/visite-o-trono-do-papai-noel/",
-   "imagem": "https://shoppingcidadesp.com.br/wp-content/uploads/2026/11/App_1080X1080-100.jpg"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952245872_4489472818030845_807508036814150082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTM1NjkwMjQ0NzIwNjczNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=DeLoQ6mNiNQQ7kNvwE2B-Sr&_nc_oc=AdoeeglhgOeOLaFjmnxywgW3sxaPjkdww5WjOcFcV0VgU5Dhq-o4424c-OAISMuk0Vo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=z_KlrWP3Xucotk8dSj2stw&_nc_tpa=Q5bMBQLbH2A8tM_QHZKIs4u6NYlaPwAd2QfdJAIRBA97aUe3MejtJ7lSqTUjxaSn7T34MrGdjLNVCbnC&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVYczXbwxe1fqzQcxGkLr_sFdi8vaSY9yvo50UaqIkBqQ&oe=6B33A389"
   },
   {
    "titulo": "West Plaza",
