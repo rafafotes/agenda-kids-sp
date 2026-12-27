@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T18:02-03:00",
+ "gerado_em": "2026-12-27T06:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -155,7 +155,7 @@
    "shopping": "Sesc SP",
    "url": "https://www.sescsp.org.br/programacao/",
    "status": "erro: HTTPError: HTTP Error 403: Forbidden",
-   "eventos": 6
+   "eventos": 5
   }
  ],
  "eventos": [
@@ -204,13 +204,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "6ffe604a9d31",
+   "id": "add0858f046e",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
+   "url": "https://www.morumbishopping.com.br/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/12/2d/122df6c7-2d3d-4958-ac17-554ced8d647f/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -453,31 +453,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/2f/ad/2fad0a15-93db-43ed-9d90-2c016553f106/painelterreo_920x480.png__0x650_subsampling-2.webp"
   },
   {
-   "titulo": "Nacional Kart",
-   "resumo": "Nacional Kart | Tietê Plaza 23/10 sex. 23/10 a 31/03 Nacional Kart Acelere a diversão no Tietê Plaza! Prepare-se para viver uma experiência cheia de adrenalina e velocidade! O Tietê Plaza recebe o Nacional Kart , a primeira pista de kart indoor da região Noroeste de São Paulo, trazendo uma nova opção de lazer para os…",
-   "inicio": "2026-10-23",
-   "fim": "2027-03-31",
-   "horario": "das 14h às 22h",
-   "faixa_etaria": "a partir de 12 anos",
-   "gratuito": true,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "66ff8e3461f0",
-   "shopping": "Tietê Plaza Shopping",
-   "bairro": "Jardim Íris / Pirituba",
-   "regiao": "Zona Oeste",
-   "fonte": "Tietê Plaza Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://tieteplaza.com.br/evento/nacional-kart/",
-   "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-10-23-at-15.33.46.jpeg"
-  },
-  {
    "titulo": "Esporte Criança (3 a 6 anos)",
    "resumo": "Com educadores(as) de atividades físicas do Sesc Avenida Paulista. Público: Crianças Categorias: Esporte e Atividade Física Atividade gratuita Unidade: Sesc Avenida Paulista",
    "inicio": "2026-11-05",
@@ -557,33 +532,6 @@
    "tipo_local": "Sesc",
    "url": "https://www.sescsp.org.br/programacao/laboratorio-digital-para-criancas-com-quantos-blocos-se-faz-um-mundo",
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Laboratorio-digital-para-Criancas-Com-quantos-blocos-se-faz-um-mundo-.jpg"
-  },
-  {
-   "titulo": "Ateliê Criativo",
-   "resumo": "com educadores(as) de atividades infantojuvenis do Sesc Interlagos Público: Crianças Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Interlagos",
-   "inicio": "2026-11-07",
-   "fim": "2026-12-26",
-   "horario": "próxima sessão 28/11 às 16h30",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "2a0c76779b6f",
-   "shopping": "Sesc Interlagos",
-   "bairro": "Interlagos",
-   "regiao": "Zona Sul",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/atelie-criativo-5",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/IMG_2847.jpg"
   },
   {
    "titulo": "Carrossel do Anália",
@@ -680,13 +628,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "afeb36a099b7",
+   "id": "a0f2e1cf257f",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/gaul4l4qwh-parquinho-de-natal/",
+   "url": "https://www.morumbishopping.com.br/eventos/gaul4l4qwh-parquinho-de-natal/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/64/0e/640e75d6-2949-48fd-9806-0ea0c3730a3b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -969,6 +917,31 @@
    "imagem": "https://shoppingcidadesp.com.br/wp-content/uploads/2026/06/202612_ECVR_RDP_Enxoval_Endereco_wide-16x9-1-1024x576.png"
   },
   {
+   "titulo": "Nacional Kart",
+   "resumo": "Nacional Kart | Tietê Plaza 23/10 sex. 23/10 a 31/03 Nacional Kart Acelere a diversão no Tietê Plaza! Prepare-se para viver uma experiência cheia de adrenalina e velocidade! O Tietê Plaza recebe o Nacional Kart , a primeira pista de kart indoor da região Noroeste de São Paulo, trazendo uma nova opção de lazer para os…",
+   "inicio": "2027-03-31",
+   "fim": "2027-10-23",
+   "horario": "das 14h às 22h",
+   "faixa_etaria": "a partir de 12 anos",
+   "gratuito": true,
+   "agendamento": true,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "66ff8e3461f0",
+   "shopping": "Tietê Plaza Shopping",
+   "bairro": "Jardim Íris / Pirituba",
+   "regiao": "Zona Oeste",
+   "fonte": "Tietê Plaza Shopping",
+   "tipo_local": "Shopping",
+   "url": "https://tieteplaza.com.br/evento/nacional-kart/",
+   "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-10-23-at-15.33.46.jpeg"
+  },
+  {
    "titulo": "Até o Papai Noel precisa de uma pausa para recarregar as energias, ainda mais depois de ta…",
    "resumo": "Até o Papai Noel precisa de uma pausa para recarregar as energias, ainda mais depois de tanto trabalho preparando os presentes e espalhando a magia do Natal. O bom velhinho sentiu que estava precisando mesmo era de uma boa noite de sono. E o destino escolhido para encontrar o descanso perfeito? A Probel Colchões…",
    "inicio": null,
@@ -991,7 +964,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dhai_YoBKhN/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=M0vEYTmfKtMQ7kNvwHUX2UQ&_nc_oc=AdrSJKu1c0UkEaOzre5ptiX2SsbOLnF9aTuszOmAH6Mt_lg8aD833IYcgWTqqT0t5ns&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=qdBjYAI5FeoieKYn4VP4lg&_nc_tpa=Q5bMBQLgYJsvynHcQPRKPZXDlAMqo8r1NysnZBR4ZK4IsGoC4lSdduGklYjZ7qdFQ6KL3qOqQrv9-Lxy&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVLJpmgagujIwl8O84ZnzMjvkZTyL9aE2-N1qfS7if8Qw&oe=6B35FFA3"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=M0vEYTmfKtMQ7kNvwHUX2UQ&_nc_oc=AdrSJKu1c0UkEaOzre5ptiX2SsbOLnF9aTuszOmAH6Mt_lg8aD833IYcgWTqqT0t5ns&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=78K8iAVDSIwuXg9AzSiMrQ&_nc_tpa=Q5bMBQKpGHciA1U-R68p34-DQPBjJuEldkUMOsliZeOOigPEokEMSVyMwTapfMjt-s4M8sLdLl7QH6i9&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYLUDkcX2HhaViU6L1DnnQraB1knVVo2kvNb_zICDwGSQ&oe=6B3637E3"
   },
   {
    "titulo": "Cinematerna",
