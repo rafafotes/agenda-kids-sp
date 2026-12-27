@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T06:02-03:00",
+ "gerado_em": "2026-12-27T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -83,7 +83,7 @@
    "shopping": "Shopping Itaquera",
    "url": "https://www.shoppingitaquera.com.br/novidades",
    "status": "ok",
-   "eventos": 6
+   "eventos": 5
   },
   {
    "shopping": "Shopping D",
@@ -561,31 +561,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/30/01/30018bb9-0d89-4897-89ba-b1314f51b36b/hubimage__0x650_subsampling-2.png"
   },
   {
-   "titulo": "Encontro com o Papai Noel no Shopping Metrô Itaquera",
-   "resumo": "A magia do Natal chegou ao Shopping Metrô Itaquera, e o bom velhinho já está esperando por você e toda a sua família para celebrar essa época tão especial! Traga as crianças, prepare a lista de pedidos e venha viver momentos inesquecíveis, tirar lindas fotos e sentir de perto todo o encanto natalino. Dias e Horários…",
-   "inicio": "2026-11-12",
-   "fim": "2026-12-27",
-   "horario": "das 10h às 22h",
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "0c8fa5fa4947",
-   "shopping": "Shopping Itaquera",
-   "bairro": "Itaquera",
-   "regiao": "Zona Leste",
-   "fonte": "Shopping Itaquera",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingitaquera.com.br/novidade/encontro-com-o-papai-noel-no-shopping-metro-itaquera",
-   "imagem": "https://www.shoppingitaquera.com.br/sites/metro-itaquera/files/shopping-media/Novidade/2026-11/2956.5_Ita_NatalBrinquedos_BannerSite_App_1238x500px%20%281%29.jpg"
-  },
-  {
    "titulo": "Os Smurfs",
    "resumo": "Os Smurfs | Tietê Plaza 12/11 12/11 a 03/01 Os Smurfs Prepare-se para viver uma aventura mágica ao lado dos personagens mais queridos da Vila dos Smurfs! 💙🍄 Os Smurfs chegaram ao Tietê Plaza com uma atração temática que promete muita diversão, brincadeiras e momentos especiais para toda a família. Em um ambiente…",
    "inicio": "2026-11-12",
@@ -964,7 +939,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dhai_YoBKhN/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=M0vEYTmfKtMQ7kNvwHUX2UQ&_nc_oc=AdrSJKu1c0UkEaOzre5ptiX2SsbOLnF9aTuszOmAH6Mt_lg8aD833IYcgWTqqT0t5ns&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=78K8iAVDSIwuXg9AzSiMrQ&_nc_tpa=Q5bMBQKpGHciA1U-R68p34-DQPBjJuEldkUMOsliZeOOigPEokEMSVyMwTapfMjt-s4M8sLdLl7QH6i9&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYLUDkcX2HhaViU6L1DnnQraB1knVVo2kvNb_zICDwGSQ&oe=6B3637E3"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=cX4DXrEoWpAQ7kNvwGr-vyz&_nc_oc=AdrD5v-J0ma7zPqL1ah1Ewb_sRlNGz3hQTwIFLCrxaz_3d3-SWLO6OnHKgYXgZKd-p4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Cq0Gwy1bIeUQsO5ZCH8NKQ&_nc_tpa=Q5bMBQJ6CUw3MiKeGkBSxHi9II04tfn7LtvR7mUsiVtx2KY2nqFzhKd31bqrW18ceMEMxiiIsqTkHPdz&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbKv39j217FOblACd1h0TQ65oZl5X3UeuZ78TQAbzOthA&oe=6B375123"
   },
   {
    "titulo": "Cinematerna",
