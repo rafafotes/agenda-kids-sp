@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T18:02-03:00",
+ "gerado_em": "2026-12-28T06:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -83,7 +83,7 @@
    "shopping": "Shopping Itaquera",
    "url": "https://www.shoppingitaquera.com.br/novidades",
    "status": "ok",
-   "eventos": 5
+   "eventos": 4
   },
   {
    "shopping": "Shopping D",
@@ -155,7 +155,7 @@
    "shopping": "Sesc SP",
    "url": "https://www.sescsp.org.br/programacao/",
    "status": "erro: HTTPError: HTTP Error 403: Forbidden",
-   "eventos": 5
+   "eventos": 3
   }
  ],
  "eventos": [
@@ -414,13 +414,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "8cb91728c4e0",
+   "id": "936026f6e48e",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
+   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/omat9gclyx-human-bodies-maravilhas-do-corpo-humano/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/20/5d/205d2b53-5e07-4c0f-a11c-626d0e401d55/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -507,33 +507,6 @@
    "imagem": "https://www.sescsp.org.br/wp-content/uploads/2022/02/Esporte-Crianças-6-a-10_ft-Julia-Parpulov-12.jpg"
   },
   {
-   "titulo": "Laboratório digital para Crianças - Com quantos blocos se faz um mundo?",
-   "resumo": "Com equipe educadora do Sesc Bom Retiro Público: Diversas idades Categorias: Cursos e Oficinas Atividade gratuita Unidade: Sesc Bom Retiro",
-   "inicio": "2026-11-05",
-   "fim": "2026-12-27",
-   "horario": "próxima sessão 29/11 às 12h",
-   "faixa_etaria": null,
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Cursos e Oficinas"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "3847613a6ea8",
-   "shopping": "Sesc Bom Retiro",
-   "bairro": "Bom Retiro",
-   "regiao": "Centro",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/laboratorio-digital-para-criancas-com-quantos-blocos-se-faz-um-mundo",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/Laboratorio-digital-para-Criancas-Com-quantos-blocos-se-faz-um-mundo-.jpg"
-  },
-  {
    "titulo": "Carrossel do Anália",
    "resumo": "O Carrossel do Anália chegou à Praça de Eventos para deixar a temporada de Natal ainda mais divertida. Escolha seu cavalinho, entre na brincadeira e aproveite um programa especial para curtir em família. 🎠 E participar é simples: de 11 de novembro a 31 de dezembro, cadastre no app Multi uma nota fiscal com CPF, de…",
    "inicio": "2026-11-11",
@@ -551,13 +524,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "5e9ad836faf9",
+   "id": "52cea71d9626",
    "shopping": "Shopping Anália Franco",
    "bairro": "Anália Franco",
    "regiao": "Zona Leste",
    "fonte": "Shopping Anália Franco",
    "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/eventos/dim8nzgpnx-carrossel-do-analia/",
+   "url": "https://www.shoppinganaliafranco.com.br/lazer-e-eventos/eventos/dim8nzgpnx-carrossel-do-analia/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/30/01/30018bb9-0d89-4897-89ba-b1314f51b36b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -613,31 +586,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/64/0e/640e75d6-2949-48fd-9806-0ea0c3730a3b/hubimage__0x650_subsampling-2.png"
   },
   {
-   "titulo": "Pintando no Escuro",
-   "resumo": "Que tal viver um momento artístico cheio de cor, brilho e imaginação neste fim de ano? O Shopping Metrô Itaquera recebe o Pintando no Escuro — Ateliê & Splash, uma atração interativa em que a arte ganha vida com tintas neon sob luz negra, criando um cenário encantador com clima natalino para toda a família. O espaço…",
-   "inicio": "2026-12-03",
-   "fim": "2026-12-27",
-   "horario": "das 14h às 22h",
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "63452eaaa3ac",
-   "shopping": "Shopping Itaquera",
-   "bairro": "Itaquera",
-   "regiao": "Zona Leste",
-   "fonte": "Shopping Itaquera",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingitaquera.com.br/novidade/pintando-no-escuro-atelie-splash-uma-experiencia-criativa-e-luminosa-no-shopping-metro",
-   "imagem": "https://www.shoppingitaquera.com.br/sites/metro-itaquera/files/shopping-media/Novidade/2026-12/2998.1_Enxoval_de_Pecas_Pintando_no_Escuro_Ita_Banner_app_1238x500.jpg"
-  },
-  {
    "titulo": "VRLand estreia temporada inédita no Shopping Jardim Sul",
    "resumo": "A partir de 09 de dezembro, o Shopping Jardim Sul recebe o VR LAND EXP, uma atração temporária de realidade virtual com opções de lazer imersivo para toda a família, amigos e grupos. Confira as atrações disponíveis: Flash Car: simulador de corrida futurista com modo multiplayer online. Space Shuttle: plataforma…",
    "inicio": "2026-12-09",
@@ -661,33 +609,6 @@
    "tipo_local": "Shopping",
    "url": "https://www.shoppingjardimsul.com.br/evento/vrland-estreia-temporada-inedita-no-shopping-jardim-sul",
    "imagem": "https://www.shoppingjardimsul.com.br/sites/shopping-jardim-sul/files/shopping-media/Evento/2026-12/Banner%20Interno%20App%20-%201238%20x%20500%20px.jpg"
-  },
-  {
-   "titulo": "Ernest & Celestine",
-   "resumo": "Dir. Stéphane Aubier, Vincent Patar e Benjamin Renner Público: Crianças, Diversas idades Categorias: Cinema Unidade: Sesc Pompeia",
-   "inicio": "2026-12-27",
-   "fim": "2026-12-27",
-   "horario": "próxima sessão 27/12 às 16h30",
-   "faixa_etaria": null,
-   "gratuito": false,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://www.sescsp.org.br/programacao/ernest-e-celestine",
-   "natal": false,
-   "categorias": [
-    "Cinema"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "ee1f601b5270",
-   "shopping": "Sesc Pompeia",
-   "bairro": "Pompeia",
-   "regiao": "Zona Oeste",
-   "fonte": "Sesc SP",
-   "tipo_local": "Sesc",
-   "url": "https://www.sescsp.org.br/programacao/ernest-e-celestine",
-   "imagem": "https://www.sescsp.org.br/wp-content/uploads/2026/10/ernestecelestineplanocriticoanimacao.jpg"
   },
   {
    "titulo": "CineMaterna Com Papai Noel E Estreias De Vingadores E Duna Marcam Semana No Villa Romana Shopping - Villa Romana Shopping",
@@ -939,7 +860,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dhai_YoBKhN/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=cX4DXrEoWpAQ7kNvwGr-vyz&_nc_oc=AdrD5v-J0ma7zPqL1ah1Ewb_sRlNGz3hQTwIFLCrxaz_3d3-SWLO6OnHKgYXgZKd-p4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Cq0Gwy1bIeUQsO5ZCH8NKQ&_nc_tpa=Q5bMBQJ6CUw3MiKeGkBSxHi9II04tfn7LtvR7mUsiVtx2KY2nqFzhKd31bqrW18ceMEMxiiIsqTkHPdz&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbKv39j217FOblACd1h0TQ65oZl5X3UeuZ78TQAbzOthA&oe=6B375123"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=cX4DXrEoWpAQ7kNvwGr-vyz&_nc_oc=AdrD5v-J0ma7zPqL1ah1Ewb_sRlNGz3hQTwIFLCrxaz_3d3-SWLO6OnHKgYXgZKd-p4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Op8UTv6J2BR9ef7soAlBZg&_nc_tpa=Q5bMBQLHyrvvw9JIKuH1bwG2o0Cw6QaQ8oPIIFc_F7G-ye4gUJBRHOsPUlV0ldDWw8hSLAhMIwfzsWSy&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQb4fMsjH_kjxdK1mFrmJIQI4dyfapoOIgejBBjHqTiK6Q&oe=6B378963"
   },
   {
    "titulo": "Cinematerna",
