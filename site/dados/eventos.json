@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T18:02-03:00",
+ "gerado_em": "2026-12-29T06:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -77,7 +77,7 @@
    "shopping": "Villa Romana Shopping",
    "url": "https://villaromanashopping.com.br/novidades/",
    "status": "ok",
-   "eventos": 4
+   "eventos": 2
   },
   {
    "shopping": "Shopping Itaquera",
@@ -611,56 +611,6 @@
    "imagem": "https://www.shoppingjardimsul.com.br/sites/shopping-jardim-sul/files/shopping-media/Evento/2026-12/Banner%20Interno%20App%20-%201238%20x%20500%20px.jpg"
   },
   {
-   "titulo": "CineMaterna Com Papai Noel E Estreias De Vingadores E Duna Marcam Semana No Villa Romana Shopping - Villa Romana Shopping",
-   "resumo": "Sessão especial de Natal para famílias com bebês acontece na terça-feira (15); grandes lançamentos chegam aos cinemas nos dias 16 e 17",
-   "inicio": null,
-   "fim": "2026-12-28",
-   "horario": null,
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "62ddff1e1044",
-   "shopping": "Villa Romana Shopping",
-   "bairro": "Vila Romana",
-   "regiao": "Zona Oeste",
-   "fonte": "Villa Romana Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://villaromanashopping.com.br/novidades/cinematerna-com-papai-noel-e-estreias-de-vingadores-e-duna-marcam-semana-no-villa-romana-shopping/",
-   "imagem": "https://villaromanashopping.com.br/wp-content/uploads/2026/12/Design-sem-nome-13.png"
-  },
-  {
-   "titulo": "Programação De Cinema Para Dezembro: Vingadores: Doutor Destino, Duna 3 E Outras Estreias No Villa Romana Shopping - Villa Romana Shopping",
-   "resumo": "Do reencontro com personagens que marcaram a infância ao retorno de algumas das maiores franquias do cinema contemporâneo, dezembro de 2026 reúne atrações",
-   "inicio": null,
-   "fim": "2026-12-28",
-   "horario": null,
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "a48832549006",
-   "shopping": "Villa Romana Shopping",
-   "bairro": "Vila Romana",
-   "regiao": "Zona Oeste",
-   "fonte": "Villa Romana Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://villaromanashopping.com.br/novidades/programacao-de-cinema-para-dezembro-vingadores-doutor-destino-duna-3-e-outras-estreias-no-villa-romana-shopping/",
-   "imagem": "https://villaromanashopping.com.br/wp-content/uploads/2026/12/Design-sem-nome-16.jpg"
-  },
-  {
    "titulo": "Tradicional Saldo De Fim De Ano Da Zara Começa Em 29 De Dezembro No Villa Romana Shopping - Villa Romana Shopping",
    "resumo": "Itens selecionados das coleções feminina, masculina e infantil terão preços reduzidos; pelo aplicativo da marca espanhola, as ofertas começam na noite anterior",
    "inicio": "2026-12-29",
@@ -885,7 +835,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dhai_YoBKhN/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=cX4DXrEoWpAQ7kNvwGr-vyz&_nc_oc=AdrD5v-J0ma7zPqL1ah1Ewb_sRlNGz3hQTwIFLCrxaz_3d3-SWLO6OnHKgYXgZKd-p4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=xUsaqHfDcjynmXVpC3E5dA&_nc_tpa=Q5bMBQI1vE1CRc-5DPuSorLZks9jyB_D0e0jaV3yinGL6dxskRqx5qF5Cm0ClYHEAzokCXX2CR8UMaDe&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYOsIkaTgotGgjQRCESsnQVxjRm8Ya08gpUGTKetRgiGg&oe=6B38A2A3"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=cX4DXrEoWpAQ7kNvwGr-vyz&_nc_oc=AdrD5v-J0ma7zPqL1ah1Ewb_sRlNGz3hQTwIFLCrxaz_3d3-SWLO6OnHKgYXgZKd-p4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=L7g4kOb8FIeAslgvOB2Fbw&_nc_tpa=Q5bMBQJZzqX6hjGwoYTh2fSO6yFgyyhMPmika2Y3NJNqCNEoWF5Q9bW33GPRDeP9M22501FRGZcG3m8-&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQa-8ZQL4v3uBkDxSK_qZDl8VGYnBX8tx3jqcYuyceJb1A&oe=6B38DAE3"
   },
   {
    "titulo": "Cinematerna",
