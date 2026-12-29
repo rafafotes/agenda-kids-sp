@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T06:02-03:00",
+ "gerado_em": "2026-12-29T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -101,7 +101,7 @@
    "shopping": "Shopping União",
    "url": "https://www.shoppinguniao.com.br/",
    "status": "ok",
-   "eventos": 1
+   "eventos": 2
   },
   {
    "shopping": "Open Mall The Square",
@@ -813,6 +813,31 @@
    "imagem": "https://tieteplaza.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-10-23-at-15.33.46.jpeg"
   },
   {
+   "titulo": "A nossa retrospectiva de 2026 tem um protagonista: você!",
+   "resumo": "A nossa retrospectiva de 2026 tem um protagonista: você! Aquele encontro que finalmente saiu do grupo de WhatsApp, um passeio em família, uma descoberta inesperada ou até aquele café que virou tradição. São esses pequenos momentos que fazem a nossa história. Conta pra gente nos comentários: qual memória de 2026 você…",
+   "inicio": null,
+   "fim": null,
+   "horario": null,
+   "faixa_etaria": null,
+   "gratuito": null,
+   "agendamento": false,
+   "como_agendar": null,
+   "link_inscricao": null,
+   "natal": false,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "d03d9ed2b1f0",
+   "shopping": "Shopping União",
+   "bairro": "Osasco",
+   "regiao": "Grande SP",
+   "fonte": "Shopping União",
+   "tipo_local": "Shopping",
+   "url": "https://www.instagram.com/p/DhiDj7hDTwm/",
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/970780981_18507114370108869_4997613837527575357_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgyNTQ3NzA2ODExMDg4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=2oMFbTwu35oQ7kNvwHuDLY6&_nc_oc=Adq0uNyabjsGXPsdMFc8yAZqQ1TjseALuePJ7WtZXy165soeq8aHomvKdcdhXdvFH2c&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Aug_NE0RiH1zKsVYAPqmcQ&_nc_tpa=Q5bMBQLxZp8OIePb0UOFCy_DJX77BUS0W8UiLZ68SyMbsJ6I-Pz09VOjPf03hIBEJV36h9CN4Ho61teP&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaK9IBjwcZ95h2H36o40GhWZJ0gfJQN06vyg2OrMgZMiA&oe=6B39DAF3"
+  },
+  {
    "titulo": "Até o Papai Noel precisa de uma pausa para recarregar as energias, ainda mais depois de ta…",
    "resumo": "Até o Papai Noel precisa de uma pausa para recarregar as energias, ainda mais depois de tanto trabalho preparando os presentes e espalhando a magia do Natal. O bom velhinho sentiu que estava precisando mesmo era de uma boa noite de sono. E o destino escolhido para encontrar o descanso perfeito? A Probel Colchões…",
    "inicio": null,
@@ -835,7 +860,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dhai_YoBKhN/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=cX4DXrEoWpAQ7kNvwGr-vyz&_nc_oc=AdrD5v-J0ma7zPqL1ah1Ewb_sRlNGz3hQTwIFLCrxaz_3d3-SWLO6OnHKgYXgZKd-p4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=L7g4kOb8FIeAslgvOB2Fbw&_nc_tpa=Q5bMBQJZzqX6hjGwoYTh2fSO6yFgyyhMPmika2Y3NJNqCNEoWF5Q9bW33GPRDeP9M22501FRGZcG3m8-&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQa-8ZQL4v3uBkDxSK_qZDl8VGYnBX8tx3jqcYuyceJb1A&oe=6B38DAE3"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=cX4DXrEoWpAQ7kNvwGr-vyz&_nc_oc=AdrD5v-J0ma7zPqL1ah1Ewb_sRlNGz3hQTwIFLCrxaz_3d3-SWLO6OnHKgYXgZKd-p4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Aug_NE0RiH1zKsVYAPqmcQ&_nc_tpa=Q5bMBQL6ZgfTSPQdV4c51Pt1myBmQG0BgEgGkmu7NaDkSyoa1tzQWqoJh_86_R4AYmMpUg4nqc9Lcmkr&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQZW9G7uTe0cfTgzcqrer4QwqxO6SLoEUVguqnT4RtNSnQ&oe=6B39F423"
   },
   {
    "titulo": "Cinematerna",
