@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T06:02-03:00",
+ "gerado_em": "2026-12-30T18:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
@@ -125,7 +125,7 @@
    "shopping": "Shopping Frei Caneca",
    "url": "https://freicanecashopping.com.br/pt-BR/acontece",
    "status": "ok",
-   "eventos": 0
+   "eventos": 2
   },
   {
    "shopping": "Shopping Partage Santana",
@@ -204,13 +204,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "6ffe604a9d31",
+   "id": "add0858f046e",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
+   "url": "https://www.morumbishopping.com.br/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/12/2d/122df6c7-2d3d-4958-ac17-554ced8d647f/hubimage__0x650_subsampling-2.webp"
   },
   {
@@ -576,13 +576,13 @@
    "inscricoes_abrem": null,
    "esgotado": false,
    "analisado_por": "heuristica",
-   "id": "afeb36a099b7",
+   "id": "a0f2e1cf257f",
    "shopping": "MorumbiShopping",
    "bairro": "Morumbi",
    "regiao": "Zona Sul",
    "fonte": "MorumbiShopping",
    "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/lazer-e-eventos/eventos/gaul4l4qwh-parquinho-de-natal/",
+   "url": "https://www.morumbishopping.com.br/eventos/gaul4l4qwh-parquinho-de-natal/",
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/64/0e/640e75d6-2949-48fd-9806-0ea0c3730a3b/hubimage__0x650_subsampling-2.png"
   },
   {
@@ -763,6 +763,56 @@
    "imagem": "https://shoppingcidadesp.com.br/wp-content/uploads/2026/06/202612_ECVR_RDP_Enxoval_Endereco_wide-16x9-1-1024x576.png"
   },
   {
+   "titulo": "Ateliê  no Frei",
+   "resumo": "Oficinas de cerâmica",
+   "inicio": "2027-01-17",
+   "fim": "2027-01-31",
+   "horario": null,
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": true,
+   "como_agendar": null,
+   "link_inscricao": "https://eventos.besistemas.com.br/freicaneca/event/nmvr3hykyuma5v6u/atelie-no-frei",
+   "natal": false,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "d6a765ebf5fe",
+   "shopping": "Shopping Frei Caneca",
+   "bairro": "Consolação",
+   "regiao": "Centro",
+   "fonte": "Shopping Frei Caneca",
+   "tipo_local": "Shopping",
+   "url": "https://eventos.besistemas.com.br/freicaneca/event/nmvr3hykyuma5v6u/atelie-no-frei",
+   "imagem": "https://eventos.besistemas.com.br/freicaneca/marketing/event/banners/_banner.jpg"
+  },
+  {
+   "titulo": "Ateliê  no Frei",
+   "resumo": "Oficinas de cerâmica",
+   "inicio": "2027-01-17",
+   "fim": "2027-01-31",
+   "horario": null,
+   "faixa_etaria": null,
+   "gratuito": true,
+   "agendamento": true,
+   "como_agendar": null,
+   "link_inscricao": "https://eventos.besistemas.com.br/freicaneca/event/nmvr3hykyuma5v6u/atelie++no+frei",
+   "natal": false,
+   "categorias": [],
+   "inscricoes_abrem": null,
+   "esgotado": false,
+   "analisado_por": "heuristica",
+   "id": "1801e57a6076",
+   "shopping": "Shopping Frei Caneca",
+   "bairro": "Consolação",
+   "regiao": "Centro",
+   "fonte": "Shopping Frei Caneca",
+   "tipo_local": "Shopping",
+   "url": "https://eventos.besistemas.com.br/freicaneca/event/nmvr3hykyuma5v6u/atelie++no+frei",
+   "imagem": "https://eventos.besistemas.com.br/freicaneca/marketing/event/banners/_banner.jpg"
+  },
+  {
    "titulo": "Nacional Kart",
    "resumo": "Nacional Kart | Tietê Plaza 23/10 sex. 23/10 a 31/03 Nacional Kart Acelere a diversão no Tietê Plaza! Prepare-se para viver uma experiência cheia de adrenalina e velocidade! O Tietê Plaza recebe o Nacional Kart , a primeira pista de kart indoor da região Noroeste de São Paulo, trazendo uma nova opção de lazer para os…",
    "inicio": "2027-03-31",
@@ -810,7 +860,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DhiDj7hDTwm/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/970780981_18507114370108869_4997613837527575357_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgyNTQ3NzA2ODExMDg4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=2oMFbTwu35oQ7kNvwHuDLY6&_nc_oc=Adq0uNyabjsGXPsdMFc8yAZqQ1TjseALuePJ7WtZXy165soeq8aHomvKdcdhXdvFH2c&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=kQngEQOFfQmWswDgXanxvw&_nc_tpa=Q5bMBQIu5P64n3S9167nDUtUYnBpkbC8n45wJIGIdDNYfMJbrgv9Bz5kT4-MdeTI7DW8ou4cSDZJV297&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaAfmEUFAsS2oMUlSIZSCeCU4aI3b_FC6SJgS7IXbQcjQ&oe=6B3A4B73"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/970780981_18507114370108869_4997613837527575357_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgyNTQ3NzA2ODExMDg4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=DZzgfXdx-fgQ7kNvwGhoNNj&_nc_oc=AdowDNL25JAE-BbSkaDRMptWJpU214frU8r2PuYrUDzzMa5_Wbsgk77RibLZhH3IpCw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=BJXTQF0d3zLQqAp2XoSVJw&_nc_tpa=Q5bMBQKoNwMXzgKIsdjPum4XHvNm9m7OVM-LVNd8UfyEYZSsHDWhx8FhiL-jNDHLbsngag4p6Me__WG9&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbaqNj-eWDF5Zp4Pi9VdjWPC6RiPgBfSP0AEj0n-pqGCg&oe=6B3B2C73"
   },
   {
    "titulo": "Até o Papai Noel precisa de uma pausa para recarregar as energias, ainda mais depois de ta…",
@@ -835,7 +885,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dhai_YoBKhN/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=cX4DXrEoWpAQ7kNvwGr-vyz&_nc_oc=AdrD5v-J0ma7zPqL1ah1Ewb_sRlNGz3hQTwIFLCrxaz_3d3-SWLO6OnHKgYXgZKd-p4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=kQngEQOFfQmWswDgXanxvw&_nc_tpa=Q5bMBQJ0WzyGcfhhgk_eqsQetuxk2BsD5nmbP6kZmpGb-UGzubvhaDbrpZu8WfeMfRai_nzkyTjpSZyu&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYSy9joLNouVPBpk7fMzLbOuPM1sj_d7I0ISEeJ14aGPA&oe=6B3A2C63"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=ASj2bB4oCwoQ7kNvwFoV7-v&_nc_oc=AdolALrdMEjxYXURI_Wm3zH5UU1VE62E2YT669VYT3GipHQnc0Sze65BAX8XcM-a8fE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=BJXTQF0d3zLQqAp2XoSVJw&_nc_tpa=Q5bMBQJSqdpiKdsfYpvXItg_NUsodTzO-srOvn1r-yyY4MvLU5DaTgRXkP1m2jjmiYDb6Wry33ChJSwF&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbX4Y69uDgsvUKN5g9c5E_FaiJgMG6x-bL8_Xc2B-7nvg&oe=6B3B45A3"
   },
   {
    "titulo": "Cinematerna",
