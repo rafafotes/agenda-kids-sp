@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-12-31T18:02-03:00",
+ "gerado_em": "2027-01-01T06:02-03:00",
  "fontes": [
   {
    "shopping": "MorumbiShopping",
    "url": "https://www.morumbishopping.com.br/eventos/",
    "status": "ok",
-   "eventos": 2
+   "eventos": 1
   },
   {
    "shopping": "Shopping Anália Franco",
    "url": "https://www.shoppinganaliafranco.com.br/eventos/",
    "status": "ok",
-   "eventos": 2
+   "eventos": 1
   },
   {
    "shopping": "Shopping Vila Olímpia",
    "url": "https://www.shoppingvilaolimpia.com.br/eventos/",
    "status": "ok",
-   "eventos": 4
+   "eventos": 1
   },
   {
    "shopping": "JK Iguatemi",
@@ -65,7 +65,7 @@
    "shopping": "Tietê Plaza Shopping",
    "url": "https://tieteplaza.com.br/eventos/",
    "status": "ok",
-   "eventos": 3
+   "eventos": 2
   },
   {
    "shopping": "Shopping Cidade São Paulo",
@@ -83,7 +83,7 @@
    "shopping": "Shopping Itaquera",
    "url": "https://www.shoppingitaquera.com.br/novidades",
    "status": "ok",
-   "eventos": 4
+   "eventos": 3
   },
   {
    "shopping": "Shopping D",
@@ -131,7 +131,7 @@
    "shopping": "Shopping Partage Santana",
    "url": "https://www.partagesantana.com.br/eventos",
    "status": "ok",
-   "eventos": 1
+   "eventos": 0
   },
   {
    "shopping": "Shopping Center Norte",
@@ -160,60 +160,6 @@
  ],
  "eventos": [
   {
-   "titulo": "Cinematerna 2026",
-   "resumo": "Que tal passar uma manhã deliciosa no cinema com o seu bebê? Acompanhe as redes sociais do Shopping Vila Olímpia e confira as datas das próximas sessões do CineMaterna. As sessões CineMaterna são especialmente preparadas para receber as famílias e possuem os seguintes diferenciais: • Volume reduzido durante a…",
-   "inicio": "2025-01-02",
-   "fim": "2026-12-31",
-   "horario": null,
-   "faixa_etaria": "Livre",
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://www.cinematerna.org.br/",
-   "natal": false,
-   "categorias": [
-    "Diversão"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "3b37216f6839",
-   "shopping": "Shopping Vila Olímpia",
-   "bairro": "Vila Olímpia",
-   "regiao": "Zona Sul",
-   "fonte": "Shopping Vila Olímpia",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/ct3l0ierzp-cinematerna/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/7d/f2/7df294a4-8402-494c-9b76-8dc1bf00e540/hubimage__0x650_subsampling-2.png"
-  },
-  {
-   "titulo": "Vem pra Hotzone!",
-   "resumo": "A Hotzone cresceu e as novas atrações já estão disponíveis com ainda mais emoção e experiências que vão surpreender toda a família. 🎮🚀 A Hotzone do MorumbiShopping é um espaço cheio de energia, atrações incríveis e muita alegria para toda a família aproveitar cada momento ao máximo. 🎮😄💚 ﻿ São 2 mil metros de diversão…",
-   "inicio": "2025-02-04",
-   "fim": "2026-12-31",
-   "horario": null,
-   "faixa_etaria": "Livre",
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://www.morumbishopping.com.br/lazer-e-eventos/hotzone/",
-   "natal": false,
-   "categorias": [
-    "Diversão"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "add0858f046e",
-   "shopping": "MorumbiShopping",
-   "bairro": "Morumbi",
-   "regiao": "Zona Sul",
-   "fonte": "MorumbiShopping",
-   "tipo_local": "Shopping",
-   "url": "https://www.morumbishopping.com.br/eventos/zzat1t1uf7-diversao-e-na-hotzone/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/12/2d/122df6c7-2d3d-4958-ac17-554ced8d647f/hubimage__0x650_subsampling-2.webp"
-  },
-  {
    "titulo": "Parque Play City",
    "resumo": "Play City: A diversão que você e sua família merecem! O Play City acaba de chegar aqui no Shopping Metrô Itaquera, trazendo muita emoção e diversão para toda a família! Com uma variedade de atrações para todas as idades, é o lugar perfeito para passar um dia em família ou amigos. Atrações No PlayCity, você encontrará…",
    "inicio": "2025-04-17",
@@ -239,116 +185,8 @@
    "imagem": "https://www.shoppingitaquera.com.br/sites/metro-itaquera/files/shopping-media/Novidade/2025-04/03%20-%20Card%20Site%20-%201238%20x%20500%20px_3.jpg"
   },
   {
-   "titulo": "Itaquerinha Parque",
-   "resumo": "Momentos Mágicos Esperam por Você no Ita Sabemos que diversão de criança é assunto sério, por isso o Itaquerinha Parque foi pensado com todo carinho! O espaço é ideal para o seu pequeno brincar, descobrir e se divertir. ​Esperamos por vocês no Piso Campanela, em frente à Livraria Leitura, para transformar seu dia em…",
-   "inicio": "2026-04-18",
-   "fim": "2026-12-31",
-   "horario": null,
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "293f49675b7f",
-   "shopping": "Shopping Itaquera",
-   "bairro": "Itaquera",
-   "regiao": "Zona Leste",
-   "fonte": "Shopping Itaquera",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingitaquera.com.br/novidade/itaquerinha-parque-0",
-   "imagem": "https://www.shoppingitaquera.com.br/sites/metro-itaquera/files/shopping-media/Novidade/2026-04/2700.2_Desdobramentos_Itaquerinha_V2Banner%20App_1238x500px.jpg"
-  },
-  {
-   "titulo": "EBS - Escola Brasileira de Skate",
-   "resumo": "A EBS – Escola Brasileira de Skate oferece aulas de skate para iniciantes, crianças e adultos, com professores especializados. NOVO Local: 3º Piso Horário de Funcionamento: Segunda a sábado das 10h às 21h | Domingos e feriados das 12h às 20h Valores e Pacotes: Aula avulsa individual: 30 minutos R$ 90,00 1 hora R$…",
-   "inicio": "2026-07-10",
-   "fim": "2026-12-31",
-   "horario": "das 10h às 21h",
-   "faixa_etaria": "Livre",
-   "gratuito": false,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": "https://wa.me/5511916030000?text=Vim do Multi e tenho interesse em fazer reserva para festa",
-   "natal": false,
-   "categorias": [
-    "Diversão",
-    "Esporte",
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "16a404d8d258",
-   "shopping": "Shopping Vila Olímpia",
-   "bairro": "Vila Olímpia",
-   "regiao": "Zona Sul",
-   "fonte": "Shopping Vila Olímpia",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/lq4hkob5nu-ebs-escola-brasileira-de-skate/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/57/52/575295ee-a4af-49ff-865c-444146508d62/hubimage__0x650_subsampling-2.png"
-  },
-  {
-   "titulo": "Quintal no Terraço",
-   "resumo": "O Quintal no Terraço é um espaço gratuito pensado para estimular a imaginação e a diversão das crianças por meio de brinquedos lúdicos. Indicado para crianças de 2 a 8 anos, o espaço convida os pequenos a brincar, explorar e criar momentos especiais em família. Venha conhecer essa novidade no Terraço, 3º Piso do…",
-   "inicio": "2026-07-17",
-   "fim": "2026-12-31",
-   "horario": null,
-   "faixa_etaria": "Livre",
-   "gratuito": true,
-   "agendamento": false,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [
-    "Diversão",
-    "Ao ar livre",
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "ea9bfcfa4ca2",
-   "shopping": "Shopping Vila Olímpia",
-   "bairro": "Vila Olímpia",
-   "regiao": "Zona Sul",
-   "fonte": "Shopping Vila Olímpia",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppingvilaolimpia.com.br/eventos/nhozigchha-quintal-no-terraco/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/f3/ed/f3edca18-b4ec-4156-b60d-da99d57ad1c5/hubimage__0x650_subsampling-2.webp"
-  },
-  {
-   "titulo": "Cinematerna",
-   "resumo": "Tem Cinematerna aqui no Partage! O CineMaterna organiza sessões especiais de cinema para mães com bebês de até 18 meses. As sessões são mensais e a programação é divulgada no site do CineMaterna. Para participar, basta ir ao cinema no dia e hora da sessão. Não é preciso reservar lugares. Consulte a programação em…",
-   "inicio": "2026-08-21",
-   "fim": "2026-12-31",
-   "horario": null,
-   "faixa_etaria": null,
-   "gratuito": null,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "18fa6936517e",
-   "shopping": "Shopping Partage Santana",
-   "bairro": "Santana",
-   "regiao": "Zona Norte",
-   "fonte": "Shopping Partage Santana",
-   "tipo_local": "Shopping",
-   "url": "https://www.partagesantana.com.br/eventos?novidade_id=54359",
-   "imagem": "https://sites.madnezz.com.br/api/site/upload/Novidade/202608211715251.png"
-  },
-  {
    "titulo": "Monopoly Experience - Tesouros do Brasil",
-   "resumo": "Monopoly Experience | Tesouros do Brasil | Shopping Cidade São Paulo 16/09 qua. 16/09 a 31/01 Monopoly Experience | Tesouros do Brasil 🎩 Chegou a sua vez de jogar! Você foi convidado para entrar nos cofres secretos do Mr. Monopoly. Venha descobrir os tesouros do Brasil e viva sua próxima grande aventura! Descubra a…",
+   "resumo": "Monopoly Experience | Tesouros do Brasil | Shopping Cidade São Paulo Detalhes do Evento Início Eventos Evento 16/09 qua. --> 16/09 a 31/01 Monopoly Experience | Tesouros do Brasil 🎩 Chegou a sua vez de jogar! Você foi convidado para entrar nos cofres secretos do Mr. Monopoly. Venha descobrir os tesouros do Brasil e…",
    "inicio": "2026-09-16",
    "fim": "2027-09-16",
    "horario": "das 12h às 21h",
@@ -453,33 +291,6 @@
    "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/2f/ad/2fad0a15-93db-43ed-9d90-2c016553f106/painelterreo_920x480.png__0x650_subsampling-2.webp"
   },
   {
-   "titulo": "Carrossel do Anália",
-   "resumo": "O Carrossel do Anália chegou à Praça de Eventos para deixar a temporada de Natal ainda mais divertida. Escolha seu cavalinho, entre na brincadeira e aproveite um programa especial para curtir em família. 🎠 E participar é simples: de 11 de novembro a 31 de dezembro, cadastre no app Multi uma nota fiscal com CPF, de…",
-   "inicio": "2026-11-11",
-   "fim": "2026-12-31",
-   "horario": null,
-   "faixa_etaria": "até 3 anos",
-   "gratuito": false,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": true,
-   "categorias": [
-    "Infantil"
-   ],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "5e9ad836faf9",
-   "shopping": "Shopping Anália Franco",
-   "bairro": "Anália Franco",
-   "regiao": "Zona Leste",
-   "fonte": "Shopping Anália Franco",
-   "tipo_local": "Shopping",
-   "url": "https://www.shoppinganaliafranco.com.br/eventos/dim8nzgpnx-carrossel-do-analia/",
-   "imagem": "https://assets.multiplan.com.br/Multiplan/filer_public_thumbnails/filer_public/30/01/30018bb9-0d89-4897-89ba-b1314f51b36b/hubimage__0x650_subsampling-2.png"
-  },
-  {
    "titulo": "Os Smurfs",
    "resumo": "Os Smurfs | Tietê Plaza 12/11 12/11 a 03/01 Os Smurfs Prepare-se para viver uma aventura mágica ao lado dos personagens mais queridos da Vila dos Smurfs! 💙🍄 Os Smurfs chegaram ao Tietê Plaza com uma atração temática que promete muita diversão, brincadeiras e momentos especiais para toda a família. Em um ambiente…",
    "inicio": "2026-11-12",
@@ -580,31 +391,6 @@
    "tipo_local": "Shopping",
    "url": "https://saopauloparacriancas.com.br/a-mente-de-um-serial-killer-sp/",
    "imagem": null
-  },
-  {
-   "titulo": "Arena Star Laser",
-   "resumo": "ARENA STAR LASER | Tietê Plaza 01/01 qua. 01/01 a 31/12 ARENA STAR LASER A Arena Star Laser chega ao Tietê Plaza trazendo diversão e adrenalina. A atração conta com um sensorial espacial totalmente temático, com robôs, luzes e lasers logo na fachada, ao passar pelo túnel de led na entrada, você encontra bolas…",
-   "inicio": "2026-12-31",
-   "fim": "2027-01-01",
-   "horario": "das 10h às 22h",
-   "faixa_etaria": "até 5 anos",
-   "gratuito": false,
-   "agendamento": true,
-   "como_agendar": null,
-   "link_inscricao": null,
-   "natal": false,
-   "categorias": [],
-   "inscricoes_abrem": null,
-   "esgotado": false,
-   "analisado_por": "heuristica",
-   "id": "04aefcf17cb9",
-   "shopping": "Tietê Plaza Shopping",
-   "bairro": "Jardim Íris / Pirituba",
-   "regiao": "Zona Oeste",
-   "fonte": "Tietê Plaza Shopping",
-   "tipo_local": "Shopping",
-   "url": "https://tieteplaza.com.br/evento/arenastarlaser/",
-   "imagem": "https://tieteplaza.com.br/wp-content/uploads/2025/08/Site_Arena-Star-Laser_Acontece_780x1146.jpg"
   },
   {
    "titulo": "Expedição Kids - Evento de Férias",
@@ -822,7 +608,7 @@
   },
   {
    "titulo": "Experiências Imersivas no Espaço VR",
-   "resumo": "Experiências Imersivas no Espaço VR | Shopping Cidade São Paulo 23/06 a 15/01 Experiências Imersivas no Espaço VR Viaje no tempo sem sair da Avenida Paulista: conheça as experiências imersivas do Espaço VR Já imaginou explorar livremente o Caribe do século XVIII, participar de batalhas navais, assumir o leme de um…",
+   "resumo": "Experiências Imersivas no Espaço VR | Shopping Cidade São Paulo Detalhes do Evento Início Eventos Evento 23/06 ter. --> 23/06 a 15/01 Experiências Imersivas no Espaço VR Viaje no tempo sem sair da Avenida Paulista: conheça as experiências imersivas do Espaço VR Já imaginou explorar livremente o Caribe do século XVIII…",
    "inicio": "2027-01-15",
    "fim": "2027-06-23",
    "horario": "das 12h às 19h",
@@ -1240,7 +1026,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/p/DhiDj7hDTwm/",
-   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/970780981_18507114370108869_4997613837527575357_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgyNTQ3NzA2ODExMDg4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=DZzgfXdx-fgQ7kNvwGhoNNj&_nc_oc=AdowDNL25JAE-BbSkaDRMptWJpU214frU8r2PuYrUDzzMa5_Wbsgk77RibLZhH3IpCw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=a5qGgpYM6etrw_w54Z3AzQ&_nc_tpa=Q5bMBQLnAi6meNjpuJ1QWqE0eSM03LJ0RMVTz_iSq9m2E1qunft3wcyxT-n1RHtJ8T8k-D9Bydhl7jVz&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZmaJimfWkdxwsN5MqmsRblhTVtr3tio0-VZtdkaNyKCQ&oe=6B3C7DF3"
+   "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/970780981_18507114370108869_4997613837527575357_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgyNTQ3NzA2ODExMDg4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=DZzgfXdx-fgQ7kNvwGhoNNj&_nc_oc=AdowDNL25JAE-BbSkaDRMptWJpU214frU8r2PuYrUDzzMa5_Wbsgk77RibLZhH3IpCw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=_Od2Afq686IqBSVG7psYAg&_nc_tpa=Q5bMBQJB8F1m3THJ2a--xMV5PBbiG5m3ingmXKaj7FaiEdJPmGvsYszyNd7VgXO_JoipAMlvitaO3znO&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYW3kv7IQFJcaVcZ4jH7Go-mkPSK4GQXOZeQ0OA8MLEEQ&oe=6B3CEE73"
   },
   {
    "titulo": "Até o Papai Noel precisa de uma pausa para recarregar as energias, ainda mais depois de ta…",
@@ -1265,7 +1051,7 @@
    "fonte": "Shopping União",
    "tipo_local": "Shopping",
    "url": "https://www.instagram.com/reel/Dhai_YoBKhN/",
-   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=ASj2bB4oCwoQ7kNvwFoV7-v&_nc_oc=AdolALrdMEjxYXURI_Wm3zH5UU1VE62E2YT669VYT3GipHQnc0Sze65BAX8XcM-a8fE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=a5qGgpYM6etrw_w54Z3AzQ&_nc_tpa=Q5bMBQJWkOKb7RVBQvfYhfmAEQFWEDKChBnCI9NzN8aD6RLIn0RbeAJk9HLCnufD9U0QWtcjG7YU5MBn&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQa6gke7GV7ii3JU1ywfbURMY8AncCFwoBEO-heSE_6eJw&oe=6B3C9723"
+   "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/982725634_1172533695179909_579534447982273030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcxMTkwMzM3NzUzMzAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=ASj2bB4oCwoQ7kNvwFoV7-v&_nc_oc=AdolALrdMEjxYXURI_Wm3zH5UU1VE62E2YT669VYT3GipHQnc0Sze65BAX8XcM-a8fE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=_Od2Afq686IqBSVG7psYAg&_nc_tpa=Q5bMBQITI3LZmpoQMHqU7dWjtEwW1PCnvSlKSgnRNb0wyIPo7zmHdANuWq1jGG_G-BauJkp6LODdbLgk&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQZriH4Rb-qXBdsOwbr9bYjmrjir_fCREIv4Tvb-y1eNWg&oe=6B3CCF63"
   },
   {
    "titulo": "Cinematerna",
